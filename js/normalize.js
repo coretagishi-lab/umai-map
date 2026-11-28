@@ -35,6 +35,9 @@ const toNum = (v) => {
   return Number.isFinite(n) ? n : undefined;
 };
 
+const toTags = (v) => (Array.isArray(v) ? v : typeof v === 'string' ? v.split(/[、,，\s]+/) : [])
+  .map((t) => String(t).trim()).filter(Boolean);
+
 const toBool = (v) => v === true || v === 1 || v === 'true' || v === '1' || v === 'yes';
 
 /** 文字列からIDを作る（IDが無いデータ向け。同じ入力なら同じIDになる） */
@@ -99,6 +102,8 @@ export function normalizePlace(o, index = 0) {
     author: String(o.author ?? ''),
     approx: o.geocode_confidence === 'low' || toBool(o.approx), // 位置がおおよそ
     hours: normalizeHours(o.hours ?? o['営業時間']),
+    // 料理タグ（ふわが付ける。例：["焼肉","ユッケ"]）。検索でヒットさせるためだけに使う
+    tags: toTags(o.tags ?? o['タグ']),
   };
 }
 

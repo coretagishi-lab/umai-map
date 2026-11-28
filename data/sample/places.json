@@ -39,7 +39,11 @@
   "memo": "これは動作確認用のサンプルです。",
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/",
-  "thumb": "data/sample/thumbs/s1.jpg"
+  "thumb": "data/sample/thumbs/s1.jpg",
+  "tags": [
+   "パンケーキ",
+   "かき氷"
+  ]
  },
  {
   "id": "sample003",
@@ -53,7 +57,11 @@
   "memo": "これは動作確認用のサンプルです。",
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/",
-  "thumb": "data/sample/thumbs/s2.jpg"
+  "thumb": "data/sample/thumbs/s2.jpg",
+  "tags": [
+   "寿司",
+   "刺身"
+  ]
  },
  {
   "id": "sample004",

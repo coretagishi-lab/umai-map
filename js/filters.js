@@ -113,7 +113,7 @@ export function createFilters(places, onChange) {
         if (state[f].size && !state[f].has(FIELDS[f](p))) return false;
       }
       if (words.length) {
-        const hay = p._search ??= toKey([p.name, p.address, p.memo, p.kind, p.area].join(' '));
+        const hay = p._search ??= toKey([p.name, p.address, p.memo, p.kind, p.area, ...(p.tags || [])].join(' '));
         return words.every((w) => hay.includes(w));
       }
       return true;
