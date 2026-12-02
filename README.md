@@ -1,5 +1,9 @@
 # うまっぷ（旧称：うまい店マップ）
 
+SNSで気になったものを、タブごとに全部覚えておく個人用コレクションアプリ。
+下のタブで「場所（地図）」「ほしいもの（画像グリッド）」を切り替え、「さがす」で全タブをまとめて検索できる。
+タブの追加は `data/collections.json`、データの形は [data/SCHEMA.md](data/SCHEMA.md)。
+
 Instagramの保存コレクション「うまい店」から拾った店を地図にした、個人用のマップ。
 ビルド不要の静的サイト（HTML＋CSS＋JavaScriptモジュール）で、GitHub Pages でそのまま動く。
 
@@ -48,7 +52,10 @@ node tools/check.mjs
 | `js/filters.js` | 検索と絞り込み |
 | `js/sheet.js` | 一覧ボトムシート（3段階） |
 | `js/card.js` | 詳細カード |
-| `js/main.js` | 起動と全体のつなぎ込み |
+| `js/app.js` | 起動・下のタブバー・横断検索・URL（#タブ/項目） |
+| `js/place-view.js` | 型A「場所」タブ（地図・一覧・カード） |
+| `js/want-view.js` | 型B「ほしいもの」タブ（画像グリッド・絞り込み・詳細） |
+| `js/affiliate.js` | アフィリエイトIDの差し込み（設定は collections.json） |
 | `vendor/leaflet/` | Leaflet 1.9.4 と markercluster 1.5.3（外部CDNに頼らないよう同梱） |
 | `tools/` | 点検・取り込みスクリプト（Node 18以上） |
 

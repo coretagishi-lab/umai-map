@@ -20,6 +20,15 @@ const ALIASES = {
   wishlist: ['wishlist', 'wish', 'isWishlist'],
   type: ['type', '種別'],
   url: ['url', 'source_url', 'website', 'link'],
+  status: ['status', 'ステータス'],
+  sns: ['sns'],
+  savedAt: ['savedAt', 'saved_at'],
+  closedDays: ['closedDays', '定休日'],
+  priceRange: ['priceRange', '料金目安'],
+  phone: ['phone', '電話'],
+  officialUrl: ['officialUrl', 'official_url', '公式URL'],
+  tags: ['tags', 'タグ'],
+  hours: ['hours', '営業時間'],
 };
 const ALL_ALIAS_KEYS = new Set(Object.values(ALIASES).flat());
 
@@ -48,6 +57,18 @@ export function stableId(prefix, str) {
     h = Math.imul(h, 16777619);
   }
   return `${prefix}-${(h >>> 0).toString(36)}`;
+}
+
+/** URLから出典SNSを判定（instagram／x／youtube／tiktok／facebook／web） */
+export function snsOf(url) {
+  const u = String(url || '');
+  if (!u) return '';
+  if (/instagram\.com/.test(u)) return 'instagram';
+  if (/(?:^|\/\/)(?:www\.)?(?:x|twitter)\.com/.test(u)) return 'x';
+  if (/youtube\.com|youtu\.be/.test(u)) return 'youtube';
+  if (/tiktok\.com/.test(u)) return 'tiktok';
+  if (/facebook\.com|fb\.watch/.test(u)) return 'facebook';
+  return 'web';
 }
 
 /** Instagram投稿URLからショートコードを取り出す */
@@ -104,6 +125,15 @@ export function normalizePlace(o, index = 0) {
     hours: normalizeHours(o.hours ?? o['営業時間']),
     // 料理タグ（ふわが付ける。例：["焼肉","ユッケ"]）。検索でヒットさせるためだけに使う
     tags: toTags(o.tags ?? o['タグ']),
+    // ── 全タブ共通の項目 ──
+    status: String(o.status ?? o['ステータス'] ?? '未訪問'),       // 未訪問／訪問済み
+    sns: String(o.sns ?? snsOf(instagramUrl || o.url)),            // 出典SNS
+    savedAt: String(o.savedAt ?? o.saved_at ?? ''),                // 保存日（YYYY-MM-DD）
+    // ── 場所だけの追加項目（あれば表示） ──
+    closedDays: String(o.closedDays ?? o['定休日'] ?? ''),
+    priceRange: String(o.priceRange ?? o['料金目安'] ?? ''),
+    phone: String(o.phone ?? o['電話'] ?? ''),
+    officialUrl: String(o.officialUrl ?? o.official_url ?? o['公式URL'] ?? ''),
   };
 }
 

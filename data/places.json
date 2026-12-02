@@ -22,6 +22,18 @@
    "出典": "食べログ",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "刺身",
+   "カニ",
+   "土鍋ご飯",
+   "わらび餅",
+   "和食",
+   "居酒屋",
+   "日本酒",
+   "飲み放題"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tomopiii____",
   "geocode_confidence": "high",
   "caption_date": null,
@@ -52,6 +64,17 @@
    "出典": "食べログ",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "刺身",
+   "唐揚げ",
+   "鍋",
+   "土鍋ご飯",
+   "玉子サンド",
+   "和食",
+   "居酒屋"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tomopiii____",
   "geocode_confidence": "high",
   "caption_date": null,
@@ -70,13 +93,15 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DeWEmqwzO83/",
   "thumb": "DeWEmqwzO83.jpg",
+  "tags": [
+   "ホテル",
+   "サウナ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "sauna.expo",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認",
-   "確認日": "2026-11-20"
-  }
+  "caption_date": null
  },
  {
   "id": "DfRuTypAvzZ",
@@ -103,6 +128,11 @@
    "祝": "17:00〜23:00",
    "金": "17:00〜23:00"
   },
+  "tags": [
+   "中華"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "moto_pt_98",
   "geocode_confidence": "high",
   "caption_date": null
@@ -132,6 +162,11 @@
    "祝": "定休日",
    "金": "定休日"
   },
+  "tags": [
+   "寿司"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "life__of__tokyo",
   "geocode_confidence": "high",
   "caption_date": null
@@ -161,6 +196,12 @@
    "祝": "定休日",
    "金": "18:00〜23:00"
   },
+  "tags": [
+   "鴨料理",
+   "和食"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "nnmgrm_e",
   "geocode_confidence": "low",
   "caption_date": null
@@ -190,6 +231,12 @@
    "祝": "定休日",
    "金": "6:30〜13:30"
   },
+  "tags": [
+   "ホルモン",
+   "丼"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "life__of__tokyo",
   "geocode_confidence": "high",
   "caption_date": null
@@ -218,6 +265,12 @@
    "祝": "15:00〜00:00 LO.23:30",
    "金": "16:00〜00:00 LO.23:30"
   },
+  "tags": [
+   "ラーメン",
+   "焼鳥"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo_dinner_miship",
   "geocode_confidence": "high",
   "caption_date": null
@@ -247,6 +300,11 @@
    "祝": "11:00〜21:00 LO.20:30",
    "金": "11:00〜21:00 LO.20:30"
   },
+  "tags": [
+   "カフェ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "hitsuji__gohan",
   "geocode_confidence": "high",
   "caption_date": null
@@ -276,6 +334,12 @@
    "祝": "11:30〜15:00 / 17:00〜22:00",
    "金": "17:00〜22:00"
   },
+  "tags": [
+   "ピザ",
+   "イタリアン"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "datebiyori_tokyo",
   "geocode_confidence": "high",
   "caption_date": null
@@ -292,13 +356,16 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DdQ3P1DJT4x/",
   "thumb": "DdQ3P1DJT4x.jpg",
+  "tags": [
+   "カレー",
+   "プリン",
+   "カフェ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "gurumejoshi.tokyo",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認",
-   "確認日": "2026-11-20"
-  }
+  "caption_date": null
  },
  {
   "id": "DdOWun7vDaK",
@@ -325,6 +392,11 @@
    "祝": "11:30〜22:00",
    "金": "11:30〜23:00"
   },
+  "tags": [
+   "BBQ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "koji__gourmet",
   "geocode_confidence": "high",
   "caption_date": null
@@ -354,6 +426,13 @@
    "出典": "食べログ",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "お好み焼き",
+   "もんじゃ",
+   "居酒屋"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "yaokiya_78",
   "geocode_confidence": "high",
   "caption_date": null
@@ -370,13 +449,17 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/Dc5elpRyi7c/",
   "thumb": "Dc5elpRyi7c.jpg",
+  "tags": [
+   "刺身",
+   "マグロ",
+   "鍋",
+   "土鍋ご飯"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "shiso_tokyo",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認",
-   "確認日": "2026-11-20"
-  }
+  "caption_date": null
  },
  {
   "id": "DVA9nXAkQxo",
@@ -403,6 +486,13 @@
    "出典": "公式サイト",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "居酒屋",
+   "和食",
+   "鍋"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "yaokiya_78",
   "geocode_confidence": "high",
   "caption_date": null
@@ -431,6 +521,12 @@
    "出典": "公式サイト",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "ハンバーガー",
+   "ワイン"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "gohan_no_zukan",
   "geocode_confidence": "high",
   "caption_date": null
@@ -460,6 +556,16 @@
    "出典": "食べログ",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "ステーキ",
+   "ピザ",
+   "イタリアン",
+   "バル",
+   "ワイン",
+   "飲み放題"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo_dinner_miship",
   "geocode_confidence": "high",
   "caption_date": null
@@ -489,6 +595,13 @@
    "出典": "食べログ",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "ユッケ",
+   "居酒屋",
+   "食べ放題"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "manpuku_gourmet24",
   "geocode_confidence": "high",
   "caption_date": null
@@ -518,6 +631,12 @@
    "出典": "食べログ",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "鴨料理",
+   "日本酒"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "shinumade_gourmet",
   "geocode_confidence": "high",
   "caption_date": null
@@ -547,6 +666,12 @@
    "出典": "食べログ",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "エジプト料理",
+   "ビュッフェ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "qk0501",
   "geocode_confidence": "high",
   "caption_date": null
@@ -576,6 +701,14 @@
    "出典": "食べログ",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "刺身",
+   "海鮮",
+   "海老",
+   "居酒屋"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyogourmet_secret",
   "geocode_confidence": "high",
   "caption_date": null
@@ -592,13 +725,19 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DaSp9RzpVat/",
   "thumb": "DaSp9RzpVat.jpg",
+  "tags": [
+   "パスタ",
+   "ステーキ",
+   "ローストビーフ",
+   "ビストロ",
+   "バル",
+   "飲み放題"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "non.gourmet_",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認",
-   "確認日": "2026-11-20"
-  }
+  "caption_date": null
  },
  {
   "id": "DZZadbhS7O8",
@@ -612,12 +751,15 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DZZadbhS7O8/",
   "thumb": "DZZadbhS7O8.jpg",
+  "tags": [
+   "居酒屋",
+   "ワイン"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "pe_co_gourmet",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認"
-  }
+  "caption_date": null
  },
  {
   "id": "DZpKhfgTpEK",
@@ -644,6 +786,14 @@
    "祝": "11:00〜23:00 LO.22:30",
    "金": "11:00〜23:00 LO.22:30"
   },
+  "tags": [
+   "餃子",
+   "海老",
+   "チャーハン",
+   "中華"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo_dinner_miship",
   "geocode_confidence": "high",
   "caption_date": null
@@ -672,6 +822,11 @@
    "確認日": "2026-11-20",
    "金": "8:00〜16:00"
   },
+  "tags": [
+   "カフェ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "rei__tokyo",
   "geocode_confidence": "high",
   "caption_date": null
@@ -688,12 +843,14 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/p/DYKEQAAE1wz/",
   "thumb": "DYKEQAAE1wz.jpg",
+  "tags": [
+   "和菓子"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "rinken.dorayaki",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認"
-  }
+  "caption_date": null
  },
  {
   "id": "DZI2VizzVHl",
@@ -720,6 +877,12 @@
    "祝": "17:00〜23:00 LO.22:00",
    "金": "17:00〜23:00 LO.22:00"
   },
+  "tags": [
+   "唐揚げ",
+   "おでん"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "noe_san70",
   "geocode_confidence": "high",
   "caption_date": null
@@ -749,6 +912,12 @@
    "祝": "12:00〜20:00",
    "金": "12:00〜20:00"
   },
+  "tags": [
+   "カフェ",
+   "文具"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "bloom_ebis.plus",
   "geocode_confidence": "high",
   "caption_date": null
@@ -778,6 +947,15 @@
    "祝": "17:00〜24:00 LO.23:30",
    "金": "17:00〜翌3:00 LO.2:30"
   },
+  "tags": [
+   "うどん",
+   "海鮮",
+   "もつ鍋",
+   "土鍋ご飯",
+   "居酒屋"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "_kanagourmet",
   "geocode_confidence": "high",
   "caption_date": null
@@ -806,6 +984,12 @@
    "祝": "11:30〜14:30 / 17:00〜23:00",
    "金": "11:30〜14:30 / 17:00〜23:00"
   },
+  "tags": [
+   "焼肉",
+   "ハンバーグ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "kandou_gourmet_",
   "geocode_confidence": "high",
   "caption_date": null
@@ -822,12 +1006,15 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DY9weoxToNk/",
   "thumb": "DY9weoxToNk.jpg",
+  "tags": [
+   "油そば",
+   "ラーメン"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo_ramen_sho",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認"
-  }
+  "caption_date": null
  },
  {
   "id": "DYwIBzwvtNE",
@@ -854,6 +1041,11 @@
    "祝": "11:00〜18:10",
    "金": "11:00〜18:10"
   },
+  "tags": [
+   "ピザ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo.sakaba____",
   "geocode_confidence": "high",
   "caption_date": null
@@ -881,6 +1073,12 @@
    "確認日": "2026-11-20",
    "金": "11:30〜15:00 / 17:30〜22:00"
   },
+  "tags": [
+   "ビストロ",
+   "フレンチ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo_bishoku_restaurant",
   "geocode_confidence": "high",
   "caption_date": null
@@ -909,6 +1107,14 @@
    "確認日": "2026-11-20",
    "金": "11:30〜14:00 / 17:00〜23:00"
   },
+  "tags": [
+   "刺身",
+   "海鮮",
+   "マグロ",
+   "牡蠣"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo_dinner_miship",
   "geocode_confidence": "high",
   "caption_date": null
@@ -937,6 +1143,11 @@
    "確認日": "2026-11-20",
    "金": "7:00〜22:00"
   },
+  "tags": [
+   "ホームセンター"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "hiroto_trendtravel",
   "geocode_confidence": "high",
   "caption_date": null
@@ -965,6 +1176,11 @@
    "祝": "11:00〜20:00",
    "金": "11:00〜22:00"
   },
+  "tags": [
+   "ラーメン"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "archive_tokyo41",
   "geocode_confidence": "high",
   "caption_date": null
@@ -981,12 +1197,15 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DYpGh0fzYYI/",
   "thumb": "DYpGh0fzYYI.jpg",
+  "tags": [
+   "焼鳥",
+   "居酒屋"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "kandou_gourmet_",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認"
-  }
+  "caption_date": null
  },
  {
   "id": "DYevLK5vGXC",
@@ -1000,12 +1219,18 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DYevLK5vGXC/",
   "thumb": "DYevLK5vGXC.jpg",
+  "tags": [
+   "寿司",
+   "刺身",
+   "海鮮",
+   "マグロ",
+   "しゃぶしゃぶ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "odekakelife_tokyo",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認"
-  }
+  "caption_date": null
  },
  {
   "id": "DYO1PsNP2Zy",
@@ -1019,12 +1244,16 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DYO1PsNP2Zy/",
   "thumb": "DYO1PsNP2Zy.jpg",
+  "tags": [
+   "海老",
+   "丼",
+   "天ぷら"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "rin__dining",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認"
-  }
+  "caption_date": null
  },
  {
   "id": "DYPIZCmTDct",
@@ -1049,6 +1278,13 @@
    "確認日": "2026-11-20",
    "金": "11:00〜22:00 LO.21:00"
   },
+  "tags": [
+   "海鮮",
+   "マグロ",
+   "ワイン"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "miraisuisan",
   "geocode_confidence": "high",
   "caption_date": null
@@ -1076,6 +1312,15 @@
    "確認日": "2026-11-20",
    "金": "11:00〜15:00 / 17:00〜23:00"
   },
+  "tags": [
+   "パスタ",
+   "海老",
+   "ユッケ",
+   "居酒屋",
+   "食べ放題"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "kandou_gourmet_",
   "geocode_confidence": "high",
   "caption_date": null
@@ -1092,12 +1337,15 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DYPi9AAyLZz/",
   "thumb": "DYPi9AAyLZz.jpg",
+  "tags": [
+   "うどん",
+   "ホルモン"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyogourmet3",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認"
-  }
+  "caption_date": null
  },
  {
   "id": "DYPi9AAyLZz-2",
@@ -1122,6 +1370,12 @@
    "確認日": "2026-11-20",
    "金": "17:00〜22:00"
   },
+  "tags": [
+   "うどん",
+   "ホルモン"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyogourmet3",
   "geocode_confidence": "high",
   "caption_date": null
@@ -1151,6 +1405,12 @@
    "祝": "11:30〜21:30 LO.20:30",
    "金": "11:30〜22:00 LO.20:45"
   },
+  "tags": [
+   "ティラミス",
+   "カフェ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "kohyoka_gourmet",
   "geocode_confidence": "high",
   "caption_date": null
@@ -1178,6 +1438,12 @@
    "確認日": "2026-11-20",
    "金": "17:00〜23:30"
   },
+  "tags": [
+   "寿司",
+   "日本酒"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "manpuku_gourmet24",
   "geocode_confidence": "high",
   "caption_date": null
@@ -1205,6 +1471,13 @@
    "確認日": "2026-11-20",
    "金": "11:30〜15:00 / 17:00〜23:00"
   },
+  "tags": [
+   "鉄板焼き",
+   "ステーキ",
+   "居酒屋"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "gensen_gurume",
   "geocode_confidence": "high",
   "caption_date": null
@@ -1221,12 +1494,14 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DVkZLJlkdjv/",
   "thumb": "DVkZLJlkdjv.jpg",
+  "tags": [
+   "ラーメン"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyooishii",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認"
-  }
+  "caption_date": null
  },
  {
   "id": "DXotTBagTuE",
@@ -1251,6 +1526,12 @@
    "確認日": "2026-11-20",
    "金": "12:00〜15:00 / 18:00〜21:00"
   },
+  "tags": [
+   "つけ麺",
+   "ラーメン"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo_ramen_sho",
   "geocode_confidence": "high",
   "caption_date": null
@@ -1267,12 +1548,16 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DXgd75Gicuf/",
   "thumb": "DXgd75Gicuf.jpg",
+  "tags": [
+   "刺身",
+   "カニ",
+   "しゃぶしゃぶ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "kanagawa_gourmet1",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認"
-  }
+  "caption_date": null
  },
  {
   "id": "DXWRi7zBgwq",
@@ -1298,6 +1583,14 @@
    "確認日": "2026-11-20",
    "金": "11:30〜17:00"
   },
+  "tags": [
+   "アイスクリーム",
+   "ソフトクリーム",
+   "丼",
+   "カフェ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "code1_993",
   "geocode_confidence": "high",
   "caption_date": null
@@ -1326,6 +1619,12 @@
    "祝": "定休日",
    "金": "11:30〜14:30 LO.14:00 / 17:00〜23:00 LO.22:30"
   },
+  "tags": [
+   "まぜそば",
+   "ラーメン"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "koji_gourmate",
   "geocode_confidence": "high",
   "caption_date": null
@@ -1353,6 +1652,11 @@
    "確認日": "2026-11-20",
    "金": "17:00〜22:00 LO.21:30"
   },
+  "tags": [
+   "餃子"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "kandou_gourmet_",
   "geocode_confidence": "high",
   "caption_date": null
@@ -1380,6 +1684,11 @@
    "確認日": "2026-11-20",
    "金": "11:00〜16:00 / 17:00〜22:30"
   },
+  "tags": [
+   "つけ麺"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyogourmet3",
   "geocode_confidence": "high",
   "caption_date": null
@@ -1408,6 +1717,11 @@
    "確認日": "2026-11-20",
    "金": "12:00〜翌4:00"
   },
+  "tags": [
+   "タコス"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "0141_tokyo",
   "geocode_confidence": "high",
   "caption_date": null
@@ -1435,6 +1749,12 @@
    "確認日": "2026-11-20",
    "金": "15:00〜23:00"
   },
+  "tags": [
+   "ジンギスカン",
+   "カレー"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "kimi_gurume",
   "geocode_confidence": "high",
   "caption_date": null
@@ -1463,6 +1783,15 @@
    "祝": "11:30〜15:00 LO.14:30 / 17:30〜21:30 LO.21:00",
    "金": "11:30〜15:00 LO.14:30 / 17:30〜22:00 LO.21:30"
   },
+  "tags": [
+   "牡蠣",
+   "鍋",
+   "土鍋ご飯",
+   "餃子",
+   "中華"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "ma_sa_cafe",
   "geocode_confidence": "high",
   "caption_date": null
@@ -1479,14 +1808,16 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DWa67eoEvEb/",
   "thumb": "DWa67eoEvEb.jpg",
+  "tags": [
+   "複合施設",
+   "カフェ",
+   "サウナ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "nacha_tabi",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "複合施設のため、店舗により営業時間が異なる",
-   "出典": "各店舗の公式発表",
-   "確認日": "2026-11-20"
-  }
+  "caption_date": null
  },
  {
   "id": "DUsfaf4Dzea",
@@ -1512,6 +1843,11 @@
    "確認日": "2026-11-20",
    "金": "11:30〜15:00 LO.14:00 / 17:30〜22:30 LO.21:30"
   },
+  "tags": [
+   "中華"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo_bishoku_restaurant",
   "geocode_confidence": "high",
   "caption_date": null
@@ -1539,6 +1875,11 @@
    "確認日": "2026-11-20",
    "金": "18:00〜翌1:00"
   },
+  "tags": [
+   "ラーメン"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "poyo__log",
   "geocode_confidence": "high",
   "caption_date": null
@@ -1566,6 +1907,11 @@
    "確認日": "2026-11-20",
    "金": "17:00〜23:00"
   },
+  "tags": [
+   "ジンギスカン"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo_dinner_miship",
   "geocode_confidence": "high",
   "caption_date": null
@@ -1594,6 +1940,14 @@
    "祝": "11:00〜23:00 LO.22:00",
    "金": "11:30〜23:00 LO.22:00"
   },
+  "tags": [
+   "丼",
+   "定食",
+   "和食",
+   "居酒屋"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "kanagawa.lover",
   "geocode_confidence": "high",
   "caption_date": null
@@ -1621,6 +1975,14 @@
    "確認日": "2026-11-20",
    "金": "10:00〜22:00"
   },
+  "tags": [
+   "チーズケーキ",
+   "ティラミス",
+   "ケーキ",
+   "カフェ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "shinjuku_foods",
   "geocode_confidence": "high",
   "caption_date": null
@@ -1637,12 +1999,15 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DVvTnoMEy-2/",
   "thumb": "DVvTnoMEy-2.jpg",
+  "tags": [
+   "まぜそば",
+   "ラーメン"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "yoshio_sake",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認"
-  }
+  "caption_date": null
  },
  {
   "id": "DVxq7FUEpS_",
@@ -1667,6 +2032,11 @@
    "確認日": "2026-11-20",
    "金": "11:00〜15:00 LO.14:30 / 16:00〜22:00 LO.21:30"
   },
+  "tags": [
+   "鶏料理"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "shiso_tokyo",
   "geocode_confidence": "high",
   "caption_date": null
@@ -1696,6 +2066,12 @@
    "祝": "16:00〜22:00 LO.21:00",
    "金": "11:30〜14:00 LO.13:30 / 17:00〜22:30 LO.21:30"
   },
+  "tags": [
+   "定食",
+   "おでん"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo_bishoku_restaurant",
   "geocode_confidence": "high",
   "caption_date": null
@@ -1724,6 +2100,11 @@
    "確認日": "2026-11-20",
    "金": "18:00〜20:00 / 20:30〜22:30"
   },
+  "tags": [
+   "寿司"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "manpuku_gourmet24",
   "geocode_confidence": "high",
   "caption_date": null
@@ -1740,12 +2121,16 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DU8Bi9aEgTH/",
   "thumb": "DU8Bi9aEgTH.jpg",
+  "tags": [
+   "ベーグル",
+   "パン",
+   "カフェ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "akane0726",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認"
-  }
+  "caption_date": null
  },
  {
   "id": "DU0L0tHkjIx",
@@ -1771,6 +2156,12 @@
    "確認日": "2026-11-20",
    "金": "11:30〜14:00 / 17:00〜20:15"
   },
+  "tags": [
+   "定食",
+   "カフェ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "chippachapus",
   "geocode_confidence": "high",
   "caption_date": null
@@ -1799,6 +2190,12 @@
    "確認日": "2026-11-20",
    "金": "10:00〜18:30"
   },
+  "tags": [
+   "味噌汁",
+   "カフェ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "gensen_gurume",
   "geocode_confidence": "high",
   "caption_date": null
@@ -1826,6 +2223,12 @@
    "確認日": "2026-11-20",
    "金": "9:00〜18:00"
   },
+  "tags": [
+   "コーヒー",
+   "カフェ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo_dateconsulting",
   "geocode_confidence": "high",
   "caption_date": null
@@ -1842,12 +2245,17 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DUAfT7gE86w/",
   "thumb": "DUAfT7gE86w.jpg",
+  "tags": [
+   "カニ",
+   "馬肉",
+   "ワイン",
+   "飲み放題"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo_dinner_miship",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認"
-  }
+  "caption_date": null
  },
  {
   "id": "DT7X6RFgQoO",
@@ -1873,6 +2281,11 @@
    "確認日": "2026-11-20",
    "金": "7:00〜22:30"
   },
+  "tags": [
+   "カフェ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "rinrin99999",
   "geocode_confidence": "high",
   "caption_date": null
@@ -1901,6 +2314,13 @@
    "祝": "11:30〜15:00 LO.14:00 / 17:00〜22:00 LO.21:00",
    "金": "11:30〜15:00 LO.14:00 / 17:00〜23:00 LO.21:30"
   },
+  "tags": [
+   "ステーキ",
+   "コーヒー",
+   "ワイン"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "hamoni_jp",
   "geocode_confidence": "high",
   "caption_date": null
@@ -1929,6 +2349,12 @@
    "確認日": "2026-11-20",
    "金": "11:30〜15:00 / 18:00〜22:00"
   },
+  "tags": [
+   "定食",
+   "中華"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "harapeko_jpn",
   "geocode_confidence": "high",
   "caption_date": null
@@ -1957,6 +2383,12 @@
    "祝": "定休日",
    "金": "11:00〜17:00 LO.16:30"
   },
+  "tags": [
+   "ラーメン",
+   "中華"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "_food510",
   "geocode_confidence": "high",
   "caption_date": null
@@ -1973,12 +2405,15 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DHdM3W-Tc_0/",
   "thumb": "DHdM3W-Tc_0.jpg",
+  "tags": [
+   "ワイン",
+   "立ち飲み"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "agamogu",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認"
-  }
+  "caption_date": null
  },
  {
   "id": "DQL10KtEmkM",
@@ -2005,6 +2440,11 @@
    "祝": "11:00〜18:00",
    "金": "11:00〜20:00"
   },
+  "tags": [
+   "ミュージアム"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "ichizo_travel",
   "geocode_confidence": "high",
   "caption_date": null
@@ -2033,6 +2473,14 @@
    "確認日": "2026-11-20",
    "金": "10:00〜22:00"
   },
+  "tags": [
+   "サウナ",
+   "海鮮",
+   "かき氷",
+   "クラフトビール"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "spa_works.co",
   "geocode_confidence": "high",
   "caption_date": null
@@ -2061,6 +2509,11 @@
    "確認日": "2026-11-20",
    "金": "10:00〜20:00"
   },
+  "tags": [
+   "イベント"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "rahi_odekake",
   "geocode_confidence": "high",
   "caption_date": null
@@ -2088,6 +2541,13 @@
    "確認日": "2026-11-20",
    "金": "10:00〜翌4:00"
   },
+  "tags": [
+   "油そば",
+   "ラーメン",
+   "中華"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "araretan_24",
   "geocode_confidence": "high",
   "caption_date": null
@@ -2117,6 +2577,12 @@
    "祝": "9:00〜19:00",
    "金": "11:00〜19:00"
   },
+  "tags": [
+   "釣り",
+   "おにぎり"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "ayatabi.log",
   "geocode_confidence": "high",
   "caption_date": null
@@ -2145,6 +2611,11 @@
    "確認日": "2026-11-20",
    "金": "11:00〜14:30 / 17:00〜21:00"
   },
+  "tags": [
+   "ラーメン"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "1000yen_gurume_",
   "geocode_confidence": "high",
   "caption_date": null
@@ -2173,6 +2644,11 @@
    "確認日": "2026-11-20",
    "金": "11:00〜15:00 / 17:30〜22:00"
   },
+  "tags": [
+   "ラーメン"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "1000yen_gurume_",
   "geocode_confidence": "high",
   "caption_date": null
@@ -2201,6 +2677,11 @@
    "確認日": "2026-11-20",
    "金": "11:00〜14:10 / 17:30〜20:30"
   },
+  "tags": [
+   "ラーメン"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "1000yen_gurume_",
   "geocode_confidence": "high",
   "caption_date": null
@@ -2228,6 +2709,11 @@
    "確認日": "2026-11-20",
    "金": "8:00〜15:00"
   },
+  "tags": [
+   "カレー"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "sakuraisama_hungry",
   "geocode_confidence": "high",
   "caption_date": null
@@ -2255,6 +2741,12 @@
    "確認日": "2026-11-20",
    "金": "11:00〜21:00"
   },
+  "tags": [
+   "まぜそば",
+   "ホルモン"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "koji_gourmate",
   "geocode_confidence": "high",
   "caption_date": null
@@ -2284,6 +2776,12 @@
    "祝": "11:00〜23:30",
    "金": "11:00〜23:15"
   },
+  "tags": [
+   "カニ",
+   "食べ放題"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "takapi2742",
   "geocode_confidence": "high",
   "caption_date": null
@@ -2312,6 +2810,13 @@
    "確認日": "2026-11-20",
    "金": "11:30〜23:00 LO.22:00"
   },
+  "tags": [
+   "うなぎ",
+   "丼",
+   "居酒屋"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "akane0726",
   "geocode_confidence": "high",
   "caption_date": null
@@ -2341,6 +2846,13 @@
    "祝": "10:00〜23:15",
    "金": "11:00〜23:15"
   },
+  "tags": [
+   "寿司",
+   "カニ",
+   "食べ放題"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "kanizanmai_official",
   "geocode_confidence": "high",
   "caption_date": null
@@ -2369,6 +2881,11 @@
    "確認日": "2026-11-20",
    "金": "11:00〜22:00"
   },
+  "tags": [
+   "つけ麺"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "hiragana_no_gana",
   "geocode_confidence": "high",
   "caption_date": null
@@ -2397,6 +2914,14 @@
    "確認日": "2026-11-20",
    "金": "11:00〜23:00 LO.22:00"
   },
+  "tags": [
+   "海老",
+   "チャーハン",
+   "餃子",
+   "中華"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "kandou_gourmet_",
   "geocode_confidence": "high",
   "caption_date": null
@@ -2425,6 +2950,12 @@
    "確認日": "2026-11-20",
    "金": "12:00〜15:30 LO.15:00 / 17:30〜23:00 LO.22:00"
   },
+  "tags": [
+   "餃子",
+   "中華"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "araretan_24",
   "geocode_confidence": "high",
   "caption_date": null
@@ -2452,6 +2983,11 @@
    "確認日": "2026-11-20",
    "金": "11:00〜15:00 LO.14:30 / 18:00〜22:00 LO.21:30"
   },
+  "tags": [
+   "とんかつ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo._gourmet",
   "geocode_confidence": "high",
   "caption_date": null
@@ -2480,6 +3016,19 @@
    "祝": "13:00〜翌0:00",
    "金": "16:00〜翌0:00"
   },
+  "tags": [
+   "刺身",
+   "海老",
+   "唐揚げ",
+   "ユッケ",
+   "ピザ",
+   "居酒屋",
+   "日本酒",
+   "飲み放題",
+   "食べ放題"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "uniko_gurume",
   "geocode_confidence": "high",
   "caption_date": null
@@ -2508,6 +3057,13 @@
    "祝": "11:30〜15:00 LO.14:30 / 17:00〜21:30 LO.21:00",
    "金": "11:15〜15:00 LO.14:30 / 17:00〜22:30 LO.22:00"
   },
+  "tags": [
+   "カレー",
+   "ビリヤニ",
+   "インド料理"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo_dinner_miship",
   "geocode_confidence": "high",
   "caption_date": null
@@ -2535,6 +3091,12 @@
    "確認日": "2026-11-20",
    "金": "11:00〜翌5:00 LO.翌4:30"
   },
+  "tags": [
+   "ラーメン",
+   "丼"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "ramen_butakin",
   "geocode_confidence": "high",
   "caption_date": null
@@ -2562,6 +3124,12 @@
    "確認日": "2026-11-20",
    "金": "11:00〜15:00 / 17:00〜21:00"
   },
+  "tags": [
+   "タコス",
+   "海老"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "araretan_24",
   "geocode_confidence": "high",
   "caption_date": null
@@ -2589,6 +3157,13 @@
    "確認日": "2026-11-20",
    "金": "11:30〜15:30 / 18:00〜21:00"
   },
+  "tags": [
+   "まぜそば",
+   "ラーメン",
+   "中華"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo_dinner_miship",
   "geocode_confidence": "high",
   "caption_date": null
@@ -2605,12 +3180,16 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DKWcIL6zLAc/",
   "thumb": "DKWcIL6zLAc.jpg",
+  "tags": [
+   "まぜそば",
+   "ラーメン",
+   "中華"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo_dinner_miship",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認"
-  }
+  "caption_date": null
  },
  {
   "id": "DKWcIL6zLAc-3",
@@ -2636,6 +3215,13 @@
    "祝": "11:30〜21:45",
    "金": "11:30〜22:45"
   },
+  "tags": [
+   "まぜそば",
+   "ラーメン",
+   "中華"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo_dinner_miship",
   "geocode_confidence": "high",
   "caption_date": null
@@ -2664,6 +3250,12 @@
    "祝": "17:00〜23:00 LO.22:30",
    "金": "17:00〜23:00 LO.22:30"
   },
+  "tags": [
+   "鴨料理",
+   "鍋"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo_dinner_miship",
   "geocode_confidence": "high",
   "caption_date": null
@@ -2693,6 +3285,13 @@
    "祝": "15:00〜23:30",
    "金": "15:00〜翌5:00"
   },
+  "tags": [
+   "天ぷら",
+   "居酒屋",
+   "食べ放題"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "mogsuke_tokyo",
   "geocode_confidence": "high",
   "caption_date": null
@@ -2721,6 +3320,13 @@
    "確認日": "2026-11-20",
    "金": "16:00〜翌0:00 LO.23:30"
   },
+  "tags": [
+   "焼肉",
+   "ホルモン",
+   "居酒屋"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "gensen_gurume",
   "geocode_confidence": "high",
   "caption_date": null
@@ -2749,6 +3355,12 @@
    "祝": "17:00〜22:30 LO.22:00",
    "金": "17:00〜翌0:00 LO.23:00"
   },
+  "tags": [
+   "ワイン",
+   "バル"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo.spectre",
   "geocode_confidence": "high",
   "caption_date": null
@@ -2778,6 +3390,14 @@
    "祝": "11:00〜23:00",
    "金": "11:00〜15:00 LO.14:30 / 17:00〜23:00 LO.22:00"
   },
+  "tags": [
+   "刺身",
+   "カニ",
+   "しゃぶしゃぶ",
+   "丼"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "moto_pt_98",
   "geocode_confidence": "high",
   "caption_date": null
@@ -2807,6 +3427,11 @@
    "祝": "11:30〜15:00",
    "金": "17:00〜22:00"
   },
+  "tags": [
+   "油そば"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "umaimise_gyuchan",
   "geocode_confidence": "high",
   "caption_date": null
@@ -2823,12 +3448,16 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DLMxSwRTQP2/",
   "thumb": "DLMxSwRTQP2.jpg",
+  "tags": [
+   "ホルモン",
+   "ユッケ",
+   "韓国料理"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "yaokiya_78",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認"
-  }
+  "caption_date": null
  },
  {
   "id": "DJ_gEPmzACh",
@@ -2855,6 +3484,13 @@
    "祝": "11:00〜17:00 LO.16:30",
    "金": "11:00〜15:00 LO.14:30"
   },
+  "tags": [
+   "油そば",
+   "牡蠣",
+   "カフェ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "rinrin99999",
   "geocode_confidence": "high",
   "caption_date": null
@@ -2882,6 +3518,11 @@
    "確認日": "2026-11-20",
    "金": "11:00〜15:00 / 17:00〜21:00"
   },
+  "tags": [
+   "タコス"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "connect_tokyo_",
   "geocode_confidence": "high",
   "caption_date": null
@@ -2911,6 +3552,12 @@
    "祝": "定休日",
    "金": "12:00〜14:30 LO.13:30 / 17:00〜23:30 LO.23:00"
   },
+  "tags": [
+   "海老",
+   "ビストロ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "yaokiya_78",
   "geocode_confidence": "high",
   "caption_date": null
@@ -2939,6 +3586,12 @@
    "確認日": "2026-11-20",
    "金": "10:00〜22:00 LO.21:00"
   },
+  "tags": [
+   "ホルモン",
+   "定食"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "gourmet_uni_japan",
   "geocode_confidence": "high",
   "caption_date": null
@@ -2968,6 +3621,12 @@
    "祝": "12:00〜21:00",
    "金": "13:00〜21:00"
   },
+  "tags": [
+   "ポテト",
+   "カフェ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "yua_select",
   "geocode_confidence": "high",
   "caption_date": null
@@ -2997,6 +3656,12 @@
    "祝": "17:00〜翌0:00 LO.23:00",
    "金": "17:00〜翌3:00 LO.2:00"
   },
+  "tags": [
+   "ホルモン",
+   "居酒屋"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "gensen_gurume",
   "geocode_confidence": "high",
   "caption_date": null
@@ -3024,6 +3689,13 @@
    "確認日": "2026-11-20",
    "金": "16:30〜翌0:00"
   },
+  "tags": [
+   "ホルモン",
+   "串焼き",
+   "居酒屋"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "gensen_gurume",
   "geocode_confidence": "high",
   "caption_date": null
@@ -3040,12 +3712,15 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DI3a80fySkV/",
   "thumb": "DI3a80fySkV.jpg",
+  "tags": [
+   "旅館",
+   "温泉"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tochigi__gurume",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "宿泊施設（チェックイン15:00／チェックアウト11:00）"
-  }
+  "caption_date": null
  },
  {
   "id": "DIyKkXLTqMW",
@@ -3072,6 +3747,12 @@
    "祝": "11:00〜15:00 LO.15:00 / 17:00〜21:00 LO.21:00",
    "金": "11:00〜15:00 LO.15:00 / 17:00〜21:00 LO.21:00"
   },
+  "tags": [
+   "うどん",
+   "天ぷら"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "manpuku_gourmet24",
   "geocode_confidence": "high",
   "caption_date": null
@@ -3088,12 +3769,15 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DItBfmpzzhN/",
   "thumb": "DItBfmpzzhN.jpg",
+  "tags": [
+   "ケーキ",
+   "カフェ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "mogsuke_tokyo",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認"
-  }
+  "caption_date": null
  },
  {
   "id": "DItBfmpzzhN-2",
@@ -3107,12 +3791,15 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DItBfmpzzhN/",
   "thumb": "DItBfmpzzhN.jpg",
+  "tags": [
+   "ケーキ",
+   "カフェ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "mogsuke_tokyo",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認"
-  }
+  "caption_date": null
  },
  {
   "id": "DIgF55FS6dQ",
@@ -3137,6 +3824,11 @@
    "確認日": "2026-11-20",
    "金": "17:00〜23:00"
   },
+  "tags": [
+   "ジンギスカン"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "gensen_gurume",
   "geocode_confidence": "high",
   "caption_date": null
@@ -3165,6 +3857,11 @@
    "確認日": "2026-11-20",
    "金": "11:30〜14:30 / 17:00〜23:00 LO.22:00"
   },
+  "tags": [
+   "ケーキ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "yu_i_nsta",
   "geocode_confidence": "high",
   "caption_date": null
@@ -3193,6 +3890,13 @@
    "祝": "定休日",
    "金": "17:00〜翌0:00 LO.23:00"
   },
+  "tags": [
+   "ラーメン",
+   "焼肉",
+   "ホルモン"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "chill_gourmet_sauna",
   "geocode_confidence": "high",
   "caption_date": null
@@ -3222,6 +3926,11 @@
    "祝": "17:00〜23:30",
    "金": "17:30〜23:30"
   },
+  "tags": [
+   "焼鳥"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "yaokiya_78",
   "geocode_confidence": "high",
   "caption_date": null
@@ -3250,6 +3959,13 @@
    "祝": "定休日",
    "金": "17:00〜23:00 LO.22:00"
   },
+  "tags": [
+   "マグロ",
+   "ハンバーグ",
+   "ビストロ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "p.pote__",
   "geocode_confidence": "high",
   "caption_date": null
@@ -3277,6 +3993,11 @@
    "確認日": "2026-11-20",
    "金": "17:00〜24:00"
   },
+  "tags": [
+   "居酒屋"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "moto_pt_98",
   "geocode_confidence": "high",
   "caption_date": null
@@ -3305,6 +4026,13 @@
    "確認日": "2026-11-20",
    "金": "16:00〜23:00 LO.22:00"
   },
+  "tags": [
+   "焼肉",
+   "ユッケ",
+   "丼"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "connect_tokyo_",
   "geocode_confidence": "high",
   "caption_date": null
@@ -3334,6 +4062,11 @@
    "祝": "12:00〜15:30 LO.13:30 / 18:00〜22:30 LO.20:00",
    "金": "12:00〜15:30 LO.13:30 / 18:00〜22:30 LO.20:00"
   },
+  "tags": [
+   "フレンチ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "gensen_gurume",
   "geocode_confidence": "high",
   "caption_date": null
@@ -3361,6 +4094,17 @@
    "確認日": "2026-11-20",
    "金": "17:00〜24:00"
   },
+  "tags": [
+   "マグロ",
+   "カニ",
+   "チャーハン",
+   "イタリアン",
+   "居酒屋",
+   "ビストロ",
+   "ワイン"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tomopiii____",
   "geocode_confidence": "high",
   "caption_date": null
@@ -3390,6 +4134,12 @@
    "祝": "12:00〜翌2:00 LO.翌1:30",
    "金": "15:00〜翌3:00 LO.翌2:30"
   },
+  "tags": [
+   "居酒屋",
+   "飲み放題"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo._gourmet",
   "geocode_confidence": "high",
   "caption_date": null
@@ -3419,6 +4169,14 @@
    "祝": "24時間営業",
    "金": "24時間営業"
   },
+  "tags": [
+   "海鮮",
+   "海老",
+   "ユッケ",
+   "韓国料理"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "minsu_gourmet",
   "geocode_confidence": "high",
   "caption_date": null
@@ -3447,6 +4205,12 @@
    "確認日": "2026-11-20",
    "金": "11:30〜15:00 LO.14:30 / 17:00〜21:00 LO.20:30"
   },
+  "tags": [
+   "定食",
+   "サバ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "gachiumai",
   "geocode_confidence": "high",
   "caption_date": null
@@ -3474,6 +4238,14 @@
    "確認日": "2026-11-20",
    "金": "16:00〜23:00 LO.22:00"
   },
+  "tags": [
+   "刺身",
+   "海老",
+   "居酒屋",
+   "日本酒"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "issho.gourmet",
   "geocode_confidence": "high",
   "caption_date": null
@@ -3502,6 +4274,12 @@
    "確認日": "2026-11-20",
    "金": "12:00〜23:00"
   },
+  "tags": [
+   "寿司",
+   "食べ放題"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo_highcosper_gourmet",
   "geocode_confidence": "high",
   "caption_date": null
@@ -3518,13 +4296,23 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DHiLiqgTapk/",
   "thumb": "DHiLiqgTapk.jpg",
+  "tags": [
+   "ホルモン",
+   "釜飯",
+   "餃子",
+   "おでん",
+   "イタリアン",
+   "中華",
+   "居酒屋",
+   "ビストロ",
+   "ワイン",
+   "飲み放題"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tomopiii____",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認",
-   "確認日": "2026-11-20"
-  }
+  "caption_date": null
  },
  {
   "id": "DB8rIiaPEA7",
@@ -3551,6 +4339,11 @@
    "祝": "11:30〜23:00 LO.21:00",
    "金": "11:30〜15:00 LO.14:30 / 17:00〜23:00 LO.22:00"
   },
+  "tags": [
+   "焼肉"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "connect_tokyo_",
   "geocode_confidence": "high",
   "caption_date": null
@@ -3567,13 +4360,16 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DEmosjOSCI5/",
   "thumb": "DEmosjOSCI5.jpg",
+  "tags": [
+   "中華",
+   "チャーハン",
+   "定食"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyogourmet3",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認",
-   "確認日": "2026-11-20"
-  }
+  "caption_date": null
  },
  {
   "id": "DCTp2pYquWQ",
@@ -3599,6 +4395,19 @@
    "確認日": "2026-11-20",
    "金": "11:00〜22:30"
   },
+  "tags": [
+   "海鮮丼",
+   "海鮮",
+   "マグロ",
+   "カニ",
+   "牡蠣",
+   "海老",
+   "BBQ",
+   "飲み放題",
+   "食べ放題"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "koji__gourmet",
   "geocode_confidence": "high",
   "caption_date": null
@@ -3626,6 +4435,13 @@
    "確認日": "2026-11-20",
    "金": "12:30〜14:30 / 18:00〜22:30"
   },
+  "tags": [
+   "寿司",
+   "海老",
+   "日本酒"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo_dinner_miship",
   "geocode_confidence": "high",
   "caption_date": null
@@ -3654,6 +4470,12 @@
    "確認日": "2026-11-20",
    "金": "12:00〜翌6:00 LO.翌5:00"
   },
+  "tags": [
+   "焼肉",
+   "ユッケ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "connect_tokyo_",
   "geocode_confidence": "high",
   "caption_date": null
@@ -3681,6 +4503,12 @@
    "確認日": "2026-11-20",
    "金": "11:00〜15:00 / 17:00〜21:00"
   },
+  "tags": [
+   "ハンバーグ",
+   "定食"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "captain.o.gourmet",
   "geocode_confidence": "high",
   "caption_date": null
@@ -3709,6 +4537,14 @@
    "確認日": "2026-11-20",
    "金": "12:00〜23:00"
   },
+  "tags": [
+   "寿司",
+   "牡蠣",
+   "肉寿司",
+   "食べ放題"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "kakitowagyunodorei",
   "geocode_confidence": "high",
   "caption_date": null
@@ -3725,13 +4561,15 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DEo6Za7TBBl/",
   "thumb": "DEo6Za7TBBl.jpg",
+  "tags": [
+   "寿司",
+   "食べ放題"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo_dinner_miship",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認",
-   "確認日": "2026-11-20"
-  }
+  "caption_date": null
  },
  {
   "id": "DD6scNyz3Z3",
@@ -3757,6 +4595,12 @@
    "確認日": "2026-11-20",
    "金": "15:00〜翌4:00"
   },
+  "tags": [
+   "プリン",
+   "カフェ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "wani1029_gourmet",
   "geocode_confidence": "high",
   "caption_date": null
@@ -3773,13 +4617,17 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DGfc-ekyqV5/",
   "thumb": "DGfc-ekyqV5.jpg",
+  "tags": [
+   "うどん",
+   "すき焼き",
+   "おにぎり",
+   "カフェ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "code1_993",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認",
-   "確認日": "2026-11-20"
-  }
+  "caption_date": null
  },
  {
   "id": "DHdhiapyuz_",
@@ -3805,6 +4653,11 @@
    "確認日": "2026-11-20",
    "金": "11:30〜15:00 LO.14:00 / 17:00〜23:00 LO.22:00"
   },
+  "tags": [
+   "ピザ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "ma_sa_cafe",
   "geocode_confidence": "high",
   "caption_date": null
@@ -3834,6 +4687,11 @@
    "祝": "12:00〜15:00 LO.14:00 / 17:30〜22:00 LO.21:00",
    "金": "11:00〜14:30 LO.14:00 / 17:30〜23:00 LO.22:00"
   },
+  "tags": [
+   "居酒屋"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "issho.gourmet",
   "geocode_confidence": "high",
   "caption_date": null
@@ -3863,6 +4721,11 @@
    "祝": "定休日",
    "金": "17:00〜23:00"
   },
+  "tags": [
+   "居酒屋"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "issho.gourmet",
   "geocode_confidence": "high",
   "caption_date": null
@@ -3891,6 +4754,11 @@
    "確認日": "2026-11-20",
    "金": "18:00〜24:00"
   },
+  "tags": [
+   "居酒屋"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "issho.gourmet",
   "geocode_confidence": "high",
   "caption_date": null
@@ -3920,6 +4788,11 @@
    "祝": "17:00〜翌1:00 LO.0:00",
    "金": "17:00〜翌2:00 LO.1:00"
   },
+  "tags": [
+   "居酒屋"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "issho.gourmet",
   "geocode_confidence": "high",
   "caption_date": null
@@ -3947,6 +4820,11 @@
    "確認日": "2026-11-20",
    "金": "17:30〜23:30"
   },
+  "tags": [
+   "居酒屋"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "issho.gourmet",
   "geocode_confidence": "high",
   "caption_date": null
@@ -3974,6 +4852,11 @@
    "確認日": "2026-11-20",
    "金": "11:45〜15:00 / 17:30〜21:00"
   },
+  "tags": [
+   "ラーメン"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "gensen_gurume",
   "geocode_confidence": "high",
   "caption_date": null
@@ -4001,6 +4884,12 @@
    "確認日": "2026-11-20",
    "金": "11:30〜21:00 LO.20:30"
   },
+  "tags": [
+   "蕎麦",
+   "天ぷら"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo_dinner_miship",
   "geocode_confidence": "high",
   "caption_date": null
@@ -4030,6 +4919,17 @@
    "祝": "15:00〜24:00",
    "金": "17:00〜24:00"
   },
+  "tags": [
+   "刺身",
+   "カニ",
+   "鍋",
+   "土鍋ご飯",
+   "釜飯",
+   "おにぎり",
+   "日本酒"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyogourmet3",
   "geocode_confidence": "high",
   "caption_date": null
@@ -4046,12 +4946,16 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DDRSTatTKD9/",
   "thumb": "DDRSTatTKD9.jpg",
+  "tags": [
+   "刺身",
+   "海鮮",
+   "居酒屋"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "mo_e_te_gourmet",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認"
-  }
+  "caption_date": null
  },
  {
   "id": "C9eZrg2p5aw",
@@ -4077,6 +4981,15 @@
    "確認日": "2026-11-20",
    "金": "17:00〜23:30 LO.22:30"
   },
+  "tags": [
+   "刺身",
+   "海鮮",
+   "海老",
+   "居酒屋",
+   "ビストロ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "mogsuke_tokyo",
   "geocode_confidence": "high",
   "caption_date": null
@@ -4093,12 +5006,14 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DGaVvUgS7i4/",
   "thumb": "DGaVvUgS7i4.jpg",
+  "tags": [
+   "タコス"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyogourmet3",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認"
-  }
+  "caption_date": null
  },
  {
   "id": "DHiGfwzz8iR",
@@ -4112,12 +5027,14 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DHiGfwzz8iR/",
   "thumb": "DHiGfwzz8iR.jpg",
+  "tags": [
+   "カフェ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "mogsuke_tokyo",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認"
-  }
+  "caption_date": null
  },
  {
   "id": "DHdgYXASIqN",
@@ -4131,12 +5048,14 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DHdgYXASIqN/",
   "thumb": "DHdgYXASIqN.jpg",
+  "tags": [
+   "カフェ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "browncafetour",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認"
-  }
+  "caption_date": null
  },
  {
   "id": "DHdIIF5yuac",
@@ -4162,6 +5081,11 @@
    "確認日": "2026-11-20",
    "金": "11:00〜17:00"
   },
+  "tags": [
+   "カフェ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "mgtr_gourmet",
   "geocode_confidence": "high",
   "caption_date": null
@@ -4190,6 +5114,11 @@
    "確認日": "2026-11-20",
    "金": "12:00〜翌5:00 LO.翌4:00"
   },
+  "tags": [
+   "カフェ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "mogsuke_tokyo",
   "geocode_confidence": "high",
   "caption_date": null
@@ -4206,12 +5135,20 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DHdcY_cTwAa/",
   "thumb": "DHdcY_cTwAa.jpg",
+  "tags": [
+   "ラーメン",
+   "焼鳥",
+   "もつ鍋",
+   "丼",
+   "居酒屋",
+   "飲み放題",
+   "食べ放題"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "connect_tokyo_",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認"
-  }
+  "caption_date": null
  },
  {
   "id": "DHYcAGAydTo",
@@ -4238,6 +5175,13 @@
    "祝": "11:30〜15:00 LO.14:30 / 17:00〜23:00 LO.22:00",
    "金": "18:00〜23:00 LO.22:00"
   },
+  "tags": [
+   "パスタ",
+   "イタリアン",
+   "バル"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "kandou_gourmet_",
   "geocode_confidence": "high",
   "caption_date": null
@@ -4266,6 +5210,13 @@
    "確認日": "2026-11-20",
    "金": "11:30〜14:30 / 17:00〜22:30"
   },
+  "tags": [
+   "パスタ",
+   "ローストビーフ",
+   "イタリアン"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo_cafe_mens",
   "geocode_confidence": "high",
   "caption_date": null
@@ -4294,6 +5245,13 @@
    "確認日": "2026-11-20",
    "金": "16:30〜22:40 LO.22:10"
   },
+  "tags": [
+   "焼肉",
+   "ユッケ",
+   "食べ放題"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo_dinner_miship",
   "geocode_confidence": "high",
   "caption_date": null
@@ -4310,12 +5268,14 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DHOBeUzTOU6/",
   "thumb": "DHOBeUzTOU6.jpg",
+  "tags": [
+   "うどん"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "moto_pt_98",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認"
-  }
+  "caption_date": null
  },
  {
   "id": "DHLdOJHTGYR",
@@ -4341,6 +5301,11 @@
    "出典": "公式サイト",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "お好み焼き"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "connect_tokyo_",
   "geocode_confidence": "high",
   "caption_date": null
@@ -4369,6 +5334,11 @@
    "確認日": "2026-11-20",
    "金": "11:00〜15:00 / 17:00〜21:00"
   },
+  "tags": [
+   "タコス"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "guru_taku",
   "geocode_confidence": "high",
   "caption_date": null
@@ -4396,6 +5366,12 @@
    "確認日": "2026-11-20",
    "金": "11:30〜15:00 LO.14:30 / 17:00〜21:30 LO.21:00"
   },
+  "tags": [
+   "牛タン",
+   "定食"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo_highcosper_gourmet",
   "geocode_confidence": "high",
   "caption_date": null
@@ -4423,6 +5399,12 @@
    "確認日": "2026-11-20",
    "金": "16:00〜23:30"
   },
+  "tags": [
+   "ラーメン",
+   "居酒屋"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo_dinner_miship",
   "geocode_confidence": "high",
   "caption_date": null
@@ -4439,12 +5421,15 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DGwvfldTjPH/",
   "thumb": "DGwvfldTjPH.jpg",
+  "tags": [
+   "和食",
+   "居酒屋"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "harapeko_fufu",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認"
-  }
+  "caption_date": null
  },
  {
   "id": "DGxmxGWz5HQ",
@@ -4458,12 +5443,15 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DGxmxGWz5HQ/",
   "thumb": "DGxmxGWz5HQ.jpg",
+  "tags": [
+   "ラーメン",
+   "海老"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "ramen_butakin",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認"
-  }
+  "caption_date": null
  },
  {
   "id": "DDwrqJxSmKz",
@@ -4477,12 +5465,16 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DDwrqJxSmKz/",
   "thumb": "DDwrqJxSmKz.jpg",
+  "tags": [
+   "チーズケーキ",
+   "ケーキ",
+   "カフェ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyogourmet3",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認"
-  }
+  "caption_date": null
  },
  {
   "id": "DDmMnhFzm2o",
@@ -4508,6 +5500,11 @@
    "確認日": "2026-11-20",
    "金": "17:30〜23:00 LO.22:20"
   },
+  "tags": [
+   "ピザ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "connect_tokyo_",
   "geocode_confidence": "high",
   "caption_date": null
@@ -4535,6 +5532,13 @@
    "確認日": "2026-11-20",
    "金": "17:00〜23:00"
   },
+  "tags": [
+   "鍋",
+   "土鍋ご飯",
+   "居酒屋"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyogourmet3",
   "geocode_confidence": "high",
   "caption_date": null
@@ -4563,6 +5567,13 @@
    "確認日": "2026-11-20",
    "金": "18:00〜23:00 LO.22:00"
   },
+  "tags": [
+   "パスタ",
+   "イタリアン",
+   "ワイン"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "connect_tokyo_",
   "geocode_confidence": "high",
   "caption_date": null
@@ -4591,6 +5602,11 @@
    "確認日": "2026-11-20",
    "金": "11:30〜14:30 / 17:00〜20:00"
   },
+  "tags": [
+   "油そば"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "menya_mikan",
   "geocode_confidence": "high",
   "caption_date": null
@@ -4620,6 +5636,15 @@
    "祝": "15:00〜22:00 LO.21:00",
    "金": "15:00〜22:00 LO.21:00"
   },
+  "tags": [
+   "寿司",
+   "刺身",
+   "マグロ",
+   "牡蠣",
+   "海老"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "yuichi_eats",
   "geocode_confidence": "high",
   "caption_date": null
@@ -4648,6 +5673,12 @@
    "確認日": "2026-11-20",
    "金": "11:00〜21:30"
   },
+  "tags": [
+   "ラーメン",
+   "中華"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "nana_gourmet_tokyo",
   "geocode_confidence": "high",
   "caption_date": null
@@ -4677,6 +5708,13 @@
    "出典": "公式サイト",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "焼肉",
+   "ユッケ",
+   "丼"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "hirokiya.official",
   "geocode_confidence": "high",
   "caption_date": null
@@ -4704,6 +5742,12 @@
    "確認日": "2026-11-20",
    "金": "11:30〜翌1:00"
   },
+  "tags": [
+   "中華",
+   "ラーメン"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "gachiumai",
   "geocode_confidence": "high",
   "caption_date": null
@@ -4732,6 +5776,12 @@
    "確認日": "2026-11-20",
    "金": "17:00〜23:00"
   },
+  "tags": [
+   "寿司",
+   "マグロ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "ol_maruko",
   "geocode_confidence": "high",
   "caption_date": null
@@ -4760,6 +5810,11 @@
    "確認日": "2026-11-20",
    "金": "11:30〜翌2:00"
   },
+  "tags": [
+   "バー"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "koi_gantsu_tokyo",
   "geocode_confidence": "high",
   "caption_date": null
@@ -4787,6 +5842,12 @@
    "確認日": "2026-11-20",
    "金": "11:30〜14:00 / 18:00〜21:00"
   },
+  "tags": [
+   "牡蠣",
+   "和食"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "bunbun_eatlog",
   "geocode_confidence": "high",
   "caption_date": null
@@ -4803,12 +5864,15 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DByIHwbSJ2Q/",
   "thumb": "DByIHwbSJ2Q.jpg",
+  "tags": [
+   "ホテル",
+   "バー"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "citylife_yoshi",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "ホテル施設のため、レストラン・ラウンジごとに営業時間が異なる"
-  }
+  "caption_date": null
  },
  {
   "id": "DY9cxIqIEsh",
@@ -4835,6 +5899,12 @@
    "祝": "10:00〜20:00",
    "金": "13:00〜18:00"
   },
+  "tags": [
+   "カフェ",
+   "手紙"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "xfzt2ksx",
   "geocode_confidence": "high",
   "caption_date": null
@@ -4862,6 +5932,11 @@
    "確認日": "2026-11-20",
    "金": "8:00〜18:30"
   },
+  "tags": [
+   "カフェ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "hiyori_shokuyoku_kiroku",
   "geocode_confidence": "high",
   "caption_date": null
@@ -4890,6 +5965,11 @@
    "確認日": "2026-11-20",
    "金": "11:00〜21:00"
   },
+  "tags": [
+   "プリン"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "naaahiii13",
   "geocode_confidence": "high",
   "caption_date": null
@@ -4917,6 +5997,11 @@
    "確認日": "2026-11-20",
    "金": "16:00〜22:30 LO.22:00"
   },
+  "tags": [
+   "寿司"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "wagokoro10000",
   "geocode_confidence": "high",
   "caption_date": null
@@ -4946,6 +6031,15 @@
    "祝": "12:00〜15:00 / 18:00〜23:00",
    "金": "12:00〜15:00 / 18:00〜23:00"
   },
+  "tags": [
+   "蕎麦",
+   "パスタ",
+   "牡蠣",
+   "フレンチ",
+   "ワイン"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo_gourmet_info",
   "geocode_confidence": "high",
   "caption_date": null
@@ -4975,6 +6069,13 @@
    "祝": "11:00〜15:00 LO.14:30 / 17:00〜22:00 LO.21:30",
    "金": "11:00〜15:00 LO.14:30 / 17:00〜22:30 LO.22:00"
   },
+  "tags": [
+   "ラーメン",
+   "丼",
+   "中華"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "ramen_shin_blog",
   "geocode_confidence": "high",
   "caption_date": null
@@ -5004,6 +6105,12 @@
    "祝": "6:00〜8:00（朝風呂・最終受付 7:00） / 10:00〜翌1:00（最終受付 24:00）",
    "金": "10:00〜翌8:00（最終受付 翌7:00）"
   },
+  "tags": [
+   "サウナ",
+   "温泉"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "holidaysauna",
   "geocode_confidence": "high",
   "caption_date": null
@@ -5033,6 +6140,13 @@
    "祝": "12:00〜14:00 / 18:00〜23:00",
    "金": "12:00〜14:00 / 18:00〜23:00"
   },
+  "tags": [
+   "刺身",
+   "カニ",
+   "しゃぶしゃぶ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tabe_megumi",
   "geocode_confidence": "high",
   "caption_date": null
@@ -5061,6 +6175,14 @@
    "祝": "11:30〜22:00 LO.20:00",
    "金": "11:30〜15:00 LO.14:00 / 17:30〜23:00 LO.22:00"
   },
+  "tags": [
+   "ピザ",
+   "パスタ",
+   "イタリアン",
+   "ワイン"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "akane0726",
   "geocode_confidence": "high",
   "caption_date": null
@@ -5089,6 +6211,13 @@
    "確認日": "2026-11-20",
    "金": "11:30〜14:30 / 18:00〜22:00"
   },
+  "tags": [
+   "つけ麺",
+   "ラーメン",
+   "海老"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "dashinotorico",
   "geocode_confidence": "high",
   "caption_date": null
@@ -5117,6 +6246,16 @@
    "祝": "11:30〜14:30 LO.14:00 / 17:00〜22:30 LO.21:30",
    "金": "11:30〜14:30 LO.14:00 / 17:30〜23:00 LO.22:00"
   },
+  "tags": [
+   "うどん",
+   "海鮮丼",
+   "海鮮",
+   "マグロ",
+   "和食",
+   "居酒屋"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "akane0726",
   "geocode_confidence": "high",
   "caption_date": null
@@ -5133,13 +6272,17 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DITFJhKJ0ri/",
   "thumb": "DITFJhKJ0ri.jpg",
+  "tags": [
+   "中華",
+   "海老",
+   "ホルモン",
+   "クラフトビール"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "not_kanhome",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認",
-   "確認日": "2026-11-20"
-  }
+  "caption_date": null
  },
  {
   "id": "DIqJgHlyqWp",
@@ -5153,13 +6296,15 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DIqJgHlyqWp/",
   "thumb": "DIqJgHlyqWp.jpg",
+  "tags": [
+   "クラブ",
+   "バー"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "wakaxinxi",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認",
-   "確認日": "2026-11-20"
-  }
+  "caption_date": null
  },
  {
   "id": "DIL5XX6PHTB",
@@ -5186,6 +6331,14 @@
    "祝": "18:00〜23:00",
    "金": "18:00〜23:00"
   },
+  "tags": [
+   "刺身",
+   "水炊き",
+   "居酒屋",
+   "日本酒"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "pooo_chan23",
   "geocode_confidence": "high",
   "caption_date": null
@@ -5202,13 +6355,14 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DDt26IQz6dt/",
   "thumb": "DDt26IQz6dt.jpg",
+  "tags": [
+   "プラネタリウム"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "yura.odkk",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認",
-   "確認日": "2026-11-20"
-  }
+  "caption_date": null
  },
  {
   "id": "DAS9U72BThw",
@@ -5222,13 +6376,16 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DAS9U72BThw/",
   "thumb": "DAS9U72BThw.jpg",
+  "tags": [
+   "パンケーキ",
+   "カレー",
+   "カフェ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "indocurryko",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認",
-   "確認日": "2026-11-20"
-  }
+  "caption_date": null
  },
  {
   "id": "DGK9tqGP4W_",
@@ -5255,6 +6412,13 @@
    "祝": "8:00〜10:30 / 11:00〜23:00",
    "金": "8:00〜10:30 / 11:00〜23:00"
   },
+  "tags": [
+   "パンケーキ",
+   "コーヒー",
+   "カフェ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo_cafe_kou",
   "geocode_confidence": "high",
   "caption_date": null
@@ -5283,6 +6447,12 @@
    "祝": "7:00〜21:00",
    "金": "7:00〜21:00"
   },
+  "tags": [
+   "コーヒー",
+   "カフェ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo_cafe_kou",
   "geocode_confidence": "high",
   "caption_date": null
@@ -5312,6 +6482,12 @@
    "祝": "7:00〜23:00 LO.22:00",
    "金": "7:00〜23:00 LO.22:00"
   },
+  "tags": [
+   "コーヒー",
+   "カフェ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo_cafe_kou",
   "geocode_confidence": "high",
   "caption_date": null
@@ -5341,6 +6517,11 @@
    "祝": "16:00〜翌5:00 LO.翌4:00",
    "金": "16:00〜翌5:00 LO.翌4:00"
   },
+  "tags": [
+   "バー"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "koi_gantsu_tokyo",
   "geocode_confidence": "high",
   "caption_date": null
@@ -5370,6 +6551,11 @@
    "祝": "18:00〜23:30 LO.22:30",
    "金": "18:00〜23:30 LO.22:30"
   },
+  "tags": [
+   "バー"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "koi_gantsu_tokyo",
   "geocode_confidence": "high",
   "caption_date": null
@@ -5386,13 +6572,14 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DXgmnq7ka1q/",
   "thumb": "DXgmnq7ka1q.jpg",
+  "tags": [
+   "海鮮"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "life__of__tokyo",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認",
-   "確認日": "2026-11-20"
-  }
+  "caption_date": null
  },
  {
   "id": "DX_rgOvSQaZ",
@@ -5419,6 +6606,11 @@
    "祝": "11:00〜19:30",
    "金": "11:00〜19:30"
   },
+  "tags": [
+   "カメラ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "xfzt2ksx",
   "geocode_confidence": "high",
   "caption_date": null
@@ -5448,6 +6640,11 @@
    "祝": "8:00〜24:00",
    "金": "8:00〜24:00"
   },
+  "tags": [
+   "展望"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "hiziri_travel",
   "geocode_confidence": "high",
   "caption_date": null
@@ -5477,6 +6674,11 @@
    "祝": "10:00〜21:00",
    "金": "10:00〜21:00"
   },
+  "tags": [
+   "ミュージアム"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "hiziri_travel",
   "geocode_confidence": "high",
   "caption_date": null
@@ -5493,14 +6695,15 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DXgk3eeAR_x/",
   "thumb": "DXgk3eeAR_x.jpg",
+  "tags": [
+   "旅館",
+   "温泉"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "miewalk_official",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "宿泊施設（要予約）。チェックイン15:00／チェックアウト10:00",
-   "出典": "公式サイト",
-   "確認日": "2026-11-20"
-  }
+  "caption_date": null
  },
  {
   "id": "DX1T5O5yxQR",
@@ -5527,6 +6730,13 @@
    "祝": "11:00〜16:00 LO.14:00 / 18:00〜21:00 LO.19:00",
    "金": "11:00〜16:00 LO.14:00 / 18:00〜21:00 LO.19:00"
   },
+  "tags": [
+   "川床",
+   "温泉",
+   "旅館"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "katsuo0525",
   "geocode_confidence": "high",
   "caption_date": null
@@ -5556,6 +6766,12 @@
    "祝": "11:00〜16:00",
    "金": "11:00〜16:00"
   },
+  "tags": [
+   "川床",
+   "カフェ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "katsuo0525",
   "geocode_confidence": "high",
   "caption_date": null
@@ -5572,13 +6788,16 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DX1T5O5yxQR/",
   "thumb": "DX1T5O5yxQR.jpg",
+  "tags": [
+   "川床",
+   "そうめん",
+   "和食"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "katsuo0525",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認（公式サイトに営業時間・営業期間の記載なし。川床の季節営業の可能性あり）",
-   "確認日": "2026-11-20"
-  }
+  "caption_date": null
  },
  {
   "id": "DUvEJ3okoac",
@@ -5592,13 +6811,15 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DUvEJ3okoac/",
   "thumb": "DUvEJ3okoac.jpg",
+  "tags": [
+   "旅館",
+   "温泉"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "travel_lifeman",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "宿泊施設（要予約）",
-   "確認日": "2026-11-20"
-  }
+  "caption_date": null
  },
  {
   "id": "DH8IUpzzuim",
@@ -5612,14 +6833,16 @@
   "source": "Instagram",
   "instagramUrl": "https://www.instagram.com/reel/DH8IUpzzuim/",
   "thumb": "DH8IUpzzuim.jpg",
+  "tags": [
+   "旅館",
+   "温泉",
+   "サウナ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "misa_lifestyle_",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "宿泊施設（要予約）。チェックイン13:00〜18:00／チェックアウト11:00",
-   "出典": "楽天トラベル",
-   "確認日": "2026-11-20"
-  }
+  "caption_date": null
  },
  {
   "id": "DJWSlEoTqAf",
@@ -5646,6 +6869,11 @@
    "祝": "7:00〜21:00",
    "金": "7:00〜21:00"
   },
+  "tags": [
+   "温泉"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "sauna_ao",
   "geocode_confidence": "high",
   "caption_date": null
@@ -5675,6 +6903,12 @@
    "祝": "10:00〜18:00",
    "金": "10:00〜18:00"
   },
+  "tags": [
+   "植物園",
+   "水族館"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "baetabi_kento",
   "geocode_confidence": "high",
   "caption_date": null
@@ -5705,6 +6939,13 @@
    "出典": "公式サイト",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "タルト",
+   "ケーキ",
+   "カフェ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "mew_odekake",
   "geocode_confidence": "high",
   "caption_date": null
@@ -5733,6 +6974,11 @@
    "備考": "定休日は未確認",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "寿司"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "morimiyasan",
   "geocode_confidence": "high",
   "caption_date": null
@@ -5762,6 +7008,14 @@
    "出典": "リール記載",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "中華",
+   "チャーハン",
+   "餃子",
+   "ラーメン"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "holiday_goodfoods",
   "geocode_confidence": "high",
   "caption_date": null
@@ -5789,6 +7043,11 @@
    "日": "12:00〜15:00 / 17:00〜21:30",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "海鮮"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "chapter_tokyo11",
   "geocode_confidence": "high",
   "caption_date": null
@@ -5816,6 +7075,12 @@
    "日": "定休日",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "海鮮",
+   "刺身"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "kobegurumemahiro",
   "geocode_confidence": "high",
   "caption_date": null
@@ -5846,6 +7111,13 @@
    "備考": "最終入店21:30。年中無休",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "カニ",
+   "寿司",
+   "食べ放題"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "kanizanmai_official",
   "geocode_confidence": "high",
   "caption_date": null
@@ -5874,6 +7146,11 @@
    "備考": "最終受付は屋外16:00／屋内16:15。年中無休",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "宝石発掘"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "cheethann3",
   "geocode_confidence": "high",
   "caption_date": null
@@ -5891,13 +7168,14 @@
   "instagramUrl": "https://www.instagram.com/reel/DelWmZJBUOA/",
   "thumb": "DelWmZJBUOA.jpg",
   "wishlist": true,
+  "tags": [
+   "滝"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "micotrip_kantou",
   "geocode_confidence": "low",
-  "caption_date": null,
-  "hours": {
-   "備考": "滝の見学は無料・年中無休。道沿いのお休み処（つり堀黒山園）は9:30〜17:00、冬季不定休・悪天候時は休業",
-   "確認日": "2026-11-20"
-  }
+  "caption_date": null
  },
  {
   "id": "De_m7aYT3Yf",
@@ -5923,6 +7201,11 @@
    "備考": "発掘エリアの時間（最終受付16:30）。BBQは11:00〜17:00（最終受付15:00）。営業日・時間は時期により変動するため公式サイトで要確認",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "カフェ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "ari_mama_trip",
   "geocode_confidence": "high",
   "caption_date": null
@@ -5951,6 +7234,11 @@
    "備考": "第1火曜日も定休日（祝日の場合は営業し翌日休み）。エサ釣り受付は冬季15:00まで",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "釣り"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tama_cafelife",
   "geocode_confidence": "high",
   "caption_date": null
@@ -5979,6 +7267,11 @@
    "備考": "4〜11月は8:30〜16:30、12〜3月は8:30〜16:00。定休日は3〜11月が月曜、12〜2月は月・火曜と年末年始（火曜は冬季のみ定休）。受付終了は季節により15:00／14:30",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "釣り"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo_gourmet_dinner59",
   "geocode_confidence": "high",
   "caption_date": null
@@ -6007,6 +7300,11 @@
    "備考": "最終入館17:30。年中無休（1月にメンテナンス休業あり）。繁忙期は開館が早まる日あり",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "水族館"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "micotrip_kantou",
   "geocode_confidence": "high",
   "caption_date": null
@@ -6035,6 +7333,11 @@
    "備考": "最終入場16:40。休園日は時期により変動（繁忙期は月曜のみ、閑散期は月・火・水曜）。年末年始（12/28〜1/4）も休園。訪問前に公式の開園カレンダーで要確認",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "公園"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "saitama_matome",
   "geocode_confidence": "high",
   "caption_date": null
@@ -6064,6 +7367,12 @@
    "備考": "完全予約制",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "定食",
+   "和食"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "ohken0630",
   "geocode_confidence": "high",
   "caption_date": null
@@ -6094,6 +7403,13 @@
    "備考": "不定休",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "手羽先",
+   "唐揚げ",
+   "居酒屋"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyogourmet3",
   "geocode_confidence": "high",
   "caption_date": null
@@ -6123,6 +7439,12 @@
    "備考": "定休日は施設（シャポー小岩）に準ずる",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "洋食",
+   "カフェ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo_manzoku_gourmet",
   "geocode_confidence": "high",
   "caption_date": null
@@ -6151,6 +7473,12 @@
    "備考": "朝9:00〜11:00／昼11:00〜16:00。定休日なし",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "定食",
+   "海鮮"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "meshiyaotatsu",
   "geocode_confidence": "low",
   "caption_date": null
@@ -6181,6 +7509,11 @@
    "出典": "リール記載",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "中華"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyo_manzoku_gourmet",
   "geocode_confidence": "high",
   "caption_date": null
@@ -6210,6 +7543,11 @@
    "備考": "定休日なし",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "焼肉"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "ushigoku",
   "geocode_confidence": "high",
   "caption_date": null
@@ -6240,6 +7578,11 @@
    "備考": "定休日なし",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "とんかつ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "manpuku_gourmet24",
   "geocode_confidence": "high",
   "caption_date": null
@@ -6269,6 +7612,14 @@
    "備考": "不定休",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "蕎麦",
+   "鴨料理",
+   "居酒屋",
+   "丼"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "shinumade_gourmet",
   "geocode_confidence": "high",
   "caption_date": null
@@ -6299,6 +7650,11 @@
    "備考": "定休日は未確認",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "中華"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "araretan_24",
   "geocode_confidence": "high",
   "caption_date": null
@@ -6330,6 +7686,11 @@
    "出典": "リール記載",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "カフェ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "ma_sa_cafe",
   "geocode_confidence": "high",
   "caption_date": null
@@ -6358,6 +7719,11 @@
    "備考": "7〜9月は9:00〜18:00。火曜が祝日の場合は営業。年末年始（12/28〜1/1）休館、7/21〜8/31は無休。最終入館は閉館30分前",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "水族館"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "sho_peso",
   "geocode_confidence": "high",
   "caption_date": null
@@ -6386,6 +7752,11 @@
    "備考": "3/20〜11/30は9:00〜17:00（入館16:30まで）、12/1〜3/19は9:00〜16:30（入館16:00まで）。休館日は12月29日〜31日のみ",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "水族館"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "soratobuiruka1013",
   "geocode_confidence": "low",
   "caption_date": null
@@ -6414,6 +7785,12 @@
    "祝": "定休日",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "釣り",
+   "定食"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "tokyogourmet_secret",
   "geocode_confidence": "high",
   "caption_date": null
@@ -6443,6 +7820,11 @@
    "祝": "定休日",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "うなぎ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "connect_tokyo_",
   "geocode_confidence": "high",
   "caption_date": null
@@ -6471,6 +7853,11 @@
    "備考": "第1水曜日も定休日（夏休み期間などは営業の場合あり）。アトラクション受付は16:00まで。営業シーズンは3月中旬〜12月上旬で冬季休業",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "アスレチック"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "senatabi_spot",
   "geocode_confidence": "high",
   "caption_date": null
@@ -6499,6 +7886,11 @@
    "備考": "フラワーリフトの時間（受付最終16:00）。グリーンシーズンのみ営業で2026年シーズンは終了済み。5〜6月は水・木定休あり",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "ゴーカート"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "mei_odekake",
   "geocode_confidence": "high",
   "caption_date": null
@@ -6528,6 +7920,11 @@
    "備考": "祝前日は17:00〜翌1:00。定休日なし",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "居酒屋"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "noa_osaka",
   "geocode_confidence": "high",
   "caption_date": null
@@ -6558,6 +7955,13 @@
    "出典": "リール記載",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "居酒屋",
+   "和食",
+   "刺身"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "manpuku_gourmet24",
   "geocode_confidence": "high",
   "caption_date": null
@@ -6588,6 +7992,11 @@
    "出典": "公式サイト",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "お好み焼き"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "chapter_tokyo11",
   "geocode_confidence": "high",
   "caption_date": null
@@ -6618,6 +8027,14 @@
    "出典": "公式サイト",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "ステーキ",
+   "イタリアン",
+   "ビストロ",
+   "ワイン"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "shinumade_gourmet",
   "geocode_confidence": "high",
   "caption_date": null
@@ -6649,6 +8066,11 @@
    "出典": "公式サイト",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "焼肉"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "gensen_gurume",
   "geocode_confidence": "high",
   "caption_date": null
@@ -6666,13 +8088,11 @@
   "instagramUrl": "https://www.instagram.com/reel/Dd5-zdCSMo1/",
   "thumb": "Dd5-zdCSMo1.jpg",
   "wishlist": true,
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "megmiyae",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "通年開催・予約制（公式サイトから日程を選んで予約。即時確定）",
-   "確認日": "2026-11-20"
-  }
+  "caption_date": null
  },
  {
   "id": "Dbxo25qsRmu",
@@ -6700,6 +8120,11 @@
    "備考": "ドリンクLO.23:30。定休日の記載なし",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "焼鳥"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "toraya_nishishinjuku7",
   "geocode_confidence": "high",
   "caption_date": null
@@ -6718,13 +8143,11 @@
   "tabelogUrl": "https://tabelog.com/tokyo/A1308/A130801/13292684/",
   "thumb": "DfuVmN1S3Qg.jpg",
   "wishlist": true,
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "business.gourmet01",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "ランチのみ営業。11:00〜／12:15〜／13:30〜の3部制（一斉スタート）。不定休。完全予約制（予約はOMAKASEのみ）",
-   "確認日": "2026-11-20"
-  }
+  "caption_date": null
  },
  {
   "id": "Dby3tXiTSDU",
@@ -6739,13 +8162,14 @@
   "instagramUrl": "https://www.instagram.com/reel/Dby3tXiTSDU/",
   "thumb": "Dby3tXiTSDU.jpg",
   "wishlist": true,
+  "tags": [
+   "フェリー"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "rumirumidayo",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "横須賀発23:45→新門司着翌21:00／新門司発23:55→横須賀着翌20:45。月〜土運航、日曜・祝日は運休。横須賀フェリーターミナルの営業時間は月〜土9:00〜24:00",
-   "確認日": "2026-11-20"
-  }
+  "caption_date": null
  },
  {
   "id": "Deeb7H8JwH0",
@@ -6774,6 +8198,13 @@
    "出典": "公式サイト",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "焼肉",
+   "ユッケ",
+   "丼"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "hirokiya.official",
   "geocode_confidence": "high",
   "caption_date": null
@@ -6804,6 +8235,12 @@
    "出典": "公式サイト",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "カニ",
+   "海鮮"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "crabhouseeni",
   "geocode_confidence": "high",
   "caption_date": null
@@ -6832,6 +8269,11 @@
    "備考": "ディナーのみ。不定休。予約は電話のみ",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "和食"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "connect_tokyo_",
   "geocode_confidence": "high",
   "caption_date": null
@@ -6861,6 +8303,13 @@
    "出典": "リール記載",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "タコス",
+   "立ち飲み",
+   "バー"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "moto_pt_98",
   "geocode_confidence": "high",
   "caption_date": null
@@ -6891,6 +8340,11 @@
    "出典": "食べログ",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "中華"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "mariko_fujisaki",
   "geocode_confidence": "high",
   "caption_date": null
@@ -6919,6 +8373,12 @@
    "備考": "ドリンクLO.4:30。定休日は無休とする表記と水曜定休とする表記があり、公式Instagramで要確認",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "蕎麦",
+   "焼鳥"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "kouki_kire",
   "geocode_confidence": "high",
   "caption_date": null
@@ -6948,6 +8408,11 @@
    "出典": "中野経済新聞",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "焼鳥"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "moto_pt_98",
   "geocode_confidence": "high",
   "caption_date": null
@@ -6976,6 +8441,11 @@
    "備考": "不定休",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "ステーキ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "_kanagourmet",
   "geocode_confidence": "high",
   "caption_date": null
@@ -7005,6 +8475,12 @@
    "出典": "リール記載",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "焼肉",
+   "ホルモン"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "osaka_logtaro",
   "geocode_confidence": "high",
   "caption_date": null
@@ -7022,13 +8498,14 @@
   "instagramUrl": "https://www.instagram.com/reel/Ddqds6YAxjg/",
   "thumb": "Ddqds6YAxjg.jpg",
   "wishlist": true,
+  "tags": [
+   "焼肉"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "ko_kimen",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間は要確認（17:00〜23:00とする表記と深夜までの表記があり媒体で割れている）。定休日も不定休で要確認",
-   "確認日": "2026-11-20"
-  }
+  "caption_date": null
  },
  {
   "id": "De_aF4_I3TN",
@@ -7054,6 +8531,11 @@
    "備考": "最終受付16:30。年中無休（荒天・高波時は臨時閉館あり）",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "水族館"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "mr.tenpa__ouji",
   "geocode_confidence": "high",
   "caption_date": null
@@ -7083,6 +8565,11 @@
    "出典": "リール記載",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "サーキット"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "nontabi_mie",
   "geocode_confidence": "high",
   "caption_date": null
@@ -7100,14 +8587,15 @@
   "instagramUrl": "https://www.instagram.com/reel/DfE4_qohgdz/",
   "thumb": "DfE4_qohgdz.jpg",
   "wishlist": true,
+  "tags": [
+   "鶏料理",
+   "和食"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "yamaguchigurume",
   "geocode_confidence": "high",
-  "caption_date": null,
-  "hours": {
-   "備考": "営業時間・定休日は要確認（営業時間は11:00〜23:00とする紹介リールの表記と10:00〜24:00とする媒体があり、定休日も月曜と火曜で表記が割れている）",
-   "出典": "リール記載",
-   "確認日": "2026-11-20"
-  }
+  "caption_date": null
  },
  {
   "id": "Ddx-ik-iwoV",
@@ -7133,6 +8621,11 @@
    "備考": "ドリンクLO.6:30。定休日なし",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "焼肉"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "manpuku_gourmet24",
   "geocode_confidence": "high",
   "caption_date": null
@@ -7161,6 +8654,12 @@
    "祝": "10:00〜22:00",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "中華",
+   "ラーメン"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "yoidore_gourmet",
   "geocode_confidence": "high",
   "caption_date": null
@@ -7189,6 +8688,15 @@
    "備考": "定休日は要確認",
    "確認日": "2026-11-20"
   },
+  "tags": [
+   "イタリアン",
+   "バル",
+   "ワイン",
+   "ステーキ",
+   "パスタ"
+  ],
+  "status": "未訪問",
+  "sns": "instagram",
   "author": "bear_gourmet_jp",
   "geocode_confidence": "high",
   "caption_date": null

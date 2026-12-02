@@ -1,4 +1,79 @@
-# データの形（店の追加はここだけ読めばOK）
+# データの形（ふわが更新するときはここを見る）
+
+うまっぷは「タブ（コレクション）」ごとにデータファイルが分かれています。
+**1件足すときは、そのタブのファイルの配列の最後に1件足すだけ**。コードは触りません。
+足したあと `node tools/check.mjs` で点検できます。
+
+## タブの定義（data/collections.json）
+
+```json
+{
+  "collections": [
+    { "id": "places", "type": "place", "name": "場所", "icon": "📍", "color": "#e5484d", "files": ["data/places.json"] },
+    { "id": "wants",  "type": "want",  "name": "ほしいもの", "icon": "🛍", "color": "#3e63dd", "files": ["data/wants.json"] }
+  ],
+  "affiliate": { "rules": [ { "host": "amazon.co.jp", "param": "tag", "value": "" } ] }
+}
+```
+
+| 項目 | 説明 |
+|---|---|
+| id | タブの英字名。URLにも使う（例：`#wants/商品id` でその商品を開く） |
+| type | 型。今は `place`（場所）と `want`（ほしいもの）。型C〜E は Phase 2 で足す |
+| name / icon / color | 下のタブバーの名前・絵文字・テーマ色 |
+| files | データファイル。**複数書くと順に読んでつなげる**（例：行きたい場所リスト216件を `data/places-wishlist.json` に分けて置き、ここに足すだけで場所タブに出る） |
+| affiliate.rules | 購入リンク・食べログ等に付けるアフィリエイトID。`value` を入れたときだけリンクに `?param=value` が付く（空のあいだは何もしない） |
+
+## 全タブ共通の項目
+
+| 項目 | 説明 |
+|---|---|
+| id | その項目の英数字名（タブ内で重複しない） |
+| タイトル | 場所は `name`、ほしいものは `title` |
+| url（元リンク） | SNSの元投稿。場所は従来どおり `instagram_url` でも可 |
+| sns | 出典SNS：`instagram`／`x`／`youtube`／`tiktok`／`facebook`／`web`（省略時は元リンクから自動判定） |
+| savedAt | 保存日 `YYYY-MM-DD` |
+| tags | タグの配列（料理名など）。検索と「さがす」でヒットする |
+| memo | メモ |
+| status | ステータス（型ごとに決まった値） |
+
+## 型B：ほしいもの（data/wants.json）
+
+```json
+{
+  "id": "casio-san-100h-1b",
+  "title": "CASIO サ時計 SAN-100H-1BJR",
+  "url": "",
+  "sns": "instagram",
+  "savedAt": "",
+  "tags": [],
+  "memo": "",
+  "status": "気になる",
+  "image": "https://…（商品画像のURL。空なら頭文字の仮表示）",
+  "price": "¥16,500",
+  "priceJpy": 16500,
+  "buyUrl": "https://…",
+  "color": "ブラック",
+  "use": "",
+  "brand": "CASIO",
+  "genre": ["物", "サウナ用品"]
+}
+```
+
+| 項目 | 説明 |
+|---|---|
+| status | `気になる`／`保留`／`購入済み`／`見送り` |
+| price | 画面に出す価格の文字（外貨もそのまま書ける：`HK$149（約¥3,100）`） |
+| priceJpy | 価格帯の絞り込み用の円の数字。分からなければ `null`（「価格不明」に入る） |
+| genre | **[大分類, 細分類]**。大分類は `物` か `服`。服の細分類はアイテム種別（パンツ／ジャケット／シャツ／靴／バッグ／小物）、物の細分類はジャンル名（ガジェット、サウナ用品 など） |
+| brand | ブランド（服はブランドと種別の両方で絞れる） |
+| color / use | 色・用途。複数は `／` で区切る（例：`ブラック／ホワイト`） |
+| buyUrl | 購入リンク（アフィリエイトIDは設定から自動で付く） |
+
+---
+
+# 型A：場所（data/places.json）
+
 
 店を増やすときは **`data/places.json` の配列の最後に1件足すだけ**。コードは触らない。
 足したら `node tools/check.mjs` で点検する（件数・重複・緯度経度の逆転・サムネイルの有無）。
@@ -38,6 +113,16 @@
 | tabelogUrl | | あるときだけ「食べログを開く（電話・予約）」ボタン |
 | thumb | | `data/thumbs/` 内のファイル名（幅240pxのJPEG推奨）か画像のURL。省略時は「Instagramのショートコード.jpg」 |
 | wishlist | | `true` で金色リング（行きたい場所リスト枠） |
+
+### 場所の共通項目・追加項目
+
+| 項目 | 説明 |
+|---|---|
+| status | `未訪問`（省略時）／`訪問済み`。訪問済みはカードに印、絞り込みに「ステータス」が出る |
+| closedDays | 定休日（例：`日曜・祝日`） |
+| priceRange | 料金目安（例：`昼¥1,000〜／夜¥5,000〜`） |
+| phone | 電話（カードでタップすると発信） |
+| officialUrl | 公式サイト |
 
 ### 料理タグ（tags）
 

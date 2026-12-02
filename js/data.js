@@ -27,10 +27,14 @@ function normalizeAll(list, fn) {
   return out;
 }
 
-export async function loadPlaces() {
-  const json = await fetchJson(paths.places);
-  return normalizeAll(unwrapList(json), normalizePlace);
+/** 場所データを読む。files を渡せば複数ファイルを順に読んでつなげる（例：行きたい場所リスト用の別ファイル） */
+export async function loadPlaces(files) {
+  const list = useSample || !files?.length ? [paths.places] : files;
+  const parts = await Promise.all(list.map((f) => fetchJson(f).then(unwrapList)));
+  return normalizeAll(parts.flat(), normalizePlace);
 }
+
+export const sampleMode = useSample;
 
 export const layersIndexUrl = paths.layers;
 

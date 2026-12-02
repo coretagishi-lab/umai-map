@@ -16,9 +16,12 @@ export function createSheet(el, handle, { onChange } = {}) {
   function measure() {
     // ホーム画面から開いたときは画面全体の高さを使う（innerHeight が短く出る端末があるため）
     const vh = Math.max(window.innerHeight, document.documentElement.clientHeight);
-    const safe = probe.offsetHeight || 0;
-    document.documentElement.style.setProperty('--peek', `${SHEET.peekPx + safe}px`);
-    heights = { peek: SHEET.peekPx + safe, mid: Math.round(vh * SHEET.midRatio), full: Math.round(vh * SHEET.fullRatio) };
+    // 下のタブバーがあれば、その上に乗せる（ホームバーの余白はタブバー側が持つ）
+    const bar = document.getElementById('tabbar')?.offsetHeight || 0;
+    const safe = bar ? 0 : (probe.offsetHeight || 0);
+    el.style.bottom = `${bar}px`;
+    document.documentElement.style.setProperty('--peek', `${SHEET.peekPx + safe + bar}px`);
+    heights = { peek: SHEET.peekPx + safe, mid: Math.round((vh - bar) * SHEET.midRatio), full: Math.round((vh - bar) * SHEET.fullRatio) };
     el.style.height = `${heights.full}px`;
     place(heights[state], false);
   }

@@ -63,5 +63,23 @@ for (const pack of packs) {
   }
 }
 
+// ほしいもの（型B）
+try {
+  const { normalizeWant, WANT_STATUSES } = await import('../js/want-view.js').catch(() => ({}));
+  const raw = await readJson(`${dir}/wants.json`);
+  console.log(`\n■ ほしいもの（wants.json）: ${raw.length}件`);
+  const ids = new Set();
+  raw.forEach((o, i) => {
+    if (!o.title) warn(`${i + 1}件目：title がありません`);
+    if (!o.id) warn(`${o.title}：id がありません`);
+    else if (ids.has(o.id)) warn(`${o.title}：id「${o.id}」が重複`); else ids.add(o.id);
+    const g = Array.isArray(o.genre) ? o.genre : String(o.genre || '').split(/[／/]/);
+    if (!['物', '服'].includes(g[0])) warn(`${o.title}：genre の1つ目は「物」か「服」にしてください（今：${g[0] || 'なし'}）`);
+    if (o.status && !['気になる', '保留', '購入済み', '見送り'].includes(o.status)) warn(`${o.title}：status「${o.status}」は使えません`);
+  });
+  const noImg = raw.filter((o) => !o.image).length;
+  if (noImg) console.log(`  画像なし ${noImg}件（頭文字の仮表示になります）`);
+} catch (e) { if (e.code !== 'ENOENT') warn(`wants.json が読めません：${e.message}`); }
+
 console.log(problems ? `\n気になる点が ${problems}件 あります。` : '\n問題なし。');
 process.exit(problems ? 1 : 0);

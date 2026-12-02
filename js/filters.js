@@ -5,10 +5,11 @@ import { categoryLabel } from './labels.js';
 const FIELDS = {
   area: (p) => p.area || '未分類',
   kind: (p) => categoryLabel(p), // 種類＝飲食店／その他
+  status: (p) => p.status || '未訪問',
 };
 
 export function createFilters(places, onChange) {
-  const state = { q: '', area: new Set(), kind: new Set() };
+  const state = { q: '', area: new Set(), kind: new Set(), status: new Set() };
 
   const $ = (id) => document.getElementById(id);
   const panel = $('filters');
@@ -89,17 +90,17 @@ export function createFilters(places, onChange) {
 
   $('filters-clear').addEventListener('click', clearAll);
   function clearAll() {
-    ['area', 'kind'].forEach((f) => state[f].clear());
+    ['area', 'kind', 'status'].forEach((f) => state[f].clear());
     panel.querySelectorAll('.chip').forEach((c) => c.setAttribute('aria-pressed', 'false'));
     input.value = ''; qClear.hidden = true; state.q = '';
     changed();
   }
 
   function changed() {
-    const n = state.area.size + state.kind.size;
+    const n = state.area.size + state.kind.size + state.status.size;
     badge.hidden = n === 0;
     badge.textContent = String(n);
-    const parts = ['area', 'kind'].flatMap((f) => [...state[f]]);
+    const parts = ['area', 'kind', 'status'].flatMap((f) => [...state[f]]);
     if (state.q) parts.unshift(`「${state.q}」`);
     active.hidden = parts.length === 0;
     summary.textContent = parts.join('・');
@@ -109,7 +110,7 @@ export function createFilters(places, onChange) {
   function apply() {
     const words = toKey(state.q).split(/\s+/).filter(Boolean);
     return places.filter((p) => {
-      for (const f of ['area', 'kind']) {
+      for (const f of ['area', 'kind', 'status']) {
         if (state[f].size && !state[f].has(FIELDS[f](p))) return false;
       }
       if (words.length) {

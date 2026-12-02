@@ -1,0 +1,135 @@
+// 起動：コレクション定義（data/collections.json）を読み、型ごとのタブを組み立てる。
+// タブを足すとき：collections.json に1項目足す。新しい「型」を足すときは下の VIEW_TYPES に1行足す。
+import { mountPlaceView, toast } from './place-view.js';
+import { mountWantView } from './want-view.js';
+import { setAffiliateRules } from './affiliate.js';
+import { escapeHtml as h, toKey } from './filters.js';
+
+// 型 → 画面の作り方
+const VIEW_TYPES = {
+  place: (col, el, opts) => mountPlaceView(col, opts), // 場所タブは index.html の地図部品を使う
+  want: (col, el, opts) => mountWantView(col, el, opts),
+};
+
+const $ = (id) => document.getElementById(id);
+const views = new Map(); // id -> { col, el, api }
+let current = null;
+
+(async function start() {
+  let conf;
+  try {
+    const res = await fetch('data/collections.json', { cache: 'no-cache' });
+    conf = await res.json();
+  } catch {
+    // 定義ファイルが無くても、従来の場所タブだけで動かす
+    conf = { collections: [{ id: 'places', type: 'place', name: '場所', icon: '📍', color: '#e5484d', files: ['data/places.json'] }] };
+  }
+  setAffiliateRules(conf.affiliate?.rules);
+  const cols = (conf.collections || []).filter((c) => VIEW_TYPES[c.type]);
+
+  // URL：#タブID/項目ID。旧形式の #項目ID は場所タブとして扱う
+  const [hashTab, hashId] = parseHash(cols);
+
+  buildTabbar(cols);
+  for (const col of cols) {
+    const el = col.type === 'place' ? $('view-places') : makeViewEl(col);
+    el.hidden = true;
+    const api = VIEW_TYPES[col.type](col, el, { initialId: col.id === hashTab ? hashId : undefined });
+    views.set(col.id, { col, el, api });
+  }
+  select(hashTab || cols[0]?.id);
+})();
+
+function parseHash(cols) {
+  const raw = decodeURIComponent(location.hash.slice(1));
+  if (!raw) return [null, null];
+  const i = raw.indexOf('/');
+  if (i > 0 && cols.some((c) => c.id === raw.slice(0, i))) return [raw.slice(0, i), raw.slice(i + 1)];
+  const placeCol = cols.find((c) => c.type === 'place');
+  return [placeCol?.id || null, raw];
+}
+
+function makeViewEl(col) {
+  const el = document.createElement('section');
+  el.className = `view view--${col.type}`;
+  el.id = `view-${col.id}`;
+  el.setAttribute('aria-label', col.name);
+  document.body.insertBefore(el, $('tabbar'));
+  return el;
+}
+
+// ── 下のタブバー ──
+function buildTabbar(cols) {
+  const bar = $('tabbar');
+  bar.innerHTML = cols.map((c) => `
+    <button type="button" class="tab" data-tab="${h(c.id)}" style="--tc:${h(c.color || '#1c2024')}">
+      <span class="tab__icon" aria-hidden="true">${h(c.icon || '•')}</span><span class="tab__name">${h(c.name)}</span>
+    </button>`).join('') + `
+    <button type="button" class="tab" data-tab="__search" style="--tc:#1c2024">
+      <span class="tab__icon" aria-hidden="true">🔍</span><span class="tab__name">さがす</span>
+    </button>`;
+  bar.addEventListener('click', (e) => {
+    const b = e.target.closest('.tab');
+    if (!b) return;
+    if (b.dataset.tab === '__search') openSearch();
+    else select(b.dataset.tab);
+  });
+  // タブバーの高さを画面全体に伝える（地図のボタンや一覧シートの位置に使う）
+  const sync = () => document.documentElement.style.setProperty('--tabbar', `${bar.offsetHeight}px`);
+  sync();
+  window.addEventListener('resize', sync);
+}
+
+function select(id) {
+  const v = views.get(id);
+  if (!v || current === id) return;
+  if (current) { views.get(current).api.hide?.(); views.get(current).el.hidden = true; }
+  current = id;
+  v.el.hidden = false;
+  document.documentElement.style.setProperty('--theme', v.col.color || '#1c2024');
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', '#ffffff');
+  $('tabbar').querySelectorAll('.tab').forEach((t) => t.setAttribute('aria-current', String(t.dataset.tab === id)));
+  requestAnimationFrame(() => v.api.show?.());
+}
+
+// ── 横断検索（全タブのタイトル・タグ・メモ） ──
+const box = $('xsearch');
+const input = $('xq');
+const out = $('xresults');
+
+function openSearch() {
+  box.hidden = false;
+  input.focus();
+  run();
+}
+function closeSearch() { box.hidden = true; }
+$('xclose').addEventListener('click', closeSearch);
+let t;
+input.addEventListener('input', () => { clearTimeout(t); t = setTimeout(run, 150); });
+
+function run() {
+  const words = toKey(input.value.trim()).split(/\s+/).filter(Boolean);
+  if (!words.length) { out.innerHTML = '<p class="xsearch__hint">店名・料理・ブランド・メモなどで、全部のタブをまとめて探せます</p>'; return; }
+  let html = '';
+  for (const { col, api } of views.values()) {
+    const rows = (api.searchRows?.() || []).filter((r) => {
+      const k = r._k ??= toKey(r.text);
+      return words.every((w) => k.includes(w));
+    });
+    if (!rows.length) continue;
+    html += `<section class="xsearch__group"><h3 style="--tc:${h(col.color)}">${h(col.icon || '')} ${h(col.name)}<span>${rows.length}件</span></h3><ul>${
+      rows.slice(0, 50).map((r) => `<li><button type="button" data-tab="${h(col.id)}" data-id="${h(r.id)}"><span class="xsearch__title">${h(r.title)}</span><span class="xsearch__sub">${h(r.sub || '')}</span></button></li>`).join('')
+    }</ul></section>`;
+  }
+  out.innerHTML = html || '<p class="xsearch__hint">見つかりませんでした</p>';
+}
+
+out.addEventListener('click', (e) => {
+  const b = e.target.closest('button[data-id]');
+  if (!b) return;
+  closeSearch();
+  select(b.dataset.tab);
+  requestAnimationFrame(() => views.get(b.dataset.tab).api.open(b.dataset.id));
+});
+
+window.addEventListener('unhandledrejection', (e) => { if (e.reason?.message) toast(e.reason.message); });

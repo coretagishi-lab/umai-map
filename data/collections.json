@@ -1,0 +1,27 @@
+{
+  "collections": [
+    {
+      "id": "places",
+      "type": "place",
+      "name": "場所",
+      "icon": "📍",
+      "color": "#e5484d",
+      "files": ["data/places.json"]
+    },
+    {
+      "id": "wants",
+      "type": "want",
+      "name": "ほしいもの",
+      "icon": "🛍",
+      "color": "#3e63dd",
+      "files": ["data/wants.json"]
+    }
+  ],
+  "affiliate": {
+    "rules": [
+      { "host": "amazon.co.jp", "param": "tag", "value": "" },
+      { "host": "rakuten.co.jp", "param": "scid", "value": "" },
+      { "host": "zozo.jp", "param": "", "value": "" }
+    ]
+  }
+}

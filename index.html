@@ -19,6 +19,8 @@
   <link rel="stylesheet" href="css/app.css">
 </head>
 <body>
+  <!-- ═══ 場所タブ（型A）：地図・検索・一覧シート・詳細カード ═══ -->
+  <div id="view-places" class="view view--place">
   <!-- 地図（全画面） -->
   <div id="map" aria-label="地図"></div>
 
@@ -38,6 +40,7 @@
     </div>
     <div id="filters" class="filters" hidden>
       <div class="filters__group"><div class="filters__label">種類</div><div class="chips" data-filter="kind"></div></div>
+      <div class="filters__group"><div class="filters__label">ステータス</div><div class="chips" data-filter="status"></div></div>
       <div class="filters__group" id="packs-group" hidden>
         <div class="filters__label">追加レイヤー</div>
         <div id="packs"></div>
@@ -71,11 +74,28 @@
     <button id="card-close" class="card__close" type="button" aria-label="閉じる">×</button>
     <div id="card-body"></div>
   </article>
+  </div>
+  <!-- ═══ ここまで場所タブ。ほかのタブ（ほしいもの等）は app.js が型に合わせて組み立てる ═══ -->
+
+  <!-- 下のタブバー（中身は data/collections.json から作る） -->
+  <nav id="tabbar" class="tabbar" aria-label="タブ"></nav>
+
+  <!-- 横断検索 -->
+  <div id="xsearch" class="xsearch" hidden role="dialog" aria-modal="true" aria-label="まとめて検索">
+    <div class="xsearch__bar">
+      <div class="search">
+        <svg class="search__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 1 0 3.7 10.7l4.8 4.8 1.4-1.4-4.8-4.8A6 6 0 0 0 10 4zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8z"/></svg>
+        <input id="xq" type="search" placeholder="全部のタブから検索" autocomplete="off" enterkeyhint="search" aria-label="全部のタブから検索">
+      </div>
+      <button id="xclose" type="button" class="link-btn">閉じる</button>
+    </div>
+    <div id="xresults" class="xsearch__results"></div>
+  </div>
 
   <div id="toast" class="toast" hidden></div>
 
   <script src="vendor/leaflet/leaflet.js"></script>
   <script src="vendor/leaflet/leaflet.markercluster.js"></script>
-  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/app.js"></script>
 </body>
 </html>
