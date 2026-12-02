@@ -172,7 +172,8 @@ export function mountWantView(col, root, { initialId } = {}) {
   }
 
   function tile(w) {
-    return `<button type="button" class="tile tile--${statusClass(w.status)}" data-id="${h(w.id)}" role="listitem">
+    // iPhoneのSafariは <button> の中のレイアウトが崩れやすいので、div にしてボタンの役割を付ける
+    return `<div class="tile tile--${statusClass(w.status)}" data-id="${h(w.id)}" role="button" tabindex="0">
       <span class="tile__img">${w.image
         ? `<img src="${h(w.image)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'tile__ph',textContent:this.dataset.ph}))" data-ph="${h(initial(w))}">`
         : `<span class="tile__ph">${h(initial(w))}</span>`}
@@ -181,12 +182,16 @@ export function mountWantView(col, root, { initialId } = {}) {
       <span class="tile__brand">${h(w.brand || w.minor)}</span>
       <span class="tile__title">${h(w.title)}</span>
       <span class="tile__price">${h(w.price || '価格不明')}</span>
-    </button>`;
+    </div>`;
   }
 
   grid.addEventListener('click', (e) => {
     const t = e.target.closest('.tile');
     if (t) open(t.dataset.id);
+  });
+  grid.addEventListener('keydown', (e) => {
+    const t = e.target.closest('.tile');
+    if (t && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); open(t.dataset.id); }
   });
 
   // ── 詳細 ──
