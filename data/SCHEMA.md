@@ -204,3 +204,50 @@
 ## 件数
 
 画面の件数表示はすべてデータから自動で数える。手で書く場所はない。
+
+---
+
+## 型C「本」（type: book／data/books.json）
+
+| 項目 | 内容 |
+|---|---|
+| id | 一意の文字列（必須） |
+| title | 書名（必須） |
+| author | 著者 |
+| status | `読みたい`（読みたい棚）／`本棚`（読了） |
+| genre | ジャンルの配列 |
+| priority | 読みたい順（数字が小さいほど先） |
+| price / priceKindle | 紙／Kindleの価格（表示どおりの文字） |
+| rating / ratingCount | Amazon評価・レビュー件数 |
+| buyUrl | 購入リンク（Amazonならアソシエイトの値を collections.json の affiliate.rules で付与。値が空なら付けない） |
+| image | 表紙画像（URL または thumbs/ のファイル名）。自動取得はしない |
+| url / sns / savedAt / tags / memo | 共通項目 |
+
+## 型D「アイデア」（type: idea／data/ideas.json）
+
+| 項目 | 内容 |
+|---|---|
+| id / title | 必須 |
+| summary | 概要 |
+| axis | `痛み止め`／`ご褒美`／`空白`（空欄は「未分類」） |
+| status | `寝かせ中`／`検討中`／`着手`／`終了` |
+| stockNo | ストック番号（並び順に使う） |
+| url / sns / savedAt / tags / memo | 共通項目 |
+
+## 型E「作品」（type: work／data/works.json）
+
+| 項目 | 内容 |
+|---|---|
+| id / title | 必須 |
+| originalTitle / year | 原題・公開年 |
+| services | `{ "dmm": "見放題", "prime": "レンタル", "netflix": "なし" }` のように配信ごとの状況（`見放題`／`レンタル`／`なし`／`不明`） |
+| searchTerm | 日本語の検索語（詳細の「検索する」に使う） |
+| status | `見たい`／`視聴済み` |
+| image | ポスター画像。自動取得はしない（有料APIのため要確認） |
+| url / sns / savedAt / tags / memo | 共通項目 |
+
+## 下書き（アプリ内の「＋」から追加したもの）
+
+- 保存先は**その端末のブラウザの中だけ**（localStorage のキー `umap-drafts:<タブのid>`）。GitHub や Drive には書き込まない。
+- id は `draft-` で始まる。一覧では「下書き」の印つきで表示され、横断検索にも出る。
+- 詳細画面の「JSONをコピー」「共有する」で取り出し、ふわがデータファイルに足すと正式なデータになる（そのとき id は正式なものに付け直してよい）。取り込み後は端末側の下書きを「この下書きを消す」で消す。

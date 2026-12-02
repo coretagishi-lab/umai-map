@@ -1,0 +1,287 @@
+[
+ {
+  "id": "work-01",
+  "title": "レッド・スパロー",
+  "originalTitle": "Red Sparrow",
+  "year": 2018,
+  "image": "",
+  "services": {
+   "dmm": "レンタル",
+   "prime": "なし",
+   "netflix": "なし"
+  },
+  "searchTerm": "レッド・スパロー",
+  "status": "見たい",
+  "url": "https://www.instagram.com/reel/DfwqmAUxWoJ/",
+  "sns": "instagram",
+  "savedAt": "2026-11-16",
+  "tags": [],
+  "memo": "見放題はDisney+のみ（対象外）。Primeの見放題は終了した可能性が高い"
+ },
+ {
+  "id": "work-02",
+  "title": "悪魔を見た",
+  "originalTitle": "I Saw the Devil",
+  "year": 2010,
+  "image": "",
+  "services": {
+   "dmm": "なし",
+   "prime": "見放題",
+   "netflix": "なし"
+  },
+  "searchTerm": "悪魔を見た",
+  "status": "見たい",
+  "url": "https://www.instagram.com/reel/DfrlkVtILBs/",
+  "sns": "instagram",
+  "savedAt": "2026-11-16",
+  "tags": [],
+  "memo": "U-NEXTでも見放題。DMMは情報が食い違い未確認"
+ },
+ {
+  "id": "work-03",
+  "title": "オオカミ狩り",
+  "originalTitle": "Project Wolf Hunting",
+  "year": 2022,
+  "image": "",
+  "services": {
+   "dmm": "見放題",
+   "prime": "見放題",
+   "netflix": "なし"
+  },
+  "searchTerm": "オオカミ狩り",
+  "status": "見たい",
+  "url": "https://www.instagram.com/reel/DfxsydBRfTu/",
+  "sns": "instagram",
+  "savedAt": "2026-11-16",
+  "tags": [],
+  "memo": "U-NEXT・FODでも見放題"
+ },
+ {
+  "id": "work-04",
+  "title": "ダーク・マテリアルズ / ライラと黄金の羅針盤",
+  "originalTitle": "His Dark Materials",
+  "year": 2019,
+  "image": "",
+  "services": {
+   "dmm": "なし",
+   "prime": "レンタル",
+   "netflix": "なし"
+  },
+  "searchTerm": "ダーク・マテリアルズ",
+  "status": "見たい",
+  "url": "https://www.instagram.com/reel/De29Pg4hB_n/",
+  "sns": "instagram",
+  "savedAt": "2026-11-16",
+  "tags": [],
+  "memo": "TVドラマ全3シーズン。見放題はU-NEXTのみ（対象外）"
+ },
+ {
+  "id": "work-05",
+  "title": "お嬢さん",
+  "originalTitle": "The Handmaiden",
+  "year": 2016,
+  "image": "",
+  "services": {
+   "dmm": "見放題",
+   "prime": "見放題",
+   "netflix": "なし"
+  },
+  "searchTerm": "お嬢さん",
+  "status": "見たい",
+  "url": "https://www.instagram.com/reel/DfuwLupRBBC/",
+  "sns": "instagram",
+  "savedAt": "2026-11-16",
+  "tags": [],
+  "memo": "U-NEXTでも見放題"
+ },
+ {
+  "id": "work-06",
+  "title": "イル・モストロ: フィレンツェの怪物",
+  "originalTitle": "The Monster of Florence",
+  "year": 2025,
+  "image": "",
+  "services": {
+   "dmm": "なし",
+   "prime": "なし",
+   "netflix": "見放題"
+  },
+  "searchTerm": "イル・モストロ: フィレンツェの怪物",
+  "status": "見たい",
+  "url": "https://www.instagram.com/reel/DfBZjK7MMpw/",
+  "sns": "instagram",
+  "savedAt": "2026-11-16",
+  "tags": [],
+  "memo": "Netflixリミテッドシリーズ全4話"
+ },
+ {
+  "id": "work-07",
+  "title": "ランバージャック・マン",
+  "originalTitle": "Lumberjack Man",
+  "year": 2015,
+  "image": "",
+  "services": {
+   "dmm": "なし",
+   "prime": "なし",
+   "netflix": "なし"
+  },
+  "searchTerm": "ランバージャック・マン",
+  "status": "見たい",
+  "url": "https://www.instagram.com/reel/DeZxbSsTwCE/",
+  "sns": "instagram",
+  "savedAt": "2026-11-16",
+  "tags": [],
+  "memo": "日本では配信自体なし（輸入盤DVDのみ）"
+ },
+ {
+  "id": "work-08",
+  "title": "中国の詐欺园区ショートドラマ（タイトル未確定）",
+  "originalTitle": "",
+  "year": null,
+  "image": "",
+  "services": {
+   "dmm": "なし",
+   "prime": "なし",
+   "netflix": "なし"
+  },
+  "searchTerm": "",
+  "status": "見たい",
+  "url": "https://www.instagram.com/reel/DcKeBQ_BLzR/",
+  "sns": "instagram",
+  "savedAt": "2026-11-16",
+  "tags": [],
+  "memo": "タイトル未確定。候補は《被骗园区：我孤注一掷》。日本の3サービスでは視聴不可"
+ },
+ {
+  "id": "work-09",
+  "title": "テレーズ 情欲に溺れて",
+  "originalTitle": "In Secret",
+  "year": 2013,
+  "image": "",
+  "services": {
+   "dmm": "見放題",
+   "prime": "不明",
+   "netflix": "なし"
+  },
+  "searchTerm": "テレーズ 情欲に溺れて",
+  "status": "見たい",
+  "url": "https://www.instagram.com/reel/DfMpTZ5tCyR/",
+  "sns": "instagram",
+  "savedAt": "2026-11-16",
+  "tags": [],
+  "memo": "Primeは情報が食い違い未確認。U-NEXT・Huluでも見放題"
+ },
+ {
+  "id": "work-10",
+  "title": "パラレル 多次元世界",
+  "originalTitle": "Parallel",
+  "year": 2018,
+  "image": "",
+  "services": {
+   "dmm": "見放題",
+   "prime": "見放題",
+   "netflix": "なし"
+  },
+  "searchTerm": "パラレル 多次元世界",
+  "status": "見たい",
+  "url": "https://www.instagram.com/reel/Ddq1cRVNCyW/",
+  "sns": "instagram",
+  "savedAt": "2026-11-16",
+  "tags": [],
+  "memo": "U-NEXT・Hulu・FOD等でも見放題"
+ },
+ {
+  "id": "work-11",
+  "title": "レイプ・ザ・ビースト",
+  "originalTitle": "Even Lambs Have Teeth",
+  "year": 2015,
+  "image": "",
+  "services": {
+   "dmm": "なし",
+   "prime": "なし",
+   "netflix": "なし"
+  },
+  "searchTerm": "レイプ・ザ・ビースト",
+  "status": "見たい",
+  "url": "https://www.instagram.com/reel/DcWD6v7xc_T/",
+  "sns": "instagram",
+  "savedAt": "2026-11-17",
+  "tags": [],
+  "memo": "視聴手段はTSUTAYA DISCASの宅配DVDレンタルのみ"
+ },
+ {
+  "id": "work-12",
+  "title": "オールド・ガード",
+  "originalTitle": "The Old Guard",
+  "year": 2020,
+  "image": "",
+  "services": {
+   "dmm": "なし",
+   "prime": "なし",
+   "netflix": "見放題"
+  },
+  "searchTerm": "オールド・ガード",
+  "status": "見たい",
+  "url": "https://www.instagram.com/reel/Dfl7_CgKpOW/",
+  "sns": "instagram",
+  "savedAt": "2026-11-17",
+  "tags": [],
+  "memo": "Netflixオリジナル映画。続編もNetflixで配信"
+ },
+ {
+  "id": "work-13",
+  "title": "インモラル・ゲーム 淫らな遊戯",
+  "originalTitle": "We (Wij)",
+  "year": 2018,
+  "image": "",
+  "services": {
+   "dmm": "見放題",
+   "prime": "レンタル",
+   "netflix": "なし"
+  },
+  "searchTerm": "インモラル・ゲーム",
+  "status": "見たい",
+  "url": "https://www.instagram.com/reel/Df2mKjUtKts/",
+  "sns": "instagram",
+  "savedAt": "2026-11-18",
+  "tags": [],
+  "memo": "U-NEXTでも見放題"
+ },
+ {
+  "id": "work-14",
+  "title": "グランド・アーミー",
+  "originalTitle": "Grand Army",
+  "year": 2020,
+  "image": "",
+  "services": {
+   "dmm": "なし",
+   "prime": "なし",
+   "netflix": "見放題"
+  },
+  "searchTerm": "グランド・アーミー",
+  "status": "見たい",
+  "url": "https://www.instagram.com/reel/Df2gSsQgatc/",
+  "sns": "instagram",
+  "savedAt": "2026-11-18",
+  "tags": [],
+  "memo": "Netflixシリーズ全9話（1シーズンで終了）"
+ },
+ {
+  "id": "work-15",
+  "title": "マーターズ",
+  "originalTitle": "Martyrs",
+  "year": 2008,
+  "image": "",
+  "services": {
+   "dmm": "なし",
+   "prime": "見放題",
+   "netflix": "なし"
+  },
+  "searchTerm": "マーターズ",
+  "status": "見たい",
+  "url": "https://www.instagram.com/reel/Df9xfmLtDz2/",
+  "sns": "instagram",
+  "savedAt": "2026-11-21",
+  "tags": [],
+  "memo": "2008年の原版。2015年にハリウッドリメイクあり"
+ }
+]

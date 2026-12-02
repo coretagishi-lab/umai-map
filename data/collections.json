@@ -20,6 +20,36 @@
       "files": [
         "data/wants.json"
       ]
+    },
+    {
+      "id": "books",
+      "type": "book",
+      "name": "本",
+      "icon": "📚",
+      "color": "#8e4ec6",
+      "files": [
+        "data/books.json"
+      ]
+    },
+    {
+      "id": "ideas",
+      "type": "idea",
+      "name": "アイデア",
+      "icon": "💡",
+      "color": "#f76b15",
+      "files": [
+        "data/ideas.json"
+      ]
+    },
+    {
+      "id": "works",
+      "type": "work",
+      "name": "作品",
+      "icon": "🎬",
+      "color": "#12a594",
+      "files": [
+        "data/works.json"
+      ]
     }
   ],
   "affiliate": {

@@ -2,6 +2,9 @@
 // タブを足すとき：collections.json に1項目足す。新しい「型」を足すときは下の VIEW_TYPES に1行足す。
 import { mountPlaceView, toast } from './place-view.js';
 import { mountWantView } from './want-view.js';
+import { mountListView } from './list-view.js';
+import { openAddForm } from './add-form.js';
+import { findDraft, removeDraft, draftJson, copyText, shareText } from './drafts.js';
 import { setAffiliateRules } from './affiliate.js';
 import { escapeHtml as h, toKey } from './filters.js';
 
@@ -9,6 +12,9 @@ import { escapeHtml as h, toKey } from './filters.js';
 const VIEW_TYPES = {
   place: (col, el, opts) => mountPlaceView(col, opts), // 場所タブは index.html の地図部品を使う
   want: (col, el, opts) => mountWantView(col, el, opts),
+  book: (col, el, opts) => mountListView(col, el, opts),
+  idea: (col, el, opts) => mountListView(col, el, opts),
+  work: (col, el, opts) => mountListView(col, el, opts),
 };
 
 const $ = (id) => document.getElementById(id);
@@ -45,6 +51,7 @@ function parseHash(cols) {
   if (!raw) return [null, null];
   const i = raw.indexOf('/');
   if (i > 0 && cols.some((c) => c.id === raw.slice(0, i))) return [raw.slice(0, i), raw.slice(i + 1)];
+  if (cols.some((c) => c.id === raw)) return [raw, null];
   const placeCol = cols.find((c) => c.type === 'place');
   return [placeCol?.id || null, raw];
 }
@@ -87,6 +94,7 @@ function select(id) {
   current = id;
   v.el.hidden = false;
   document.documentElement.style.setProperty('--theme', v.col.color || '#1c2024');
+  document.body.dataset.tabType = v.col.type;
   document.querySelector('meta[name="theme-color"]')?.setAttribute('content', '#ffffff');
   $('tabbar').querySelectorAll('.tab').forEach((t) => t.setAttribute('aria-current', String(t.dataset.tab === id)));
   requestAnimationFrame(() => v.api.show?.());
@@ -130,6 +138,37 @@ out.addEventListener('click', (e) => {
   closeSearch();
   select(b.dataset.tab);
   requestAnimationFrame(() => views.get(b.dataset.tab).api.open(b.dataset.id));
+});
+
+// 指定の画面で読み直す（location.hash を直接変えると「戻る」の処理が走ってハッシュが消えるため）
+function reloadAt(hash) {
+  history.replaceState(null, '', location.pathname + location.search + hash);
+  location.reload();
+}
+
+// ── 追加フォーム（左下の「＋」） ──
+$('add-btn').addEventListener('click', () => {
+  const v = views.get(current);
+  if (!v) return;
+  openAddForm(v.col, {
+    // 保存したら、その下書きを開いた状態で読み直す
+    onSaved: (obj) => reloadAt(`#${v.col.id}/${encodeURIComponent(obj.id)}`),
+  });
+});
+
+// ── 下書きのボタン（詳細画面の「JSONをコピー」「共有」「消す」） ──
+document.addEventListener('click', async (e) => {
+  const b = e.target.closest('[data-draft]');
+  if (!b) return;
+  const { col, id } = b.dataset;
+  const d = findDraft(col, id);
+  if (!d) return;
+  if (b.dataset.draft === 'copy') b.textContent = (await copyText(draftJson(d))) ? 'コピーしました' : 'コピーできませんでした';
+  if (b.dataset.draft === 'share') await shareText(`下書き：${d.title || d.name}`, draftJson(d));
+  if (b.dataset.draft === 'delete' && confirm('この下書きを消しますか？（この端末の中だけのデータです）')) {
+    removeDraft(col, id);
+    reloadAt(`#${col}`);
+  }
 });
 
 window.addEventListener('unhandledrejection', (e) => { if (e.reason?.message) toast(e.reason.message); });

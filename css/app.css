@@ -337,3 +337,103 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .xsearch__group button { width: 100%; border: 0; background: none; text-align: left; padding: 10px 16px; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 2px; }
 .xsearch__title { font-weight: 600; font-size: 15px; }
 .xsearch__sub { font-size: 12px; color: var(--muted); }
+
+/* ═══════════ Phase 2：本・アイデア・作品／追加フォーム ═══════════ */
+/* タブが6つでもiPhone幅で崩れないよう、文字と余白を少し詰める */
+.tab { min-width: 0; padding: 6px 0 4px; font-size: 10.5px; }
+.tab__name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; letter-spacing: -.02em; }
+.tab__icon { font-size: 19px; }
+
+.view--book, .view--idea, .view--work {
+  position: fixed; inset: 0; bottom: var(--tabbar); overflow-y: auto; -webkit-overflow-scrolling: touch;
+  background: #f6f6f8; padding: 0 12px 90px;
+}
+.view--want { padding-bottom: 90px; }
+.wbar { max-width: 760px; margin: 12px auto 8px; display: flex; align-items: center; justify-content: space-between; }
+.wbar .wcount { margin: 0; }
+
+/* 読みたい棚／本棚 の切替 */
+.seg { display: flex; margin-top: 8px; background: #e9e9ee; border-radius: 999px; padding: 3px; }
+.seg button { flex: 1; border: 0; background: none; border-radius: 999px; height: 34px; font-size: 14px; color: var(--muted); }
+.seg button[aria-selected="true"] { background: #fff; color: var(--theme); font-weight: 700; box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+
+/* 本の表紙（縦長 2:3） */
+.tile__img--book { padding-top: 150%; background: #f1eef6; }
+.tile__img--book img { object-fit: cover; padding: 0; }
+.tile__price small { font-weight: 400; color: var(--muted); }
+
+/* 本のリスト表示 */
+.lrows { max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 8px; }
+.lrow { display: flex; gap: 12px; align-items: center; background: #fff; border-radius: 12px; padding: 8px; box-shadow: 0 1px 3px rgba(0,0,0,.06); cursor: pointer; }
+.lrow__thumb { position: relative; flex: none; width: 52px; height: 78px; border-radius: 6px; overflow: hidden; background: #f1eef6; }
+.lrow__thumb img { width: 100%; height: 100%; object-fit: cover; }
+.lrow__thumb .tile__ph { font-size: 16px; }
+.lrow__text { min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.lrow__title { font-weight: 700; font-size: 15px; }
+.lrow__sub { font-size: 12px; color: var(--muted); }
+
+/* アイデア・作品のカード */
+.cards { max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 10px; }
+.icard { background: #fff; border-radius: 14px; padding: 12px 14px; box-shadow: 0 1px 4px rgba(0,0,0,.07); display: flex; flex-direction: column; gap: 6px; cursor: pointer; }
+.icard:active, .lrow:active { transform: scale(.99); }
+.icard__head { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.icard__no { font-size: 12px; font-weight: 700; color: var(--muted); }
+.icard__title { font-weight: 700; font-size: 16px; line-height: 1.4; }
+.icard__sum { font-size: 13px; color: var(--muted); line-height: 1.55; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.tag--st { background: #eef0f3; color: #3a3f47; }
+.tag--axis-pain { background: #ffe5e5; color: #b0262b; }
+.tag--axis-treat { background: #fff1e0; color: #b25300; }
+.tag--axis-gap { background: #e6edfe; color: #2f4fbf; }
+.tag--axis-none { background: #f0f0f3; color: var(--muted); }
+
+.wkcard { display: flex; gap: 12px; }
+.wkcard__poster { position: relative; flex: none; width: 64px; height: 92px; border-radius: 8px; overflow: hidden; background: color-mix(in srgb, var(--theme) 10%, white); }
+.wkcard__poster img { width: 100%; height: 100%; object-fit: cover; }
+.wkcard__poster .tile__ph { font-size: 18px; }
+.wkcard__body { min-width: 0; display: flex; flex-direction: column; gap: 5px; }
+.svc { display: flex; flex-wrap: wrap; gap: 6px; }
+.svc__b { font-size: 12px; border-radius: 999px; padding: 3px 9px; }
+.svc__b--on { background: var(--theme); color: #fff; font-weight: 700; }
+.svc__b--off { background: #f0f0f3; color: var(--muted); }
+.svc__none { font-size: 12px; color: var(--muted); }
+.svc--detail { margin: 10px 0 0; }
+
+/* 下書き */
+.tag--draft { background: #fff4d6; color: #8a6a00; box-shadow: inset 0 0 0 1px #e8c96a; }
+.tile--draft, .icard--draft, .lrow--draft { outline: 2px dashed #e8c96a; outline-offset: -2px; }
+.tile__status--draft { background: #d4a72c; }
+.draft-box { margin: 0 16px 16px; padding: 12px; border-radius: 12px; background: #fffaf0; border: 1px solid #f0dfae; }
+.draft-box__note { margin: 0 0 4px; font-size: 13px; color: #6b5300; }
+.btn--danger { background: #fff; color: #b0262b; box-shadow: inset 0 0 0 1px #f3c2c4; }
+/* 場所カードの中の下書きボタン */
+#card-body .draft-box { margin-top: 0; }
+
+/* 左下の「＋」 */
+.add-btn {
+  position: fixed; z-index: 1150; left: 14px; bottom: calc(var(--tabbar) + 16px);
+  width: 54px; height: 54px; border-radius: 50%; border: 0; background: var(--theme); color: #fff;
+  font-size: 30px; line-height: 1; box-shadow: 0 4px 14px rgba(0,0,0,.25);
+}
+body[data-tab-type="place"] .add-btn { bottom: calc(var(--peek) + 14px); }
+
+/* 追加フォーム */
+.addform { position: fixed; inset: 0; z-index: 1600; background: rgba(0,0,0,.4); display: flex; align-items: flex-end; justify-content: center; }
+.addform__panel { width: 100%; max-width: 560px; max-height: 92%; overflow-y: auto; background: #fff; border-radius: 18px 18px 0 0; padding-bottom: var(--safe-bottom); }
+.addform__head { position: sticky; top: 0; background: #fff; z-index: 1; display: flex; align-items: center; justify-content: space-between; padding: 14px 16px 10px; border-bottom: 1px solid var(--line); }
+.addform__head h2 { margin: 0; font-size: 17px; }
+.addform__x { position: static; }
+.form { padding: 12px 16px 18px; display: flex; flex-direction: column; gap: 12px; }
+.form__note { margin: 0; font-size: 13px; color: var(--muted); line-height: 1.6; }
+.form__row { display: flex; flex-direction: column; gap: 5px; }
+.form__label { font-size: 13px; font-weight: 600; }
+.form__label b { margin-left: 6px; font-size: 11px; color: #fff; background: var(--theme); border-radius: 4px; padding: 1px 5px; }
+.form input, .form select, .form textarea {
+  font: inherit; font-size: 16px; /* 16px未満だとiPhoneで画面が拡大される */
+  border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; background: #fff; width: 100%; box-sizing: border-box;
+}
+.form textarea { resize: vertical; }
+.form .is-error { border-color: #e5484d; background: #fff5f5; }
+.form__pair { display: flex; gap: 8px; }
+.form__pair select { width: 34%; flex: none; }
+.form__done { margin: 0; font-weight: 700; font-size: 16px; color: #1b7f3b; }
+.form__json { margin: 0; font-size: 12px; background: #f6f6f8; border-radius: 10px; padding: 10px; white-space: pre-wrap; word-break: break-all; max-height: 40vh; overflow: auto; }

@@ -7,6 +7,8 @@ import { createFilters, escapeHtml as h } from './filters.js';
 import { createSheet } from './sheet.js';
 import { createCard } from './card.js';
 import { kindLabel } from './labels.js';
+import { getDrafts, draftActionsHtml } from './drafts.js';
+import { normalizePlace } from './normalize.js';
 
 const $ = (id) => document.getElementById(id);
 
@@ -34,6 +36,11 @@ export function mountPlaceView(col, { initialId } = {}) {
   const ready = (async function start() {
     try {
       places = await loadPlaces(col.files);
+      // この端末の下書き（アプリ内フォームで追加したもの）も一緒に出す
+      getDrafts(col.id).forEach((d, i) => {
+        const p = normalizePlace(d, i);
+        if (p) { p.id = d.id; p.draft = true; places.push(p); }
+      });
     } catch (e) {
       $('count').textContent = 'データを読み込めませんでした';
       toast(e.message);
@@ -95,7 +102,7 @@ export function mountPlaceView(col, { initialId } = {}) {
       return `<li class="row" data-id="${h(p.id)}">
         <span class="row__thumb">${img ? `<img src="${h(img)}" alt="" loading="lazy" decoding="async" width="56" height="56" onerror="this.remove()">` : ''}</span>
         <span class="row__text">
-          <span class="row__name">${p.wishlist ? '<span class="dot dot--wish" title="行きたい場所リスト"></span>' : ''}${h(p.name)}</span>
+          <span class="row__name">${p.draft ? '<span class="tag tag--draft">下書き</span> ' : ''}${p.wishlist ? '<span class="dot dot--wish" title="行きたい場所リスト"></span>' : ''}${h(p.name)}</span>
           <span class="row__sub"><span class="dot dot--${p.category}"></span>${h(kindLabel(p))}${p.area ? `・${h(p.area)}` : ''}${d !== null ? `・${fmtDist(d)}` : ''}${p.noCoords ? '・位置未登録' : ''}</span>
         </span>
       </li>`;
@@ -113,6 +120,7 @@ export function mountPlaceView(col, { initialId } = {}) {
   function openPlace(p) {
     placeLayer.select(p.id);
     card.showPlace(p);
+    if (p.draft) $('card-body').insertAdjacentHTML('beforeend', draftActionsHtml(col.id, p.id));
     pushCardState(p.id);
     // カードが表示されて高さが決まってから、ピンがカードに隠れない位置へ
     requestAnimationFrame(() => placeLayer.reveal(p, card.height()));

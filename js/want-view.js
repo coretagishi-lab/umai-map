@@ -2,6 +2,7 @@
 import { escapeHtml as h, toKey } from './filters.js';
 import { withAffiliate } from './affiliate.js';
 import { unwrapList } from './normalize.js';
+import { getDrafts, draftActionsHtml } from './drafts.js';
 
 export const WANT_STATUSES = ['気になる', '保留', '購入済み', '見送り'];
 
@@ -29,6 +30,7 @@ export function normalizeWant(o, i) {
     tags: Array.isArray(o.tags) ? o.tags.map(String) : [],
     memo: String(o.memo || ''),
     status: WANT_STATUSES.includes(o.status) ? o.status : '気になる',
+    draft: !!o._draft,
     image: String(o.image || ''),
     price: String(o.price || ''),
     priceJpy: o.priceJpy === null || o.priceJpy === '' || !Number.isFinite(yen) ? null : yen,
@@ -89,7 +91,8 @@ export function mountWantView(col, root, { initialId } = {}) {
       if (!r.ok) throw new Error(`${f} を読み込めませんでした（${r.status}）`);
       return r.json();
     }).then(unwrapList)));
-    items = parts.flat().map(normalizeWant);
+    const drafts = getDrafts(col.id).map((d) => ({ ...d, _draft: true }));
+    items = [...parts.flat(), ...drafts].map(normalizeWant);
     items.forEach((w) => { w._key = toKey([w.title, w.brand, w.major, w.minor, w.color, w.use, w.memo, ...w.tags].join(' ')); });
     buildFilters();
     render();
@@ -173,11 +176,11 @@ export function mountWantView(col, root, { initialId } = {}) {
 
   function tile(w) {
     // iPhoneのSafariは <button> の中のレイアウトが崩れやすいので、div にしてボタンの役割を付ける
-    return `<div class="tile tile--${statusClass(w.status)}" data-id="${h(w.id)}" role="button" tabindex="0">
+    return `<div class="tile tile--${statusClass(w.status)}${w.draft ? ' tile--draft' : ''}" data-id="${h(w.id)}" role="button" tabindex="0">
       <span class="tile__img">${w.image
         ? `<img src="${h(w.image)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'tile__ph',textContent:this.dataset.ph}))" data-ph="${h(initial(w))}">`
         : `<span class="tile__ph">${h(initial(w))}</span>`}
-        ${w.status !== '気になる' ? `<span class="tile__status">${h(w.status)}</span>` : ''}
+        ${w.draft ? '<span class="tile__status tile__status--draft">下書き</span>' : w.status !== '気になる' ? `<span class="tile__status">${h(w.status)}</span>` : ''}
       </span>
       <span class="tile__brand">${h(w.brand || w.minor)}</span>
       <span class="tile__title">${h(w.title)}</span>
@@ -216,7 +219,7 @@ export function mountWantView(col, root, { initialId } = {}) {
           ${w.buyUrl ? `<a class="btn btn--theme" href="${h(withAffiliate(w.buyUrl))}" target="_blank" rel="noopener">購入ページを開く</a>` : ''}
           ${w.url ? `<a class="btn" href="${h(w.url)}" target="_blank" rel="noopener">元の投稿を開く</a>` : ''}
         </div>
-      </div>`;
+      </div>${w.draft ? draftActionsHtml(col.id, w.id) : ''}`;
     detail.hidden = false;
     if (!inHistory) { history.pushState({ want: true }, '', `#${col.id}/${encodeURIComponent(id)}`); inHistory = true; }
     else history.replaceState({ want: true }, '', `#${col.id}/${encodeURIComponent(id)}`);
