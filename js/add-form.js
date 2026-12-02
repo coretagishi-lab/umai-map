@@ -3,6 +3,7 @@
 import { escapeHtml as h } from './filters.js';
 import { addDraft, draftJson, copyText, shareText } from './drafts.js';
 import { snsOf } from './normalize.js';
+import { canAdd, countAdd, remainingAdds, showUpsell, FREE_DAILY_ADDS } from './plan.js';
 
 // [項目名, ラベル, 入力の種類, 選択肢など]
 //   text / url / number / textarea / select / tags（読点区切り→配列） / genre2（大分類＋細分類）
@@ -127,6 +128,7 @@ export function openAddForm(col, { onSaved } = {}) {
       </div>
       <form class="form" novalidate>
         <p class="form__note">この端末の中に「下書き」として保存します。保存後に出るJSONをふわに渡すと、正式なデータになります。</p>
+        ${Number.isFinite(remainingAdds()) ? `<p class="form__quota">無料プラン：今日あと${remainingAdds()}件登録できます（1日${FREE_DAILY_ADDS}件まで）</p>` : ''}
         ${fields.map(fieldHtml).join('')}
         <div class="card__actions"><button type="submit" class="btn btn--theme">下書きに保存</button></div>
       </form>
@@ -142,8 +144,10 @@ export function openAddForm(col, { onSaved } = {}) {
     e.preventDefault();
     const firstReq = form.querySelector('[required]');
     if (firstReq && !firstReq.value.trim()) { firstReq.focus(); firstReq.classList.add('is-error'); return; }
+    if (!canAdd()) { showUpsell(`無料プランの登録は1日${FREE_DAILY_ADDS}件までです。今日の分は使い切りました（明日また登録できます）`); return; }
     const obj = collect(form, col.type);
     if (!addDraft(col.id, obj)) { alert('この端末に保存できませんでした（プライベートブラウズなどでは保存できません）'); return; }
+    countAdd();
     const json = draftJson(obj);
     form.innerHTML = `
       <p class="form__done">下書きに保存しました。</p>

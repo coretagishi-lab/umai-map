@@ -437,3 +437,24 @@ body[data-tab-type="place"] .add-btn { bottom: calc(var(--peek) + 14px); }
 .form__pair select { width: 34%; flex: none; }
 .form__done { margin: 0; font-weight: 700; font-size: 16px; color: #1b7f3b; }
 .form__json { margin: 0; font-size: 12px; background: #f6f6f8; border-radius: 10px; padding: 10px; white-space: pre-wrap; word-break: break-all; max-height: 40vh; overflow: auto; }
+
+/* ═══════════ プランの出し分け（無料／有料） ═══════════ */
+.tab--locked { opacity: .45; }
+.btn--locked { opacity: .6; filter: grayscale(.6); }
+.btn--locked .lock, .lock-chip .lock { margin-right: 4px; }
+.lock-chip { border: 0; background: #eef0f3; color: var(--muted); border-radius: 999px; font-size: 12px; padding: 2px 9px; margin-left: 6px; }
+.form__quota { margin: 0; font-size: 13px; font-weight: 600; color: var(--theme); }
+.plan-switch { display: flex; align-items: center; justify-content: flex-end; gap: 8px; padding: 10px 16px calc(10px + var(--safe-bottom)); font-size: 12px; color: var(--muted); border-top: 1px solid var(--line); }
+.plan-switch select { font-size: 14px; border: 1px solid var(--line); border-radius: 8px; padding: 4px 8px; background: #fff; }
+.upsell { position: fixed; inset: 0; z-index: 1700; background: rgba(0,0,0,.45); display: flex; align-items: center; justify-content: center; padding: 20px; }
+.upsell[hidden] { display: none; }
+.upsell__panel { width: 100%; max-width: 380px; background: #fff; border-radius: 18px; padding: 22px 18px 18px; text-align: center; display: flex; flex-direction: column; gap: 10px; }
+.upsell__lock { font-size: 34px; }
+.upsell__panel h2 { margin: 0; font-size: 18px; }
+.upsell__reason { margin: 0; font-size: 13px; color: var(--muted); line-height: 1.6; }
+.upsell__list { list-style: none; margin: 4px 0 0; padding: 0; text-align: left; display: flex; flex-direction: column; gap: 8px; }
+.upsell__list li { display: grid; grid-template-columns: 28px 1fr; column-gap: 6px; align-items: center; background: #f6f6f8; border-radius: 10px; padding: 8px 10px; }
+.upsell__list li span { grid-row: span 2; font-size: 20px; }
+.upsell__list b { font-size: 14px; }
+.upsell__list small { font-size: 12px; color: var(--muted); }
+.upsell__soon { margin: 4px 0 0; font-size: 13px; font-weight: 700; color: var(--theme); }

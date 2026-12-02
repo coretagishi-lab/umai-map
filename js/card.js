@@ -4,6 +4,21 @@ import { kindLabel } from './labels.js';
 import { hoursHtml } from './hours.js';
 import { withAffiliate } from './affiliate.js';
 import { escapeHtml as h } from './filters.js';
+import { isPaid } from './plan.js';
+
+const LOCK = '<span class="lock" aria-hidden="true">🔒</span>';
+/** 有料機能の外部リンク：無料プランではボタンを見せたままロック（押すと有料案内） */
+function paidLink(cls, url, label, reason) {
+  return isPaid()
+    ? `<a class="${cls}" href="${h(withAffiliate(url))}" target="_blank" rel="noopener">${label}</a>`
+    : `<button type="button" class="${cls} btn--locked" data-upsell="${h(reason)}">${LOCK}${label}</button>`;
+}
+function phoneHtml(phone) {
+  if (!phone) return '';
+  return isPaid()
+    ? `<a href="tel:${h(phone.replace(/[^\d+]/g, ''))}">${h(phone)}</a>`
+    : `${h(phone)} <button type="button" class="lock-chip" data-upsell="電話番号をタップして発信できるのは有料プランです">${LOCK}発信</button>`;
+}
 
 /** 「項目名：値」の行（値が空なら出さない）。html=true の値はそのまま入れる */
 function infoRows(rows) {
@@ -51,11 +66,11 @@ export function createCard(el, body, { onClose } = {}) {
           </div>
         </div>
         ${hoursHtml(p.hours)}
-        ${infoRows([['定休日', p.closedDays], ['料金目安', p.priceRange], ['電話', p.phone && `<a href="tel:${h(p.phone.replace(/[^\d+]/g, ''))}">${h(p.phone)}</a>`, true]])}
+        ${infoRows([['定休日', p.closedDays], ['料金目安', p.priceRange], ['電話', phoneHtml(p.phone), true]])}
         ${p.memo ? `<p class="card__memo">${h(p.memo)}</p>` : ''}
         <div class="card__actions">
-          ${p.officialUrl ? `<a class="btn" href="${h(withAffiliate(p.officialUrl))}" target="_blank" rel="noopener">公式サイト</a>` : ''}
-          ${p.tabelogUrl ? `<a class="btn btn--primary" href="${h(withAffiliate(p.tabelogUrl))}" target="_blank" rel="noopener">食べログを開く（電話・予約）</a>` : ''}
+          ${p.officialUrl ? paidLink('btn', p.officialUrl, '公式サイト', '公式サイトへの直通リンクは有料プランです') : ''}
+          ${p.tabelogUrl ? paidLink('btn btn--primary', p.tabelogUrl, '食べログを開く（電話・予約）', '食べログへの直通リンクは有料プランです') : ''}
           ${p.instagramUrl ? `<a class="btn" href="${h(p.instagramUrl)}" target="_blank" rel="noopener">Instagramの元投稿</a>` : ''}
           <a class="btn" href="${mapsUrl(p)}" target="_blank" rel="noopener">Googleマップで開く</a>
         </div>
