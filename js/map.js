@@ -52,7 +52,7 @@ export function createPlaceLayer(map, onSelect) {
   function setPlaces(list) {
     cluster.clearLayers();
     markers.clear();
-    const arr = list.map((p) => {
+    const arr = list.filter((p) => !p.noCoords).map((p) => {
       const m = L.marker([p.lat, p.lng], { icon: placeIcon(p, p.id === selectedId), keyboard: false, title: p.name });
       m.on('click', () => onSelect(p));
       markers.set(p.id, m);
@@ -73,6 +73,7 @@ export function createPlaceLayer(map, onSelect) {
 
   /** ピンが見える状態にして中心付近へ（下のカードで隠れないよう少し上に） */
   function reveal(p, bottomPx = 0) {
+    if (p.noCoords) return; // 位置未登録の店は地図を動かさない
     const m = markers.get(p.id);
     const go = () => panAbove(map, [p.lat, p.lng], bottomPx);
     if (m) cluster.zoomToShowLayer(m, go);

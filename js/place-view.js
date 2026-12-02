@@ -46,10 +46,11 @@ export function mountPlaceView(col, { initialId } = {}) {
     // URLで店が指定されていれば直接その店を開く。なければ店の多い地域を表示
     const hit = initialId && places.find((p) => p.id === initialId);
     if (hit) {
-      map.setView([hit.lat, hit.lng], 16, { animate: false });
+      if (!hit.noCoords) map.setView([hit.lat, hit.lng], 16, { animate: false });
       openPlace(hit);
     } else {
-      if (places.length) map.fitBounds(mainArea(places), { padding: [40, 40], maxZoom: 14, animate: false });
+      const located = places.filter((p) => !p.noCoords);
+      if (located.length) map.fitBounds(mainArea(located), { padding: [40, 40], maxZoom: 14, animate: false });
       // 開いたらすぐ現在地へ。取れなければ（許可しない・圏外など）そのまま店の多い地域を表示
       locator.locate({ zoom: 15 }).then(() => renderList()).catch((e) => console.info(e.message));
     }
@@ -76,7 +77,9 @@ export function mountPlaceView(col, { initialId } = {}) {
     const me = locator.last();
     let rows = visible;
     if (me) {
-      rows = visible.map((p) => ({ p, d: distanceM(me, p) })).sort((a, b) => a.d - b.d);
+      // 位置未登録の店は最後に
+      rows = visible.map((p) => ({ p, d: p.noCoords ? null : distanceM(me, p) }))
+        .sort((a, b) => (a.d ?? Infinity) - (b.d ?? Infinity));
     } else {
       rows = visible.map((p) => ({ p, d: null }));
     }
@@ -93,7 +96,7 @@ export function mountPlaceView(col, { initialId } = {}) {
         <span class="row__thumb">${img ? `<img src="${h(img)}" alt="" loading="lazy" decoding="async" width="56" height="56" onerror="this.remove()">` : ''}</span>
         <span class="row__text">
           <span class="row__name">${p.wishlist ? '<span class="dot dot--wish" title="行きたい場所リスト"></span>' : ''}${h(p.name)}</span>
-          <span class="row__sub"><span class="dot dot--${p.category}"></span>${h(kindLabel(p))}${p.area ? `・${h(p.area)}` : ''}${d !== null ? `・${fmtDist(d)}` : ''}</span>
+          <span class="row__sub"><span class="dot dot--${p.category}"></span>${h(kindLabel(p))}${p.area ? `・${h(p.area)}` : ''}${d !== null ? `・${fmtDist(d)}` : ''}${p.noCoords ? '・位置未登録' : ''}</span>
         </span>
       </li>`;
     }).join('');
@@ -198,7 +201,7 @@ export function mountPlaceView(col, { initialId } = {}) {
     open: (id) => {
       const p = places.find((x) => x.id === id);
       if (!p) return;
-      map.setView([p.lat, p.lng], Math.max(map.getZoom(), 16), { animate: false });
+      if (!p.noCoords) map.setView([p.lat, p.lng], Math.max(map.getZoom(), 16), { animate: false });
       openPlace(p);
     },
     show: () => { map.invalidateSize(); },

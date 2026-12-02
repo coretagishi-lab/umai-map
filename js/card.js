@@ -11,7 +11,7 @@ function infoRows(rows) {
   return out.length ? `<div class="info">${out.join('')}</div>` : '';
 }
 
-const mapsUrl = (x) => `https://www.google.com/maps/search/?api=1&query=${x.lat},${x.lng}`;
+const mapsUrl = (x) => `https://www.google.com/maps/search/?api=1&query=${x.noCoords ? encodeURIComponent(x.address || x.name) : `${x.lat},${x.lng}`}`;
 
 export function createCard(el, body, { onClose } = {}) {
   document.getElementById('card-close').addEventListener('click', () => onClose?.());
@@ -47,7 +47,7 @@ export function createCard(el, body, { onClose } = {}) {
               ${p.status === '訪問済み' ? '<span class="tag tag--done">訪問済み</span>' : ''}
             </div>
             <h2 class="card__name">${h(p.name)}</h2>
-            ${p.address ? `<p class="card__addr">${h(p.address)}${p.approx ? '<span class="approx">（位置はおおよそ）</span>' : ''}</p>` : ''}
+            ${p.address ? `<p class="card__addr">${h(p.address)}${p.noCoords ? '<span class="approx">（位置未登録・地図にピンなし）</span>' : p.approx ? '<span class="approx">（位置はおおよそ）</span>' : ''}</p>` : ''}
           </div>
         </div>
         ${hoursHtml(p.hours)}

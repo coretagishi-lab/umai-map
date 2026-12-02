@@ -92,12 +92,15 @@ function normCategory(raw) {
   return v ? 'other' : 'food';
 }
 
-/** 店1件を正式な形にそろえる。緯度経度か名前が読めないものは null を返す */
+/** 店1件を正式な形にそろえる。名前が読めないものは null。
+ *  緯度経度が無いものは noCoords:true で残す（地図にピンは出ないが、一覧と検索には出る） */
 export function normalizePlace(o, index = 0) {
-  const lat = toNum(pick(o, 'lat'));
-  const lng = toNum(pick(o, 'lng'));
+  let lat = toNum(pick(o, 'lat'));
+  let lng = toNum(pick(o, 'lng'));
   const name = pick(o, 'name');
-  if (lat === undefined || lng === undefined || !name) return null;
+  if (!name) return null;
+  const noCoords = lat === undefined || lng === undefined;
+  if (noCoords) { lat = null; lng = null; }
 
   const instagramUrl = String(pick(o, 'instagramUrl') ?? '');
   const rawSource = pick(o, 'source');
@@ -108,7 +111,7 @@ export function normalizePlace(o, index = 0) {
   return {
     id: String(pick(o, 'id') ?? (code || stableId('p', `${name}|${lat}|${lng}|${index}`))),
     name: String(name),
-    lat, lng,
+    lat, lng, noCoords,
     category: normCategory(pick(o, 'category')),
     kind: String(pick(o, 'kind') ?? ''),
     area: String(pick(o, 'area') ?? ''),

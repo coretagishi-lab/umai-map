@@ -10,14 +10,17 @@ const warn = (msg) => { problems++; console.log('  ⚠ ' + msg); };
 const inJapan = (x) => x.lat > 20 && x.lat < 46 && x.lng > 122 && x.lng < 154;
 const readJson = async (f) => JSON.parse(await readFile(f, 'utf8'));
 
+let sameId = 0;
 function checkList(list, fn) {
   const ids = new Map();
   const items = [];
   list.forEach((r, i) => {
     const x = fn(r, i);
     if (!x) return warn(`${i + 1}件目：名前か緯度経度が読めません → ${JSON.stringify(r).slice(0, 80)}`);
-    if (!inJapan(x)) warn(`${x.name}：緯度経度が日本の外です（緯度と経度が逆かも）`);
-    if (ids.has(x.id)) warn(`${x.name}：ID「${x.id}」が ${ids.get(x.id)} と重複`);
+    // 緯度と経度の入れ違いだけを指摘（海外の場所はそのまま通す）
+    if (!x.noCoords && (Math.abs(x.lat) > 90 || (x.lng > 20 && x.lng < 46 && x.lat > 122 && x.lat < 154))) warn(`${x.name}：緯度と経度が逆かもしれません`);
+    // 同じ投稿で複数の場所を紹介しているとIDが重なる。画面では -2, -3 を付けて区別するので数えるだけ
+    if (ids.has(x.id)) sameId++;
     ids.set(x.id, x.name);
     items.push(x);
   });
@@ -25,12 +28,27 @@ function checkList(list, fn) {
 }
 
 // 店
-const placesRaw = unwrapList(await readJson(`${dir}/places.json`));
-console.log(`\n■ 店（places.json）: ${placesRaw.length}件`);
+// 場所タブのファイル一覧は collections.json から（無ければ places.json だけ）
+let placeFiles = ['data/places.json'];
+try {
+  const conf = await readJson(`${dir}/collections.json`);
+  placeFiles = conf.collections.filter((c) => c.type === 'place').flatMap((c) => c.files);
+} catch {}
+let placesRaw = [];
+for (const f of placeFiles) {
+  const list = unwrapList(await readJson(f.replace(/^data\//, `${dir}/`)));
+  console.log(`  ${f}: ${list.length}件`);
+  placesRaw = placesRaw.concat(list);
+}
+console.log(`\n■ 場所（${placeFiles.length}ファイル）: ${placesRaw.length}件`);
 const places = checkList(placesRaw, normalizePlace);
 const food = places.filter((p) => p.category === 'food').length;
 const wish = places.filter((p) => p.wishlist).length;
 console.log(`  飲食店 ${food}／その他 ${places.length - food}（うち行きたい場所リスト ${wish}）`);
+if (sameId) console.log(`  同じ投稿で複数の場所 ${sameId}件（画面では自動で区別）`);
+sameId = 0;
+const noCoords = places.filter((p) => p.noCoords);
+if (noCoords.length) console.log(`  位置未登録（ピンなし・一覧と検索には出る）${noCoords.length}件：${noCoords.map((p) => p.name).join('、')}`);
 const approx = places.filter((p) => p.approx);
 if (approx.length) console.log(`  位置がおおよその店 ${approx.length}件：${approx.map((p) => p.name).join('、')}`);
 
