@@ -22,7 +22,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-17",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "+82-51-722-6002"
  },
  {
   "name": "UMIGAMETAI シュノーケリングツアー",
@@ -77,7 +78,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-22",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-6421-0919"
  },
  {
   "name": "立食い鮨 鮨川（すしかわ）",
@@ -103,7 +105,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-22",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "050-5868-1141"
  },
  {
   "name": "銀座 鮨 しょう介",
@@ -128,7 +131,11 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-22",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-6263-2450",
+  "phone_alt": [
+   "050-5456-3913"
+  ]
  },
  {
   "name": "横浜中納言 日本大通り",
@@ -153,7 +160,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-22",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "045-264-4976"
  },
  {
   "name": "うなぎ割烹 圭すけ",
@@ -178,7 +186,11 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-22",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-6264-8070",
+  "phone_alt": [
+   "050-5869-7266"
+  ]
  },
  {
   "name": "櫻木（さくらぎ）",
@@ -196,7 +208,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-22",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-6264-3773"
  },
  {
   "name": "鮨おにかい",
@@ -214,7 +227,11 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-22",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-3714-9888",
+  "phone_alt": [
+   "050-5456-3683"
+  ]
  },
  {
   "name": "地鶏屋 井むら",
@@ -232,7 +249,11 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-22",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "097-594-1611",
+  "phone_alt": [
+   "050-5493-4460"
+  ]
  },
  {
   "name": "鮨むん",
@@ -250,7 +271,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-23",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-6435-6075"
  },
  {
   "name": "NoruraDa（ノルラダ）",
@@ -276,7 +298,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-23",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-6807-4811"
  },
  {
   "name": "スマークリック チョップス（SMAKELIJK！ C'Hops）",
@@ -294,7 +317,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-24",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-6420-0359"
  },
  {
   "name": "生タンとハラミ 焼肉みゆき苑",
@@ -319,7 +343,11 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-24",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-6913-7713",
+  "phone_alt": [
+   "050-5571-0416"
+  ]
  },
  {
   "name": "赤身焼肉と韓国料理 ウシノカリスマ 小倉店",
@@ -342,7 +370,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-24",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "093-953-7829"
  },
  {
   "name": "Arcadia（アルカディア）",
@@ -367,7 +396,11 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-25",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "050-5869-3748",
+  "phone_alt": [
+   "090-3639-5581"
+  ]
  },
  {
   "name": "食堂とだか",
@@ -392,7 +425,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-25",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-6420-3734"
  },
  {
   "name": "鉄板焼き 恵伝（EDEN）",
@@ -418,7 +452,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-25",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-5422-7611"
  },
  {
   "name": "新富町 鴨ゆき",
@@ -436,7 +471,11 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-25",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-5244-9007",
+  "phone_alt": [
+   "050-5869-3352"
+  ]
  },
  {
   "name": "玉川上水・内藤新宿分水散歩道",
@@ -511,7 +550,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-27",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-6667-0308"
  },
  {
   "name": "Lisian by Hiroki Shimono",
@@ -536,7 +576,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-27",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "06-6224-0075"
  },
  {
   "name": "鮨 嘉六（すしかろく）",
@@ -554,7 +595,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-27",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "050-5492-6231"
  },
  {
   "name": "焼蒸鍋Dining おうめい -嚶鳴-",
@@ -579,7 +621,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-27",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "06-6265-8866"
  },
  {
   "name": "てっぺん 渋谷 女道場",
@@ -605,7 +648,11 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-27",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-5428-3698",
+  "phone_alt": [
+   "050-5385-2656"
+  ]
  },
  {
   "name": "ひまり商店 丸の内店",
@@ -627,7 +674,11 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-27",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-5860-3735",
+  "phone_alt": [
+   "050-5872-6874"
+  ]
  },
  {
   "name": "炭火焼肉バル AGITO HIRAO",
@@ -652,7 +703,11 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-27",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "092-707-2989",
+  "phone_alt": [
+   "050-5597-4387"
+  ]
  },
  {
   "name": "PIZZERIA SPONTINI カスケード原宿店",
@@ -674,7 +729,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-27",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-6434-5850"
  },
  {
   "name": "薬師池公園（薬師雲海＆紅葉ライトアップ）",
@@ -699,7 +755,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-27",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "042-860-5117"
  },
  {
   "name": "鮨 五十六歩",
@@ -724,7 +781,11 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-27",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-6433-7436",
+  "phone_alt": [
+   "050-5590-4747"
+  ]
  },
  {
   "name": "SATOYAMA TERRACE（サトヤマテラス）",
@@ -749,7 +810,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-27",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "0439-29-7319"
  },
  {
   "name": "CYCL",
@@ -774,7 +836,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-27",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "0555-28-7224"
  },
  {
   "name": "ゆうみ Sauna Cafe",
@@ -799,7 +862,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-27",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "0470-55-1333"
  },
  {
   "name": "edén（エデン）RESTAURANT & SPA",
@@ -824,7 +888,11 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-27",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "0470-64-6377",
+  "phone_alt": [
+   "0470-64-6370"
+  ]
  },
  {
   "name": "サウナグッズ専門店 samomo",
@@ -867,7 +935,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-27",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-5544-8478"
  },
  {
   "name": "サウナ＆ホテル かるまる池袋",
@@ -892,7 +961,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-27",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-3986-3726"
  },
  {
   "name": "渋谷SAUNAS",
@@ -968,7 +1038,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-27",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "04-7178-3726"
  },
  {
   "name": "スパジアムジャポン（スパジャポ）",
@@ -993,7 +1064,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-27",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "042-473-2828"
  },
  {
   "name": "スパ＆ホテル 舞浜ユーラシア",
@@ -1018,7 +1090,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-27",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "047-351-4126"
  },
  {
   "name": "Prus Sauna 新宿歌舞伎町タワー店",
@@ -1036,7 +1109,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-28",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-3200-8686"
  },
  {
   "name": "毎日サウナ東京 幕張",
@@ -1061,7 +1135,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-28",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "043-239-7733"
  },
  {
   "name": "富士山の見える全室個室サウナ付旅館 しずく",
@@ -1077,7 +1152,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-28",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "0555-62-1563"
  },
  {
   "name": "鮨 浅草雷門 幸凛",
@@ -1095,7 +1171,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-28",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-5828-6265"
  },
  {
   "name": "焼肉 東京24区",
@@ -1120,7 +1197,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-28",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "070-8805-0429"
  },
  {
   "name": "焼肉やっちゃん 浅草橋分店",
@@ -1141,7 +1219,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-28",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "050-5869-4063"
  },
  {
   "name": "御岳山",
@@ -1191,7 +1270,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-28",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-6381-7974"
  },
  {
   "name": "日本のお酒と馬肉料理 うまえびす",
@@ -1216,7 +1296,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-28",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-6432-5640"
  },
  {
   "name": "高尾山名主 いろりの里 ごん助",
@@ -1241,7 +1322,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-28",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "042-661-2700"
  },
  {
   "name": "アクアワールド茨城県大洗水族館（NIGHT AQUAWORLD）",
@@ -1291,7 +1373,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-28",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-5779-3670"
  },
  {
   "name": "沼津港深海水族館 シーラカンス・ミュージアム",
@@ -1316,7 +1399,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-28",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "055-954-0606"
  },
  {
   "name": "KUDOCHI sauna 京都河原町店",
@@ -1334,7 +1418,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-28",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "070-3105-5461"
  },
  {
   "name": "WAGYU割烹 芋洗坂の下",
@@ -1359,7 +1444,11 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-28",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-6434-7300",
+  "phone_alt": [
+   "050-5456-1907"
+  ]
  },
  {
   "name": "喫酒オルタナ",
@@ -1384,7 +1473,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-28",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "050-5595-9778"
  },
  {
   "name": "だるま酒場 新橋店",
@@ -1434,7 +1524,11 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-28",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "092-741-7778",
+  "phone_alt": [
+   "050-5597-9180"
+  ]
  },
  {
   "name": "納豆工房せんだい屋 池尻大橋店",
@@ -1459,7 +1553,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-28",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-5431-3935"
  },
  {
   "name": "つきや",
@@ -1484,7 +1579,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-28",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "06-6355-4765"
  },
  {
   "name": "SANCYA GOOD HORUMONZ（サンチャ グッド ホルモンズ）",
@@ -1575,7 +1671,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-29",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "0995-78-2121"
  },
  {
   "name": "焼肉木村",
@@ -1625,7 +1722,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-29",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "070-9350-7246"
  },
  {
   "name": "KIWAMI SAUNA 大須",
@@ -1643,7 +1741,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-30",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "080-5715-9748"
  },
  {
   "name": "門仲SAUNAS LO",
@@ -1693,7 +1792,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-30",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-6303-7851"
  },
  {
   "name": "サーマルクライムスタジオ富士",
@@ -1718,7 +1818,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-30",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "080-6330-1447"
  },
  {
   "name": "RAKU SPA Station 武蔵小金井",
@@ -1743,7 +1844,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-30",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "042-316-5959"
  },
  {
   "name": "Premium hotel MONday 舞浜ビュー II",
@@ -1793,7 +1895,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-30",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "0422-21-7004"
  },
  {
   "name": "SAUNA霧宙",
@@ -1818,7 +1921,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-30",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "050-1726-0426"
  },
  {
   "name": "etoe sauna & hotel",
@@ -1843,7 +1947,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-30",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "050-1726-0426"
  },
  {
   "name": "SAUNA OOO TOKYO",
@@ -1868,7 +1973,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-30",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "050-1726-0426"
  },
  {
   "name": "KUDOCHI sauna 六本木",
@@ -1886,7 +1992,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-30",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "050-1726-0426"
  },
  {
   "name": "サウナ大橋会館",
@@ -1911,7 +2018,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-30",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "050-1726-0426"
  },
  {
   "name": "Render Fika Sammu",
@@ -1927,7 +2035,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-30",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "0475-78-3050"
  },
  {
   "name": "FLOBA",
@@ -1977,7 +2086,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-30",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-6427-9650"
  },
  {
   "name": "BYE BYE MR.",
@@ -2002,7 +2112,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-30",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "050-5570-2909"
  },
  {
   "name": "ホテルサンバレー伊豆長岡 本館",
@@ -2027,7 +2138,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-30",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "055-948-3800"
  },
  {
   "name": "天空SAUNA",
@@ -2077,7 +2189,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-30",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-6416-3224"
  },
  {
   "name": "一石三鳥 韓邸",
@@ -2102,7 +2215,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-30",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-6809-2156"
  },
  {
   "name": "魚の店 オカモ倶楽部 中目黒店",
@@ -2126,7 +2240,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-30",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-5720-8411"
  },
  {
   "name": "松葉屋茶寮・方舟GALLERY",
@@ -2149,7 +2264,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-11-30",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "070-4441-9857"
  },
  {
   "name": "YUTORIBASTAY ATAMI",
@@ -2222,7 +2338,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-01",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "050-5571-1386"
  },
  {
   "name": "氷の水族館",
@@ -2248,7 +2365,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-01",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "0226-24-5755"
  },
  {
   "name": "富士喜商店 新宿総本店",
@@ -2312,7 +2430,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-01",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "042-473-2828"
  },
  {
   "name": "テルマー湯 新宿店",
@@ -2510,7 +2629,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-01",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "06-6331-4126"
  },
  {
   "name": "スーパーサウナ一宮",
@@ -2551,7 +2671,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-01",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "0287-74-2181"
  },
  {
   "name": "GLAMPING KASHIMA 753",
@@ -2567,7 +2688,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-01",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "0299-77-5302"
  },
  {
   "name": "赤沢日帰り温泉館",
@@ -2633,7 +2755,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-01",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-5798-7331"
  },
  {
   "name": "LOCUST＋ 新宿マルイ本館7階店",
@@ -2658,7 +2781,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-01",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-5315-0163"
  },
  {
   "name": "焼鳥 感呼鶏（かんこどり）",
@@ -2683,7 +2807,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-01",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "045-306-9929"
  },
  {
   "name": "lilgo（リルゴ）裏道玄坂",
@@ -2708,7 +2833,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-01",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-6809-0878"
  },
  {
   "name": "山梨県立富士湧水の里水族館（森の中の水族館。）",
@@ -2733,7 +2859,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-01",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "0555-20-5135"
  },
  {
   "name": "横浜天然温泉 SPA EAS（スパイアス）",
@@ -2808,7 +2935,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-01",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "042-316-5959"
  },
  {
   "name": "タイムズ スパ・レスタ",
@@ -2833,7 +2961,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-01",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-5979-8924"
  },
  {
   "name": "東京荻窪天然温泉 なごみの湯",
@@ -2858,7 +2987,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-01",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-3398-4126"
  },
  {
   "name": "ザ・センチュリオンサウナ レスト＆ステイ 江戸東京",
@@ -2876,7 +3006,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-01",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-3833-1501"
  },
  {
   "name": "From P Hakuba（フロムピー）",
@@ -2894,7 +3025,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-01",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "0261-72-3780"
  },
  {
   "name": "串焼専門 佐五右衛門 中目黒",
@@ -2917,7 +3049,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-01",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-6452-4515"
  },
  {
   "name": "大曽根温泉 湯の城",
@@ -2935,7 +3068,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-01",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "052-933-0261"
  },
  {
   "name": "山中湖マリンハウスmomo（ドーム船ワカサギ釣り）",
@@ -2953,7 +3087,11 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-01",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "080-2072-3939",
+  "phone_alt": [
+   "090-3502-3522"
+  ]
  },
  {
   "name": "JIKON SAUNA TOKYO",
@@ -2971,7 +3109,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-01",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "070-8427-9882"
  },
  {
   "name": "那須ロープウェイ",
@@ -2996,7 +3135,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-01",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "0287-32-2246"
  },
  {
   "name": "竜頭の滝",
@@ -3012,7 +3152,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-01",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "0287-32-2246"
  },
  {
   "name": "小太郎茶屋",
@@ -3037,7 +3178,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-01",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "0287-32-2246"
  },
  {
   "name": "おしらじの滝",
@@ -3053,7 +3195,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-01",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "0287-32-2246"
  },
  {
   "name": "華厳滝",
@@ -3069,7 +3212,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-01",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "0287-32-2246"
  },
  {
   "name": "あわわ屋",
@@ -3094,7 +3238,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-01",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-5967-2262"
  },
  {
   "name": "8Seas Sauna HIRA（エイトシーズサウナ比良）",
@@ -3144,7 +3289,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-01",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "049-277-4126"
  },
  {
   "name": "YOSUL（ヨスル）",
@@ -3162,7 +3308,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-01",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-6233-7573"
  },
  {
   "name": "祖谷のかずら橋",
@@ -3187,7 +3334,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-01",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "0883-76-0877"
  },
  {
   "name": "カナデ ラウンジ（雅叙園東京）",
@@ -3232,7 +3380,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-02",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "042-676-4576"
  },
  {
   "name": "トラットリア ブカ マッシモ",
@@ -3254,7 +3403,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-02",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-5809-9022"
  },
  {
   "name": "水のみち風のみち 湯ヶ島たつた",
@@ -3272,7 +3422,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-02",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "0558-85-0511"
  },
  {
   "name": "crisscross（クリスクロス）",
@@ -3297,7 +3448,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-02",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-6434-1266"
  },
  {
   "name": "雨降山 大山寺",
@@ -3313,7 +3465,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-02",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "0463-95-2011"
  },
  {
   "name": "鮨 浜なな",
@@ -3331,7 +3484,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-02",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "045-620-3230"
  },
  {
   "name": "熱海 山龢（さんが）",
@@ -3347,7 +3501,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-02",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "0557-68-3310"
  },
  {
   "name": "生姜サウナ 金の亀",
@@ -3372,7 +3527,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-02",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-6426-5671"
  },
  {
   "name": "牡蠣場 北海道厚岸 コレド室町店",
@@ -3394,7 +3550,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-02",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "03-6262-3144"
  },
  {
   "name": "天然温泉 久松湯",
@@ -3419,7 +3576,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-02",
-  "sns": "threads"
+  "sns": "threads",
+  "phone": "03-3991-5092"
  },
  {
   "name": "湖たつ（Sixフロート）",
@@ -3435,7 +3593,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-02",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "053-401-1233"
  },
  {
   "name": "炭棲堂（すみずみどう）",
@@ -3461,7 +3620,8 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-02",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "075-681-5010"
  },
  {
   "name": "ふふ 東京 銀座",
@@ -3477,6 +3637,7 @@
   "tags": [],
   "source": "places-to-go",
   "savedAt": "2026-12-02",
-  "sns": "instagram"
+  "sns": "instagram",
+  "phone": "0570-0117-22"
  }
 ]

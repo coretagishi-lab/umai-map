@@ -26,6 +26,7 @@ const ALIASES = {
   closedDays: ['closedDays', '定休日'],
   priceRange: ['priceRange', '料金目安'],
   phone: ['phone', '電話'],
+  phoneAlt: ['phone_alt', 'phoneAlt'],
   officialUrl: ['officialUrl', 'official_url', '公式URL'],
   tags: ['tags', 'タグ'],
   hours: ['hours', '営業時間'],
@@ -136,6 +137,7 @@ export function normalizePlace(o, index = 0) {
     closedDays: String(o.closedDays ?? o['定休日'] ?? ''),
     priceRange: String(o.priceRange ?? o['料金目安'] ?? ''),
     phone: String(o.phone ?? o['電話'] ?? ''),
+    phoneAlt: (Array.isArray(o.phone_alt ?? o.phoneAlt) ? (o.phone_alt ?? o.phoneAlt) : []).map(String).filter(Boolean), // 2つ目以降の番号
     officialUrl: String(o.officialUrl ?? o.official_url ?? o['公式URL'] ?? ''),
   };
 }

@@ -13,11 +13,13 @@ function paidLink(cls, url, label, reason) {
     ? `<a class="${cls}" href="${h(withAffiliate(url))}" target="_blank" rel="noopener">${label}</a>`
     : `<button type="button" class="${cls} btn--locked" data-upsell="${h(reason)}">${LOCK}${label}</button>`;
 }
-function phoneHtml(phone) {
+function phoneHtml(phone, alt = []) {
   if (!phone) return '';
-  return isPaid()
+  const main = isPaid()
     ? `<a href="tel:${h(phone.replace(/[^\d+]/g, ''))}">${h(phone)}</a>`
     : `${h(phone)} <button type="button" class="lock-chip" data-upsell="電話番号をタップして発信できるのは有料プランです">${LOCK}発信</button>`;
+  // 2つ目以降の番号は小さく併記（リンクにはしない）
+  return main + (alt.length ? `<small class="info__alt">${alt.map(h).join('／')}</small>` : '');
 }
 
 /** 「項目名：値」の行（値が空なら出さない）。html=true の値はそのまま入れる */
@@ -66,7 +68,7 @@ export function createCard(el, body, { onClose } = {}) {
           </div>
         </div>
         ${hoursHtml(p.hours)}
-        ${infoRows([['定休日', p.closedDays], ['料金目安', p.priceRange], ['電話', phoneHtml(p.phone), true]])}
+        ${infoRows([['定休日', p.closedDays], ['料金目安', p.priceRange], ['電話', phoneHtml(p.phone, p.phoneAlt), true]])}
         ${p.memo ? `<p class="card__memo">${h(p.memo)}</p>` : ''}
         <div class="card__actions">
           ${p.officialUrl ? paidLink('btn', p.officialUrl, '公式サイト', '公式サイトへの直通リンクは有料プランです') : ''}
