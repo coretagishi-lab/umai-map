@@ -29,7 +29,7 @@ export function visibleTabs(cols, prefs = loadPrefs()) {
 /** 無料プランで開けるタブのid。選んだものが無ければ、表示中の先頭から3つ */
 export function activeIds(cols, prefs = loadPrefs()) {
   const ids = new Set(cols.map((c) => c.id));
-  const chosen = prefs.active.filter((id) => ids.has(id)).slice(0, FREE_TAB_LIMIT);
+  const chosen = prefs.active.filter((id) => ids.has(id) && !prefs.hidden.includes(id)).slice(0, FREE_TAB_LIMIT);
   if (chosen.length) return chosen;
   return visibleTabs(cols, prefs).slice(0, FREE_TAB_LIMIT).map((c) => c.id);
 }

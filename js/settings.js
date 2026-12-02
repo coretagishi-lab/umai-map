@@ -27,7 +27,7 @@ export function openSettings(cols) {
             ${order.map((id, i) => {
               const c = byId[id];
               const on = active.has(id);
-              const full = active.size >= FREE_TAB_LIMIT && !on;
+              const full = (active.size >= FREE_TAB_LIMIT && !on) || hidden.has(id); // 非表示のタブは「使う」に選べない
               return `<li class="settings__tab${hidden.has(id) ? ' is-hidden' : ''}">
                 <span class="settings__move">
                   <button type="button" data-act="up" data-id="${h(id)}" ${i === 0 ? 'disabled' : ''} aria-label="上へ">▲</button>
@@ -67,9 +67,12 @@ export function openSettings(cols) {
   };
   const onChange = (e) => {
     const { act, id } = e.target.dataset;
-    if (act === 'show') e.target.checked ? hidden.delete(id) : hidden.add(id);
+    if (act === 'show') {
+      if (e.target.checked) hidden.delete(id);
+      else { hidden.add(id); active.delete(id); } // 非表示にしたら「使う」も外して枠を空ける
+    }
     if (act === 'active') {
-      if (e.target.checked && active.size < FREE_TAB_LIMIT) active.add(id);
+      if (e.target.checked && active.size < FREE_TAB_LIMIT && !hidden.has(id)) active.add(id);
       else active.delete(id);
     }
     if (act === 'plan') plan = e.target.value;
