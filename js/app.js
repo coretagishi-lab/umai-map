@@ -6,7 +6,9 @@ import { mountListView } from './list-view.js';
 import { openAddForm } from './add-form.js';
 import { findDraft, removeDraft, draftJson, copyText, shareText } from './drafts.js';
 import { setAffiliateRules } from './affiliate.js';
-import { PLANS, getPlan, setPlan, canOpenTab, canAdd, showUpsell, FREE_TAB_LIMIT, FREE_DAILY_ADDS } from './plan.js';
+import { canAdd, showUpsell, setUpsellVideo, FREE_TAB_LIMIT, FREE_DAILY_ADDS } from './plan.js';
+import { visibleTabs, makeTabAllowed } from './tab-prefs.js';
+import { openSettings } from './settings.js';
 import { escapeHtml as h, toKey } from './filters.js';
 
 // 型 → 画面の作り方
@@ -32,12 +34,17 @@ let current = null;
     conf = { collections: [{ id: 'places', type: 'place', name: '場所', icon: '📍', color: '#e5484d', files: ['data/places.json'] }] };
   }
   setAffiliateRules(conf.affiliate?.rules);
+  setUpsellVideo(conf.upsell);
   const cols = (conf.collections || []).filter((c) => VIEW_TYPES[c.type]);
+  allCols = cols;
+  tabAllowed = makeTabAllowed(cols);
+  const shown = visibleTabs(cols);
+  const first = (shown.find((c) => tabAllowed(c.id)) || shown[0])?.id;
 
   // URL：#タブID/項目ID。旧形式の #項目ID は場所タブとして扱う
   const [hashTab, hashId] = parseHash(cols);
 
-  buildTabbar(cols);
+  buildTabbar(shown);
   for (const col of cols) {
     const el = col.type === 'place' ? $('view-places') : makeViewEl(col);
     el.hidden = true;
@@ -45,13 +52,13 @@ let current = null;
     views.set(col.id, { col, el, api });
   }
   // 無料プランでロック中のタブがURLで指定されていたら、先頭のタブを開いて案内を出す
-  if (hashTab && !tabAllowed(hashTab)) { select(cols[0]?.id); showUpsell(lockReason()); }
-  else select(hashTab || cols[0]?.id);
+  if (hashTab && !tabAllowed(hashTab)) { select(first); showUpsell(lockReason()); }
+  else select(hashTab || first);
 })();
 
-let tabOrder = [];
-const tabAllowed = (id) => canOpenTab(tabOrder.indexOf(id));
-const lockReason = () => `無料プランで使えるタブは${FREE_TAB_LIMIT}つまでです。データはそのまま残っています`;
+let allCols = [];
+let tabAllowed = () => true;
+const lockReason = () => `無料プランで使えるタブは${FREE_TAB_LIMIT}つまでです（設定で選べます）。データはそのまま残っています`;
 
 function parseHash(cols) {
   const raw = decodeURIComponent(location.hash.slice(1));
@@ -75,10 +82,9 @@ function makeViewEl(col) {
 // ── 下のタブバー ──
 function buildTabbar(cols) {
   const bar = $('tabbar');
-  tabOrder = cols.map((c) => c.id);
-  bar.innerHTML = cols.map((c, i) => `
-    <button type="button" class="tab${canOpenTab(i) ? '' : ' tab--locked'}" data-tab="${h(c.id)}" style="--tc:${h(c.color || '#1c2024')}">
-      <span class="tab__icon" aria-hidden="true">${h(c.icon || '•')}</span><span class="tab__name">${canOpenTab(i) ? '' : '🔒'}${h(c.name)}</span>
+  bar.innerHTML = cols.map((c) => `
+    <button type="button" class="tab${tabAllowed(c.id) ? '' : ' tab--locked'}" data-tab="${h(c.id)}" style="--tc:${h(c.color || '#1c2024')}">
+      <span class="tab__icon" aria-hidden="true">${h(c.icon || '•')}</span><span class="tab__name">${tabAllowed(c.id) ? '' : '🔒'}${h(c.name)}</span>
     </button>`).join('') + `
     <button type="button" class="tab" data-tab="__search" style="--tc:#1c2024">
       <span class="tab__icon" aria-hidden="true">🔍</span><span class="tab__name">さがす</span>
@@ -122,11 +128,8 @@ function openSearch() {
 function closeSearch() { box.hidden = true; }
 $('xclose').addEventListener('click', closeSearch);
 
-// ── プラン切替（表示確認用。「さがす」画面のいちばん下） ──
-const planSel = $('plan-select');
-planSel.innerHTML = Object.entries(PLANS).map(([k, l]) => `<option value="${k}">${l}</option>`).join('');
-planSel.value = getPlan();
-planSel.addEventListener('change', () => { setPlan(planSel.value); location.reload(); });
+// ── 設定（「さがす」画面のいちばん下から開く） ──
+$('settings-btn').addEventListener('click', () => openSettings(allCols));
 let t;
 input.addEventListener('input', () => { clearTimeout(t); t = setTimeout(run, 150); });
 

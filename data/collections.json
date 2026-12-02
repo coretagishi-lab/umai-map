@@ -75,5 +75,9 @@
         "value": ""
       }
     ]
+  },
+  "upsell": {
+    "video": "",
+    "poster": ""
   }
 }

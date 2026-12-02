@@ -18,9 +18,11 @@ export function setPlan(p) {
 }
 export const isPaid = () => getPlan() !== 'free';
 
-// ── タブ ──
-/** そのタブ（並び順の index、0始まり）を開けるか */
-export const canOpenTab = (index) => isPaid() || index < FREE_TAB_LIMIT;
+// タブを開けるかどうかは tab-prefs.js（設定で選んだ「使うタブ」と連動）
+
+// 有料案内の使い方動画（data/collections.json の upsell.video。空なら文字の案内だけ）
+let upsellVideo = { video: '', poster: '' };
+export function setUpsellVideo(o) { upsellVideo = { video: o?.video || '', poster: o?.poster || '' }; }
 
 // ── 1日の登録数 ──
 // 今は「その日の件数を数えるだけ」。将来の繰り越しバンク制はこの3つの関数を差し替えて実現する。
@@ -66,11 +68,14 @@ export function showUpsell(reason = '') {
     <div class="upsell__panel">
       <div class="upsell__lock" aria-hidden="true">🔒</div>
       <h2>有料プランで解放されます</h2>
+      ${upsellVideo.video ? `<video class="upsell__video" src="${h(upsellVideo.video)}"${upsellVideo.poster ? ` poster="${h(upsellVideo.poster)}"` : ''} autoplay muted loop playsinline controls preload="metadata"></video>` : ''}
       ${reason ? `<p class="upsell__reason">${h(reason)}</p>` : ''}
       <ul class="upsell__list">${BENEFITS.map(([i, t, s]) => `<li><span aria-hidden="true">${i}</span><b>${h(t)}</b><small>${h(s)}</small></li>`).join('')}</ul>
       <p class="upsell__soon">有料プランは近日公開です</p>
       <button type="button" class="btn" data-upsell-close>閉じる</button>
     </div>`;
+  // 動画が読めなかったら消して、文字の案内だけにする
+  box.querySelector('video')?.addEventListener('error', (e) => e.target.remove());
   box.hidden = false;
 }
 
