@@ -4,6 +4,7 @@ import { escapeHtml as h } from './filters.js';
 import { addDraft, draftJson, copyText, shareText } from './drafts.js';
 import { snsOf } from './normalize.js';
 import { canAdd, countAdd, remainingAdds, showUpsell, FREE_DAILY_ADDS } from './plan.js';
+import { classify, prefillFor } from './classify.js';
 
 // [項目名, ラベル, 入力の種類, 選択肢など]
 //   text / url / number / textarea / select / tags（読点区切り→配列） / genre2（大分類＋細分類）
@@ -21,7 +22,8 @@ export const FIELDS = {
     ['status', 'ステータス', 'select', { options: ['未訪問', '訪問済み'] }],
     ['lat', '緯度（分かれば）', 'number', { step: 'any' }],
     ['lng', '経度（分かれば）', 'number', { step: 'any' }],
-    ['instagram_url', '元の投稿のURL', 'url'],
+    ['instagram_url', '元の投稿のURL（Instagramなど）', 'url'],
+    ['tabelogUrl', '食べログのURL', 'url'],
     ['tags', 'タグ・料理名（、で区切る）', 'tags'],
     ['memo', 'メモ', 'textarea'],
   ],
@@ -111,25 +113,40 @@ function collect(form, type) {
   out.sns = snsOf(link);
   out.savedAt = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10); // 日本時間の日付
   if (type === 'place' && out.instagram_url === '') delete out.instagram_url;
+  if (type === 'place' && out.tabelogUrl === '') delete out.tabelogUrl;
   if (type === 'place') { out.source = 'アプリで追加'; }
   return out;
 }
 
-export function openAddForm(col, { onSaved } = {}) {
+/**
+ * 追加フォームを開く。
+ * opts.pasted：貼り付けた文字（あれば一番上の欄に入り、そこから振り分ける）
+ * opts.cols：振り分け先の候補（全タブ）。opts.canUse(id)：そのタブに入れてよいか（無料プラン）
+ */
+export function openAddForm(col, opts = {}) {
+  const { onSaved, cols = [col], pasted = '', reason = '', prefill = {}, canUse = () => true } = opts;
   const fields = FIELDS[col.type];
   if (!fields) return;
   const box = document.getElementById('addform');
+  const targets = cols.filter((c) => FIELDS[c.type]);
   box.style.setProperty('--theme-local', col.color);
   box.innerHTML = `
-    <div class="addform__panel">
+    <div class="addform__panel" style="--theme:${h(col.color)}">
       <div class="addform__head">
-        <h2>${h(col.icon || '')} ${h(col.name)}を追加</h2>
+        <h2>${h(col.icon || '')} ${h(col.name)}に追加</h2>
         <button type="button" class="card__close addform__x" aria-label="閉じる">×</button>
       </div>
       <form class="form" novalidate>
-        <p class="form__note">この端末の中に「下書き」として保存します。保存後に出るJSONをふわに渡すと、正式なデータになります。</p>
+        <div class="paste">
+          <textarea class="paste__in" rows="2" placeholder="リンクや文章をここに貼り付けると、自動でタブを振り分けます">${h(pasted)}</textarea>
+          ${reason ? `<p class="paste__why">${h(reason.replace('{tab}', col.name))}</p>` : ''}
+        </div>
+        <div class="paste__to" role="radiogroup" aria-label="入れるタブ">
+          ${targets.map((c) => `<button type="button" class="chip${c.id === col.id ? ' is-on' : ''}" data-to="${h(c.id)}" aria-checked="${c.id === col.id}" role="radio">${h(c.icon || '')}${h(c.name)}${canUse(c.id) ? '' : '🔒'}</button>`).join('')}
+        </div>
         ${Number.isFinite(remainingAdds()) ? `<p class="form__quota">無料プラン：今日あと${remainingAdds()}件登録できます（1日${FREE_DAILY_ADDS}件まで）</p>` : ''}
         ${fields.map(fieldHtml).join('')}
+        <p class="form__note">この端末の中に「下書き」として保存します。保存後に出るJSONをふわに渡すと、正式なデータになります。</p>
         <div class="card__actions"><button type="submit" class="btn btn--theme">下書きに保存</button></div>
       </form>
     </div>`;
@@ -137,14 +154,50 @@ export function openAddForm(col, { onSaved } = {}) {
   const form = box.querySelector('form');
   const close = () => { box.hidden = true; box.innerHTML = ''; };
   box.querySelector('.addform__x').addEventListener('click', close);
-  box.addEventListener('click', (e) => { if (e.target === box) close(); }, { once: true });
-  form.querySelector('input, textarea')?.focus();
+  box.onclick = (e) => { if (e.target === box) close(); };
+
+  // 分かった項目を埋める
+  for (const [k, v] of Object.entries(prefill)) {
+    const el = form.elements[k];
+    if (el && v != null && v !== '') el.value = v;
+  }
+
+  // 入れるタブを手で変える
+  const reopen = (to, text, why) => {
+    const c = targets.find((x) => x.id === to);
+    if (!c) return;
+    const r = text.trim() ? classify(text, c.type) : null;
+    let pre = {};
+    if (r?.url) { try { pre = prefillFor(c.type, r.url); } catch { /* 形がおかしいURLは入れない */ } }
+    else if (r) pre = r.prefill;
+    openAddForm(c, { ...opts, pasted: text, reason: why, prefill: pre });
+  };
+  form.querySelector('.paste__to').addEventListener('click', (e) => {
+    const b = e.target.closest('[data-to]');
+    if (b && b.dataset.to !== col.id) reopen(b.dataset.to, form.querySelector('.paste__in').value, '');
+  });
+  // 貼り付け欄が変わったら振り分け直す
+  const pasteIn = form.querySelector('.paste__in');
+  let pt;
+  pasteIn.addEventListener('input', () => {
+    clearTimeout(pt);
+    pt = setTimeout(() => {
+      const text = pasteIn.value;
+      const r = classify(text, col.type);
+      if (!r) return;
+      const to = targets.find((c) => c.type === r.type) || col;
+      openAddForm(to, { ...opts, pasted: text, reason: r.reason, prefill: r.prefill });
+      document.querySelector('#addform .paste__in')?.focus();
+    }, 500);
+  });
+  if (!pasted) pasteIn.focus();
 
   form.addEventListener('submit', (e) => {
     e.preventDefault();
     const firstReq = form.querySelector('[required]');
     if (firstReq && !firstReq.value.trim()) { firstReq.focus(); firstReq.classList.add('is-error'); return; }
     if (!canAdd()) { showUpsell(`無料プランの登録は1日${FREE_DAILY_ADDS}件までです。今日の分は使い切りました（明日また登録できます）`); return; }
+    if (!canUse(col.id)) { showUpsell(`無料プランでは「${col.name}」タブは使えません（設定で使うタブを選べます）`); return; }
     const obj = collect(form, col.type);
     if (!addDraft(col.id, obj)) { alert('この端末に保存できませんでした（プライベートブラウズなどでは保存できません）'); return; }
     countAdd();
@@ -162,7 +215,7 @@ export function openAddForm(col, { onSaved } = {}) {
       const act = ev.target.closest('[data-act]')?.dataset.act;
       if (act === 'copy') ev.target.textContent = (await copyText(json)) ? 'コピーしました' : 'コピーできませんでした';
       if (act === 'share') await shareText(`${col.name}の追加：${obj.title || obj.name}`, json);
-      if (act === 'view') { close(); onSaved?.(obj); }
+      if (act === 'view') { close(); onSaved?.(obj, col); }
     });
   });
 }

@@ -8,7 +8,8 @@ import { findDraft, removeDraft, draftJson, copyText, shareText } from './drafts
 import { setAffiliateRules } from './affiliate.js';
 import { canAdd, showUpsell, setUpsellVideo, FREE_TAB_LIMIT, FREE_DAILY_ADDS } from './plan.js';
 import { visibleTabs, makeTabAllowed } from './tab-prefs.js';
-import { openSettings } from './settings.js';
+import { openMenu, setMenuOptions } from './settings.js';
+import { classify } from './classify.js';
 import { escapeHtml as h, toKey } from './filters.js';
 
 // 型 → 画面の作り方
@@ -86,13 +87,14 @@ function buildTabbar(cols) {
     <button type="button" class="tab${tabAllowed(c.id) ? '' : ' tab--locked'}" data-tab="${h(c.id)}" style="--tc:${h(c.color || '#1c2024')}">
       <span class="tab__icon" aria-hidden="true">${h(c.icon || '•')}</span><span class="tab__name">${tabAllowed(c.id) ? '' : '🔒'}${h(c.name)}</span>
     </button>`).join('') + `
-    <button type="button" class="tab" data-tab="__search" style="--tc:#1c2024">
-      <span class="tab__icon" aria-hidden="true">🔍</span><span class="tab__name">さがす</span>
+    <button type="button" class="tab tab--menu" data-tab="__menu" style="--tc:#1c2024" aria-label="タブの追加・検索・設定">
+      <span class="tab__icon tab__icon--plus" aria-hidden="true">＋</span><span class="tab__name">メニュー</span>
     </button>`;
   bar.addEventListener('click', (e) => {
     const b = e.target.closest('.tab');
     if (!b) return;
-    if (b.dataset.tab === '__search') openSearch();
+    closeOverlays(); // 検索などの画面が開いたままだと、切り替えたタブが裏に隠れてしまうため
+    if (b.dataset.tab === '__menu') openMenu(allCols, menuOpts);
     else if (!tabAllowed(b.dataset.tab)) showUpsell(lockReason());
     else select(b.dataset.tab);
   });
@@ -126,10 +128,16 @@ function openSearch() {
   run();
 }
 function closeSearch() { box.hidden = true; }
+const menuOpts = { openSearch };
+setMenuOptions(menuOpts);
+/** 上に重なる画面（検索・メニュー・追加フォーム）を全部閉じる */
+function closeOverlays() {
+  closeSearch();
+  for (const id of ['settings', 'addform']) { const el = $(id); el.hidden = true; el.innerHTML = ''; }
+}
 $('xclose').addEventListener('click', closeSearch);
 
-// ── 設定（「さがす」画面のいちばん下から開く） ──
-$('settings-btn').addEventListener('click', () => openSettings(allCols));
+
 let t;
 input.addEventListener('input', () => { clearTimeout(t); t = setTimeout(run, 150); });
 
@@ -165,14 +173,24 @@ function reloadAt(hash) {
   location.reload();
 }
 
-// ── 追加フォーム（左下の「＋」） ──
-$('add-btn').addEventListener('click', () => {
+// ── 追加フォーム（左下の「＋」）：コピーしてあるリンクを自動で貼り付けて、タブを振り分ける ──
+$('add-btn').addEventListener('click', async () => {
   const v = views.get(current);
   if (!v) return;
   if (!canAdd()) { showUpsell(`無料プランの登録は1日${FREE_DAILY_ADDS}件までです。今日の分は使い切りました（明日また登録できます）`); return; }
-  openAddForm(v.col, {
+  // クリップボードを読む（iPhoneでは「ペースト」の確認が出る。断られたら空のまま開く）
+  let text = '';
+  try { text = (await navigator.clipboard?.readText?.()) || ''; } catch { /* 読めなければ手で貼り付け */ }
+  const r = classify(text, v.col.type);
+  const target = (r && allCols.find((c) => c.type === r.type)) || v.col;
+  openAddForm(target, {
+    cols: allCols,
+    canUse: tabAllowed,
+    pasted: r ? text.trim() : '',
+    reason: r?.reason || (text ? '' : 'コピーしたリンクが見つからなかったので、上の欄に貼り付けてください'),
+    prefill: r?.prefill || {},
     // 保存したら、その下書きを開いた状態で読み直す
-    onSaved: (obj) => reloadAt(`#${v.col.id}/${encodeURIComponent(obj.id)}`),
+    onSaved: (obj, savedCol) => reloadAt(`#${savedCol.id}/${encodeURIComponent(obj.id)}`),
   });
 });
 
