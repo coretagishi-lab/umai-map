@@ -20,6 +20,10 @@ export { normalizeHours };
 /** カードに入れるHTML。今日の曜日を先頭に出し、タップで全曜日を開く */
 export function hoursHtml(hours, now = new Date()) {
   if (!hours) return '<p class="hours hours--none">営業時間：未登録</p>';
+  if (hours.text && !ORDER.some((d) => hours[d])) {
+    const notes = [hours['備考'], hours['出典'] && `出典：${hours['出典']}`, hours['確認日'] && `確認：${hours['確認日']}`].filter(Boolean);
+    return `<div class="hours hours--text"><p>営業時間：${h(hours.text)}</p>${notes.map((t) => `<p class="hours__note">${h(t)}</p>`).join('')}</div>`;
+  }
   const today = DAYS[now.getDay()];
   const todayText = hours[today] || '記載なし';
   const closed = /定休|休み|休業/.test(todayText);

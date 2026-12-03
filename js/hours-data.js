@@ -11,6 +11,12 @@ export function normalizeHours(raw) {
     const key = EN[k.toLowerCase?.()] || k;
     if (v !== null && v !== undefined && String(v).trim() !== '') out[key] = String(v).trim();
   }
-  return ORDER.some((d) => out[d]) ? out : null;
+  // 「毎日」は7曜日すべてに（個別に書いた曜日が優先）
+  if (out['毎日']) { for (const d of DAYS) if (!out[d]) out[d] = out['毎日']; delete out['毎日']; }
+  if (ORDER.some((d) => out[d])) return out;
+  // 曜日ごとでない書き方（「営業時間」など）は、文章のまま表示する
+  const known = new Set([...ORDER, '備考', '出典', '確認日']);
+  const text = Object.entries(out).filter(([k]) => !known.has(k)).map(([, v]) => v).join('／');
+  return text ? { text, ...(out['備考'] ? { 備考: out['備考'] } : {}), ...(out['出典'] ? { 出典: out['出典'] } : {}), ...(out['確認日'] ? { 確認日: out['確認日'] } : {}) } : null;
 }
 

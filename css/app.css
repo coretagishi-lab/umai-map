@@ -525,3 +525,5 @@ body:has(.wdetail:not([hidden])) .add-btn { display: none; }
 .synopsis { margin: 8px 0 6px; padding: 10px 12px; background: #f6f6f8; border-radius: 10px; }
 .synopsis h3 { margin: 0 0 4px; font-size: 13px; color: var(--muted); }
 .synopsis p { margin: 0; font-size: 14px; line-height: 1.7; }
+.hours--text p { margin: 0; font-size: 14px; line-height: 1.6; }
+.hours--text .hours__note { font-size: 12px; }

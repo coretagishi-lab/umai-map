@@ -3899,5 +3899,28 @@
   "savedAt": "2026-12-04",
   "sns": "instagram",
   "phone": "公式サイトで要確認"
+ },
+ {
+  "name": "ナンマンゴギ",
+  "address": "〒169-0073 東京都新宿区百人町1-1-22 ひかりビル 1F",
+  "lat": 35.69916,
+  "lng": 139.70198,
+  "instagram_url": "https://www.instagram.com/reel/DgXejP1RNDU/",
+  "author": "meiten_gourmet",
+  "area": "東京・新大久保",
+  "category": "restaurant",
+  "subtype": "韓国焼肉",
+  "hours": {
+   "毎日": "11:00〜23:00"
+  },
+  "tags": [
+   "韓国料理",
+   "焼肉",
+   "熟成肉"
+  ],
+  "source": "places-to-go",
+  "savedAt": "2026-12-04",
+  "sns": "instagram",
+  "phone": "03-6457-3092"
  }
 ]
