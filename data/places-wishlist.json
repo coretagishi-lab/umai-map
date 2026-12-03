@@ -3639,5 +3639,29 @@
   "savedAt": "2026-12-02",
   "sns": "instagram",
   "phone": "0570-0117-22"
+ },
+ {
+  "name": "魚とワイン BiBi",
+  "address": "〒171-0021 東京都豊島区西池袋3-25-2 大晴ビル 2F",
+  "lat": 35.72998,
+  "lng": 139.70712,
+  "instagram_url": "https://www.instagram.com/reel/DgfHVORTdhr/",
+  "author": "connect_tokyo_",
+  "area": "東京・池袋",
+  "category": "restaurant",
+  "subtype": "海鮮イタリアン",
+  "hours": {
+   "平日": "15:00〜23:00",
+   "土日祝": "12:00〜23:00"
+  },
+  "tags": [
+   "海鮮",
+   "イタリアン",
+   "ワイン"
+  ],
+  "source": "places-to-go",
+  "savedAt": "2026-12-04",
+  "sns": "instagram",
+  "phone": "050-5571-2406"
  }
 ]
