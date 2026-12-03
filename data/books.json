@@ -1,1 +1,89 @@
-[]
+[
+ {
+  "author": "湊かなえ",
+  "buyUrl": "https://www.amazon.co.jp/dp/4575515035",
+  "genre": [
+   "ミステリー",
+   "イヤミス"
+  ],
+  "id": "book-01",
+  "image": "media/books/book-01-shokuzai.jpg",
+  "memo": "双葉文庫。少女殺害事件の目撃者4人と被害者の母の視点で綴る連作ミステリー。WOWOWでドラマ化、フランスで映画化も",
+  "price": "¥680",
+  "priceKindle": "¥646",
+  "priority": 1,
+  "rating": null,
+  "ratingCount": null,
+  "savedAt": "2026-12-03",
+  "sns": "instagram",
+  "status": "読みたい",
+  "tags": [],
+  "title": "贖罪",
+  "url": "https://www.instagram.com/reel/DdoKEVXvLQk/"
+ },
+ {
+  "author": "湊かなえ",
+  "buyUrl": "https://www.amazon.co.jp/dp/4062935864",
+  "genre": [
+   "ミステリー",
+   "イヤミス"
+  ],
+  "id": "book-02",
+  "image": "media/books/book-02-reverse.jpg",
+  "memo": "講談社文庫。「人殺し」と告発する手紙から始まるミステリー。2017年にTBSでドラマ化（藤原竜也主演）",
+  "price": "¥770",
+  "priceKindle": "¥704",
+  "priority": 2,
+  "rating": null,
+  "ratingCount": null,
+  "savedAt": "2026-12-03",
+  "sns": "",
+  "status": "読みたい",
+  "tags": [],
+  "title": "リバース",
+  "url": ""
+ },
+ {
+  "author": "藤崎翔",
+  "buyUrl": "https://www.amazon.co.jp/dp/4575526126",
+  "genre": [
+   "ミステリー",
+   "叙述トリック"
+  ],
+  "id": "book-03",
+  "image": "media/books/book-03-gyakuten-bijin.jpg",
+  "memo": "双葉文庫。電子版はなし（紙の本でしかできない仕掛けが売り）。ネタバレ厳禁",
+  "price": "¥836",
+  "priceKindle": "",
+  "priority": 3,
+  "rating": null,
+  "ratingCount": null,
+  "savedAt": "2026-12-03",
+  "sns": "",
+  "status": "読みたい",
+  "tags": [],
+  "title": "逆転美人",
+  "url": ""
+ },
+ {
+  "author": "朝井リョウ",
+  "buyUrl": "https://www.amazon.co.jp/dp/4101269335",
+  "genre": [
+   "社会派小説"
+  ],
+  "id": "book-04",
+  "image": "media/books/book-04-seiyoku.jpg",
+  "memo": "新潮文庫。第34回柴田錬三郎賞受賞。2023年に映画化（稲垣吾郎・新垣結衣）",
+  "price": "¥935",
+  "priceKindle": "¥703",
+  "priority": 4,
+  "rating": 4.3,
+  "ratingCount": 5686,
+  "savedAt": "2026-12-03",
+  "sns": "",
+  "status": "読みたい",
+  "tags": [],
+  "title": "正欲",
+  "url": ""
+ }
+]

@@ -221,7 +221,7 @@
 | price / priceKindle | 紙／Kindleの価格（表示どおりの文字） |
 | rating / ratingCount | Amazon評価・レビュー件数 |
 | buyUrl | 購入リンク（Amazonならアソシエイトの値を collections.json の affiliate.rules で付与。値が空なら付けない） |
-| image | 表紙画像（URL または thumbs/ のファイル名）。自動取得はしない |
+| image | 表紙画像のパス（例 `media/books/book-01-shokuzai.jpg`）。画像はふわが用意し、Claudeが幅360pxのJPEGに縮めて `media/books/` に置く。自動取得はしない |
 | url / sns / savedAt / tags / memo | 共通項目 |
 
 ## 型D「アイデア」（type: idea／data/ideas.json）
@@ -298,3 +298,16 @@
   - アイデア：リンクではない文章
   - Instagram などSNSや不明なリンク：今開いているタブ
 - Amazon の商品名・Googleマップの場所名がURLに入っていれば、名前の欄に入れる。フォーム上部のタブのボタンで、入れる先を手で変えられる。
+
+## 本タブの定常フロー（2026-12-03〜）
+
+1. ふわ：ドライブの「うまい店マップ_データ」フォルダの `books.json` に本を追記する（同じファイルを上書き）。表紙は `book-番号-名前.jpg` の名前で同じフォルダに置き、`image` に `media/books/同じ名前.jpg` と書く。
+2. ふわ：資料ドキュメントの連絡欄に一言書く。
+3. Claude：確認なしで `node tools/import-books.mjs books.json 表紙.jpg …` で点検・取り込みし、公開して、資料ドキュメントに結果（冊数・追加した本）を書く。
+   - 止まるのは点検で問題があるとき（id の重複・書名なし・status の誤り・表紙ファイルなし）と、本が減る更新のとき（既存データの削除なので「要確認」で保留。`--allow-remove` で通す）。
+
+## 読みたい棚の並べ替え
+
+- 読みたい棚の「↕ 並べ替え」→ 各行の ≡ を押さえて上下に動かす。並びはその端末の localStorage（キー `umap-order:books`、`{ids:[…], updatedAt}`）に保存し、一覧・詳細の「読みたい順」もこの並びで出る。並びに無い新しい本は、`priority` の順で後ろに並ぶ。
+- 並べ替えたあと「JSONをコピー／共有する」で `[{"id":"book-04","priority":1}, …]` を取り出し、ふわが `books.json` の `priority` に反映すると正式な順番になる。
+- 「元の順に戻す」で端末の並びを消し、`priority` の順に戻る。

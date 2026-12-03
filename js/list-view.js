@@ -4,6 +4,7 @@
 import { escapeHtml as h, toKey } from './filters.js';
 import { withAffiliate } from './affiliate.js';
 import { unwrapList } from './normalize.js';
+import { copyText, shareText } from './drafts.js';
 import { getDrafts, draftActionsHtml } from './drafts.js';
 
 const arr = (v) => (Array.isArray(v) ? v.map(String) : String(v || '').split(/[、,／/]+/)).map((s) => s.trim()).filter(Boolean);
@@ -45,6 +46,8 @@ const book = {
   sort: (a, b) => (a.priority ?? Infinity) - (b.priority ?? Infinity),
   // 「読みたい棚／本棚」の切替
   segment: { key: 'status', options: [['読みたい', '読みたい棚'], ['本棚', '本棚']] },
+  // 読みたい棚は指でドラッグして並べ替えられる（並びはこの端末に保存し、JSONでふわに送り返す）
+  reorder: '読みたい',
   filters: [{ key: 'genre', label: 'ジャンル', get: (x) => x.genre }],
   text: (x) => [x.title, x.author, ...x.tags, x.memo, ...x.genre],
   sub: (x) => [x.author, x.price].filter(Boolean).join('・'),
@@ -57,14 +60,14 @@ const book = {
     <span class="lrow__thumb lrow__thumb--book">${coverImg(x)}</span>
     <span class="lrow__text"><span class="lrow__title">${draftTag(x)}${h(x.title)}</span>
     <span class="lrow__sub">${h([x.author, x.genre.join('・')].filter(Boolean).join(' ／ '))}</span>
-    <span class="lrow__sub">${x.rating ? `★${x.rating}` : ''}${x.priority != null ? `　読みたい順 ${x.priority}` : ''}</span></span>`,
+    <span class="lrow__sub">${x.rating ? `★${x.rating}` : ''}${x._rank ? `　読みたい順 ${x._rank}` : x.priority != null ? `　読みたい順 ${x.priority}` : ''}</span></span>`,
   detail: (x) => `
     ${x.image ? `<div class="wdetail__img"><img src="${h(x.image)}" alt="" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></div>` : ''}
     <div class="card__main">
       <div class="card__tags">${draftTag(x)}<span class="tag">${h(x.status === '本棚' ? '本棚（読了）' : '読みたい')}</span>${x.genre.map((g) => `<span class="tag">${h(g)}</span>`).join('')}</div>
       ${x.author ? `<p class="wdetail__brand">${h(x.author)}</p>` : ''}
       <h2 class="card__name">${h(x.title)}</h2>
-      <div class="info">${row('紙の本', x.price)}${row('Kindle', x.priceKindle)}${row('Amazon評価', x.rating ? `★${x.rating}${x.ratingCount ? `（${x.ratingCount.toLocaleString()}件）` : ''}` : '')}${row('読みたい順', x.priority)}${row('保存日', x.savedAt)}</div>
+      <div class="info">${row('紙の本', x.price)}${row('Kindle', x.priceKindle)}${row('Amazon評価', x.rating ? `★${x.rating}${x.ratingCount ? `（${x.ratingCount.toLocaleString()}件）` : ''}` : '')}${row('読みたい順', x._rank || x.priority)}${row('保存日', x.savedAt)}</div>
       ${x.memo ? `<p class="card__memo">${h(x.memo)}</p>` : ''}
       <div class="card__actions">${linkBtn(x.buyUrl, '購入ページを開く', 'btn btn--theme')}${linkBtn(x.url, '元の投稿を開く')}</div>
     </div>`,
@@ -176,7 +179,8 @@ export function mountListView(col, root, { initialId } = {}) {
       ${T.segment ? `<div class="seg" role="tablist">${T.segment.options.map(([v, l], i) => `<button type="button" role="tab" data-seg="${h(v)}" aria-selected="${i === 0}">${h(l)}</button>`).join('')}</div>` : ''}
       <div class="filters wfilters" hidden></div>
     </header>
-    <div class="wbar"><p class="wcount"></p>${T.canToggle ? '<button type="button" class="link-btn wlayout">リスト表示</button>' : ''}</div>
+    <div class="wbar"><p class="wcount"></p><span class="wbar__btns">${T.reorder ? '<button type="button" class="link-btn wreorder">↕ 並べ替え</button>' : ''}${T.canToggle ? '<button type="button" class="link-btn wlayout">リスト表示</button>' : ''}</span></div>
+    ${T.reorder ? '<div class="rbar" hidden></div>' : ''}
     <div class="${T.layout === 'grid' ? 'grid' : 'cards'}"></div>
     <div class="wdetail" hidden role="dialog" aria-modal="true">
       <div class="wdetail__panel">
@@ -248,6 +252,7 @@ export function mountListView(col, root, { initialId } = {}) {
   });
   root.querySelectorAll('[data-seg]').forEach((b) => b.addEventListener('click', () => {
     seg = b.dataset.seg;
+    if (reordering && seg !== T.reorder) { reordering = false; listEl.className = layout === 'grid' ? 'grid' : 'lrows'; showRbar(); }
     root.querySelectorAll('[data-seg]').forEach((x) => x.setAttribute('aria-selected', String(x === b)));
     buildFilters();
     render();
@@ -255,6 +260,7 @@ export function mountListView(col, root, { initialId } = {}) {
   $('.wlayout')?.addEventListener('click', (e) => {
     layout = layout === 'grid' ? 'list' : 'grid';
     e.target.textContent = layout === 'grid' ? 'リスト表示' : '表紙表示';
+    if (reordering) return;
     listEl.className = layout === 'grid' ? 'grid' : 'lrows';
     render();
   });
@@ -267,11 +273,135 @@ export function mountListView(col, root, { initialId } = {}) {
     const list = items.filter((x) => inSegment(x)
       && T.filters.every((f) => !state[f.key].size || f.get(x).some((v) => state[f.key].has(v)))
       && words.every((w) => x._key.includes(w)));
-    return T.sort ? list.sort(T.sort) : list;
+    if (T.sort) list.sort(T.sort);
+    return seg === T.reorder ? applyOrder(list) : list;
   }
 
+  // ── 並べ替え（読みたい棚） ──
+  const ORDER_KEY = `umap-order:${col.id}`;
+  const loadOrder = () => { try { return JSON.parse(localStorage.getItem(ORDER_KEY) || 'null')?.ids || []; } catch { return []; } };
+  const saveOrder = (ids) => { try { localStorage.setItem(ORDER_KEY, JSON.stringify({ ids, updatedAt: new Date().toISOString() })); return true; } catch { return false; } };
+  /** 保存した並びがあればその順に（並びに無い新しい本は、元の読みたい順のまま後ろへ） */
+  function applyOrder(list) {
+    const ids = loadOrder();
+    if (ids.length) {
+      const pos = new Map(ids.map((id, i) => [id, i]));
+      list = list.map((x, i) => [x, i]).sort((a, b) => (pos.get(a[0].id) ?? 1e6 + a[1]) - (pos.get(b[0].id) ?? 1e6 + b[1])).map(([x]) => x);
+    }
+    return list;
+  }
+  /** 読みたい棚の全冊を今の並びで（絞り込み・検索は無視） */
+  function shelf() { return applyOrder(items.filter((x) => x[T.segment.key] === T.reorder).sort(T.sort)); }
+  function rankAll() { items.forEach((x) => { x._rank = 0; }); shelf().forEach((x, i) => { x._rank = i + 1; }); }
+  /** ふわに送る形：[{id, priority}]（1から順に） */
+  const orderJson = () => JSON.stringify(shelf().filter((x) => !x.draft).map((x, i) => ({ id: x.id, priority: i + 1 })), null, 1);
+
+  let reordering = false;
+  let changed = false;
+  const rbar = $('.rbar');
+  function showRbar() {
+    if (!rbar) return;
+    if (reordering) {
+      rbar.hidden = false;
+      rbar.innerHTML = `<p>≡ を押さえたまま上下に動かして並べ替えます（この端末に保存）</p>
+        <span class="rbar__btns"><button type="button" class="link-btn" data-r="reset">元の順に戻す</button><button type="button" class="btn btn--theme" data-r="done">完了</button></span>`;
+    } else if (changed) {
+      rbar.hidden = false;
+      rbar.innerHTML = `<p>並び順を変えました。ふわに送ると正式な順番になります</p>
+        <span class="rbar__btns"><button type="button" class="btn btn--theme" data-r="copy">JSONをコピー</button><button type="button" class="btn" data-r="share">共有する</button><button type="button" class="link-btn" data-r="x" aria-label="閉じる">×</button></span>`;
+    } else rbar.hidden = true;
+  }
+  rbar?.addEventListener('click', async (e) => {
+    const r = e.target.closest('[data-r]')?.dataset.r;
+    if (r === 'done') { reordering = false; listEl.className = layout === 'grid' ? 'grid' : 'lrows'; render(); showRbar(); }
+    if (r === 'reset') { try { localStorage.removeItem(ORDER_KEY); } catch { /* なし */ } changed = true; render(); }
+    if (r === 'copy') e.target.textContent = (await copyText(orderJson())) ? 'コピーしました' : 'コピーできませんでした';
+    if (r === 'share') await shareText(`${col.name}：読みたい順`, orderJson());
+    if (r === 'x') { changed = false; showRbar(); }
+  });
+  $('.wreorder')?.addEventListener('click', () => {
+    if (seg !== T.reorder) { root.querySelector(`[data-seg="${T.reorder}"]`)?.click(); }
+    reordering = !reordering;
+    listEl.className = reordering ? 'lrows lrows--sort' : layout === 'grid' ? 'grid' : 'lrows';
+    render();
+    showRbar();
+  });
+
+  // 指ドラッグ：≡ を押さえて動かすと、その行が指について動き、他の行がよける
+  listEl.addEventListener('pointerdown', (e) => {
+    const handle = e.target.closest('.lrow__grip');
+    if (!reordering || !handle) return;
+    e.preventDefault();
+    const row = handle.closest('.lrow');
+    const rows = [...listEl.querySelectorAll('.lrow')];
+    const from = rows.indexOf(row);
+    const rects = rows.map((r) => r.getBoundingClientRect());
+    const step = rects.length > 1 ? rects[1].top - rects[0].top : rects[0].height + 8;
+    const scroller = root;
+    const startY = e.clientY;
+    const startScroll = scroller.scrollTop;
+    let to = from;
+    let lastY = e.clientY;
+    let raf = 0;
+    row.classList.add('is-dragging');
+    rows.forEach((r) => { if (r !== row) r.classList.add('is-shifting'); });
+    handle.setPointerCapture(e.pointerId);
+    try { navigator.vibrate?.(10); } catch { /* 振動なし */ }
+
+    const update = () => {
+      const dy = lastY - startY + (scroller.scrollTop - startScroll);
+      row.style.transform = `translateY(${dy}px)`;
+      to = Math.max(0, Math.min(rows.length - 1, from + Math.round(dy / step)));
+      rows.forEach((r, i) => {
+        if (r === row) return;
+        let shift = 0;
+        if (from < to && i > from && i <= to) shift = -step;
+        if (from > to && i < from && i >= to) shift = step;
+        r.style.transform = shift ? `translateY(${shift}px)` : '';
+      });
+    };
+    // 画面の端に近づいたら自動でスクロール
+    const autoScroll = () => {
+      const box = scroller.getBoundingClientRect();
+      const edge = 70;
+      let v = 0;
+      if (lastY < box.top + edge + 60) v = -Math.ceil((box.top + edge + 60 - lastY) / 6);
+      if (lastY > box.bottom - edge) v = Math.ceil((lastY - (box.bottom - edge)) / 6);
+      if (v) { scroller.scrollTop += v; update(); }
+      raf = requestAnimationFrame(autoScroll);
+    };
+    raf = requestAnimationFrame(autoScroll);
+    const move = (ev) => { lastY = ev.clientY; update(); };
+    const end = () => {
+      cancelAnimationFrame(raf);
+      handle.removeEventListener('pointermove', move);
+      handle.removeEventListener('pointerup', end);
+      handle.removeEventListener('pointercancel', end);
+      rows.forEach((r) => { r.classList.remove('is-dragging', 'is-shifting'); r.style.transform = ''; });
+      if (to !== from) {
+        const ids = shelf().map((x) => x.id);
+        const [m] = ids.splice(from, 1);
+        ids.splice(to, 0, m);
+        saveOrder(ids);
+        changed = true;
+      }
+      render();
+    };
+    handle.addEventListener('pointermove', move);
+    handle.addEventListener('pointerup', end);
+    handle.addEventListener('pointercancel', end);
+  });
+
   function render() {
+    if (T.reorder) rankAll();
+    if (reordering) {
+      const list = shelf();
+      countEl.textContent = `${list.length}件`;
+      listEl.innerHTML = list.map((x) => `<div class="lrow${x.draft ? ' lrow--draft' : ''}" data-sort-id="${h(x.id)}">${T.row(x)}<span class="lrow__grip" aria-label="${h(x.title)}を動かす" role="button">≡</span></div>`).join('');
+      return;
+    }
     const n = T.filters.reduce((a, f) => a + state[f.key].size, 0);
+    const rb = $('.wreorder'); if (rb) rb.hidden = seg !== T.reorder || shelf().length < 2;
     badge.hidden = n === 0;
     badge.textContent = String(n);
     const list = filtered();
