@@ -286,5 +286,149 @@
    "服",
    "バッグ"
   ]
+ },
+ {
+  "id": "gpath-pin",
+  "title": "Gpath Pin（筋トレ自動記録センサー）",
+  "url": "https://www.instagram.com/reel/DdlgeNWIoMW/",
+  "sns": "instagram",
+  "savedAt": "2026-12-03",
+  "tags": [
+   "筋トレ",
+   "センサー"
+  ],
+  "memo": "バーベルやマシンのウェイトスタックにマグネット装着し、レップ数・速度・パワー・可動域をアプリに自動記録。公式価格533 PLN（約¥21,000）",
+  "status": "気になる",
+  "image": "",
+  "price": "約¥21,000",
+  "priceJpy": 21000,
+  "buyUrl": "https://getgpath.com/products/gpath-pin",
+  "color": "",
+  "use": "筋トレ記録",
+  "brand": "Gpath",
+  "genre": [
+   "物",
+   "筋トレ"
+  ]
+ },
+ {
+  "id": "montbell-light-pouch-navy",
+  "title": "モンベル ポケッタブル ライトポーチ（ネイビー）＋編み込みストラップ",
+  "url": "https://www.instagram.com/reel/DdvKPz_yu2c/",
+  "sns": "instagram",
+  "savedAt": "2026-12-03",
+  "tags": [
+   "ポーチ",
+   "アウトドア"
+  ],
+  "memo": "リールはモンベルの小型ナイロンポーチにカラフルな編み込みストラップとクマのキーホルダーを付けた組み合わせ。ストラップは付け替え前提。型番はS／Mのどちらか未確定",
+  "status": "気になる",
+  "image": "",
+  "price": "",
+  "priceJpy": null,
+  "buyUrl": "https://webshop.montbell.jp/",
+  "color": "ネイビー",
+  "use": "普段使い・外出用",
+  "brand": "モンベル",
+  "genre": [
+   "物",
+   "バッグ"
+  ]
+ },
+ {
+  "id": "karaku-tora-shirt",
+  "title": "KARAKU×田中ラオウ「Green drift」虎刺繍シャツ",
+  "url": "https://www.instagram.com/p/Dgcn7ePksrO/",
+  "sns": "instagram",
+  "savedAt": "2026-12-02",
+  "tags": [
+   "虎",
+   "刺繍"
+  ],
+  "memo": "定価¥14,980。公式の虎柄コレクションでセール価格¥11,200の表示あり（2026-12-02時点）",
+  "status": "気になる",
+  "image": "",
+  "price": "¥14,980",
+  "priceJpy": 14980,
+  "buyUrl": "https://karakubuy.com/collections/tiger-pattern",
+  "color": "",
+  "use": "普段着",
+  "brand": "KARAKU",
+  "genre": [
+   "服",
+   "シャツ"
+  ]
+ },
+ {
+  "id": "fdfit-custom-belt",
+  "title": "FDFIT カスタム リフティングベルト（Build Your Own Belt）",
+  "url": "https://www.instagram.com/reel/DgaCVqShJw3/",
+  "sns": "instagram",
+  "savedAt": "2026-12-02",
+  "tags": [
+   "筋トレ",
+   "ベルト"
+  ],
+  "memo": "自分仕様にカスタムできるリフティングベルト。通常モデルは$149",
+  "status": "気になる",
+  "image": "",
+  "price": "$169",
+  "priceJpy": null,
+  "buyUrl": "https://fdfitstore.com/products/build-your-own-weightlifting-belt",
+  "color": "",
+  "use": "筋トレ",
+  "brand": "FDFIT",
+  "genre": [
+   "物",
+   "筋トレ"
+  ]
+ },
+ {
+  "id": "volix-utility-backpack",
+  "title": "VOLIX Utility Backpack",
+  "url": "https://www.instagram.com/reel/DcVqbepxNfB/",
+  "sns": "instagram",
+  "savedAt": "2026-12-02",
+  "tags": [
+   "バックパック",
+   "45L"
+  ],
+  "memo": "45Lの大容量ユーティリティバックパック。公式オンラインストアで発売",
+  "status": "気になる",
+  "image": "",
+  "price": "¥27,800",
+  "priceJpy": 27800,
+  "buyUrl": "https://volix.jp",
+  "color": "",
+  "use": "普段使い・旅行",
+  "brand": "VOLIX",
+  "genre": [
+   "物",
+   "バッグ"
+  ]
+ },
+ {
+  "id": "titeizin-l2111-black",
+  "title": "地底人ONLINE バルーンスウェットパンツ L2111（ブラック）",
+  "url": "https://www.instagram.com/reel/DQlsquFAbRe/",
+  "sns": "instagram",
+  "savedAt": "2026-12-02",
+  "tags": [
+   "バルーンパンツ",
+   "スウェット"
+  ],
+  "memo": "新バルーンスウェットパンツ L2111 ¥7,990。2026-12-02時点でブラックはXS・M・L在庫あり、S・XL売り切れ（リール着用はXL）",
+  "status": "気になる",
+  "image": "",
+  "price": "¥7,990",
+  "priceJpy": 7990,
+  "buyUrl": "https://www.titeizin.com",
+  "color": "ブラック",
+  "use": "普段着",
+  "brand": "地底人ONLINE",
+  "genre": [
+   "服",
+   "パンツ"
+  ]
  }
 ]
