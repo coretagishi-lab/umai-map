@@ -522,3 +522,6 @@ button.plan-switch { width: 100%; background: #fff; border: 0; border-top: 1px s
 body:has(.wdetail:not([hidden])) .add-btn { display: none; }
 .ygrid--page { max-width: 760px; margin: 0 auto; }
 .ytile--draft { outline: 2px dashed #e8c96a; outline-offset: -2px; }
+.synopsis { margin: 8px 0 6px; padding: 10px 12px; background: #f6f6f8; border-radius: 10px; }
+.synopsis h3 { margin: 0 0 4px; font-size: 13px; color: var(--muted); }
+.synopsis p { margin: 0; font-size: 14px; line-height: 1.7; }

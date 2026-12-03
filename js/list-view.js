@@ -44,6 +44,7 @@ const book = {
     status: BOOK_STATUSES.includes(o.status) ? o.status : '読みたい',
     year: num(o.year),
     awards: arr(o.awards),
+    summary: String(o.summary || ''),
   }),
   // 読みたい順（priority が小さい順、未設定は最後）
   sort: (a, b) => (a.priority ?? Infinity) - (b.priority ?? Infinity),
@@ -56,7 +57,7 @@ const book = {
   // 読みたい棚は指でドラッグして並べ替えられる（並びはこの端末に保存し、JSONでふわに送り返す）
   reorder: '読みたい',
   filters: [{ key: 'genre', label: 'ジャンル', get: (x) => x.genre }],
-  text: (x) => [x.title, x.author, ...x.tags, x.memo, ...x.genre, ...x.awards],
+  text: (x) => [x.title, x.author, ...x.tags, x.memo, ...x.genre, ...x.awards, x.summary],
   sub: (x) => [x.author, x.price].filter(Boolean).join('・'),
   tile: (x) => `
     <span class="tile__img tile__img--book">${coverImg(x)}</span>
@@ -75,6 +76,7 @@ const book = {
       ${x.author ? `<p class="wdetail__brand">${h(x.author)}</p>` : ''}
       <h2 class="card__name">${h(x.title)}</h2>
       ${x.awards.length ? `<ul class="awards">${x.awards.map((a) => `<li>🏆 ${h(a)}</li>`).join('')}</ul>` : ''}
+      ${x.summary ? `<div class="synopsis"><h3>あらすじ</h3><p>${h(x.summary)}</p></div>` : ''}
       <div class="info">${row('紙の本', x.price)}${row('Kindle', x.priceKindle)}${row('Amazon評価', x.rating ? `★${x.rating}${x.ratingCount ? `（${x.ratingCount.toLocaleString()}件）` : ''}` : '')}${x.status === '読みたい' ? row('読みたい順', x._rank || x.priority) : ''}${row('保存日', x.savedAt)}</div>
       ${x.memo ? `<p class="card__memo">${h(x.memo)}</p>` : ''}
       <div class="card__actions">${linkBtn(x.buyUrl, '購入ページを開く', 'btn btn--theme')}${linkBtn(x.url, '元の投稿を開く')}</div>
