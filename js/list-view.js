@@ -51,6 +51,8 @@ const book = {
   segment: { key: 'status', options: [['読みたい', '読みたい棚'], ['本棚', '本棚'], [AWARD, '受賞作品棚']] },
   // 受賞作品棚：年の見出しごとに、表紙だけを5列で1ページに全部並べる
   shelf: { seg: AWARD, key: 'year', cols: 5, label: (y) => (y ? `${y}年` : '年不明') },
+  // 読みたい棚・本棚も、表紙だけを5列で並べる（「リスト表示」で文字つきの一覧に切替）
+  coverCols: 5,
   // 読みたい棚は指でドラッグして並べ替えられる（並びはこの端末に保存し、JSONでふわに送り返す）
   reorder: '読みたい',
   filters: [{ key: 'genre', label: 'ジャンル', get: (x) => x.genre }],
@@ -415,7 +417,7 @@ export function mountListView(col, root, { initialId } = {}) {
     const base = items.filter(inSegment).length;
     countEl.textContent = list.length === base ? `${base}件` : `${list.length}件／${base}件`;
     if (!list.length) {
-      listEl.innerHTML = `<p class="grid__empty">${items.length ? '条件に合うものがありません' : `まだ${h(col.name)}はありません。左下の「＋」から追加できます`}</p>`;
+      listEl.innerHTML = `<p class="grid__empty">${base ? '条件に合うものがありません' : items.length && T.segment ? 'この棚にはまだありません' : `まだ${h(col.name)}はありません。左下の「＋」から追加できます`}</p>`;
       return;
     }
     if (T.shelf && seg === T.shelf.seg) {
@@ -435,6 +437,12 @@ export function mountListView(col, root, { initialId } = {}) {
       return;
     }
     if (listEl.className === 'yshelf') listEl.className = layout === 'grid' ? 'grid' : 'lrows';
+    if (T.coverCols && layout === 'grid') {
+      listEl.className = 'ygrid ygrid--page';
+      listEl.style.setProperty('--cols', T.coverCols);
+      listEl.innerHTML = list.map((x) => `<div class="ytile${x.draft ? ' ytile--draft' : ''}" data-id="${h(x.id)}" role="button" tabindex="0" aria-label="${h(x.title)}">${coverImg(x)}</div>`).join('');
+      return;
+    }
     listEl.innerHTML = list.map((x) => {
       const inner = layout === 'grid' ? T.tile(x) : layout === 'list' ? T.row(x) : T.card(x);
       const cls = layout === 'grid' ? 'tile' : layout === 'list' ? 'lrow' : 'icard';
