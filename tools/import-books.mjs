@@ -1,5 +1,6 @@
 // 本タブの取り込み（定常フロー）：ふわがドライブの books.json を更新 → Claude がこれで点検して data/books.json に置く
 //   node tools/import-books.mjs <ドライブから落とした books.json> [表紙画像 ...]
+//   受賞作品棚：node tools/import-books.mjs award-books.json 表紙… --dest=data/award-books.json
 // 表紙画像は media/books/ に入れる（幅360pxのJPEGに縮める）。点検で問題があれば何も書き換えずに止まる。
 import fs from 'node:fs';
 import path from 'node:path';
@@ -25,7 +26,7 @@ im.save(sys.argv[2], quality=82, optimize=True, progressive=True)`, f, out]);
 }
 
 const ids = new Set();
-const STATUS = ['読みたい', '本棚'];
+const STATUS = ['読みたい', '本棚', '受賞作品'];
 (Array.isArray(list) ? list : []).forEach((b, i) => {
   const at = `${i + 1}件目（${b?.title || b?.id || '?'}）`;
   if (!b || typeof b !== 'object') return errors.push(`${at}: 形がおかしい`);
@@ -33,12 +34,13 @@ const STATUS = ['読みたい', '本棚'];
   else if (ids.has(b.id)) errors.push(`${at}: id「${b.id}」が重複`);
   ids.add(b.id);
   if (!b.title) errors.push(`${at}: title がない`);
-  if (b.status && !STATUS.includes(b.status)) errors.push(`${at}: status は「読みたい」か「本棚」`);
+  if (b.status && !STATUS.includes(b.status)) errors.push(`${at}: status は「読みたい」「本棚」「受賞作品」のどれか`);
   if (b.image && !/^https?:/.test(b.image) && !fs.existsSync(path.join(root, b.image))) errors.push(`${at}: 表紙 ${b.image} がない`);
 });
 if (errors.length) { console.error('取り込みを止めました:\n- ' + errors.join('\n- ')); process.exit(2); }
 
-const dst = path.join(root, 'data/books.json');
+const destArg = process.argv.find((a) => a.startsWith('--dest='));
+const dst = path.join(root, destArg ? destArg.slice(7) : 'data/books.json');
 const before = fs.existsSync(dst) ? JSON.parse(fs.readFileSync(dst, 'utf8')) : [];
 // 本が減る更新は「既存データの削除」なので、--allow-remove を付けない限り止める（要確認）
 const lost = before.filter((b) => !ids.has(b.id));
@@ -50,7 +52,7 @@ fs.writeFileSync(dst, JSON.stringify(list, null, 1) + '\n');
 const old = new Set(before.map((b) => b.id));
 const added = list.filter((b) => !old.has(b.id)).map((b) => b.title);
 const gone = before.filter((b) => !ids.has(b.id)).map((b) => b.title);
-console.log(`本 ${list.length}冊（読みたい ${list.filter((b) => (b.status || '読みたい') === '読みたい').length}・本棚 ${list.filter((b) => b.status === '本棚').length}）`);
+console.log(`${path.basename(dst)}：${list.length}冊（読みたい ${list.filter((b) => (b.status || '読みたい') === '読みたい').length}・本棚 ${list.filter((b) => b.status === '本棚').length}・受賞作品 ${list.filter((b) => b.status === '受賞作品').length}）`);
 console.log(`追加 ${added.length}冊${added.length ? '：' + added.join('、') : ''}`);
 if (gone.length) console.log(`※ドライブ版に無くなった本 ${gone.length}冊：${gone.join('、')}（ふわが消した扱い）`);
 console.log(`表紙あり ${list.filter((b) => b.image).length}冊`);

@@ -1,0 +1,771 @@
+[
+ {
+  "id": "award-h2025",
+  "title": "カフネ",
+  "author": "阿部暁子",
+  "image": "media/books/award-h2025.jpg",
+  "price": "¥990",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "受賞作"
+  ],
+  "year": 2025,
+  "awards": [
+   "本屋大賞 2025年（第22回）"
+  ],
+  "buyUrl": "https://www.amazon.co.jp/dp/4065445841",
+  "status": "受賞作品",
+  "url": "",
+  "sns": "",
+  "savedAt": "2026-12-03",
+  "tags": [],
+  "memo": "本屋大賞 2025年（第22回）。講談社文庫。文庫は2026年10月刊行"
+ },
+ {
+  "id": "award-n174",
+  "title": "カフェーの帰り道",
+  "author": "嶋津輝",
+  "image": "media/books/award-n174.jpg",
+  "price": "¥1,870（単行本）",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "受賞作"
+  ],
+  "year": 2025,
+  "awards": [
+   "直木賞 第174回（2025年下半期）"
+  ],
+  "buyUrl": "https://www.amazon.co.jp/dp/4488029361",
+  "status": "受賞作品",
+  "url": "",
+  "sns": "",
+  "savedAt": "2026-12-03",
+  "tags": [],
+  "memo": "直木賞 第174回（2025年下半期）。東京創元社。文庫化はまだ（単行本のみ）。第173回（2025年上半期）は受賞作なし"
+ },
+ {
+  "id": "award-h2024",
+  "title": "成瀬は天下を取りにいく",
+  "author": "宮島未奈",
+  "image": "media/books/award-h2024.jpg",
+  "price": "¥693",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "受賞作"
+  ],
+  "year": 2024,
+  "awards": [
+   "本屋大賞 2024年（第21回）"
+  ],
+  "buyUrl": "https://www.amazon.co.jp/dp/4101061412",
+  "status": "受賞作品",
+  "url": "",
+  "sns": "",
+  "savedAt": "2026-12-03",
+  "tags": [],
+  "memo": "本屋大賞 2024年（第21回）。新潮文庫"
+ },
+ {
+  "id": "award-n171",
+  "title": "ツミデミック",
+  "author": "一穂ミチ",
+  "image": "media/books/award-n171.jpg",
+  "price": "¥924",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "受賞作"
+  ],
+  "year": 2024,
+  "awards": [
+   "直木賞 第171回（2024年上半期）"
+  ],
+  "buyUrl": "https://www.amazon.co.jp/dp/4334110673",
+  "status": "受賞作品",
+  "url": "",
+  "sns": "",
+  "savedAt": "2026-12-03",
+  "tags": [],
+  "memo": "直木賞 第171回（2024年上半期）。光文社文庫"
+ },
+ {
+  "id": "award-n172",
+  "title": "藍を継ぐ海",
+  "author": "伊与原新",
+  "image": "media/books/award-n172.jpg",
+  "price": "¥1,760（単行本）",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "受賞作"
+  ],
+  "year": 2024,
+  "awards": [
+   "直木賞 第172回（2024年下半期）"
+  ],
+  "buyUrl": "https://www.amazon.co.jp/dp/4103362146",
+  "status": "受賞作品",
+  "url": "",
+  "sns": "",
+  "savedAt": "2026-12-03",
+  "tags": [],
+  "memo": "直木賞 第172回（2024年下半期）。新潮社。文庫化はまだ（単行本のみ）"
+ },
+ {
+  "id": "award-h2023",
+  "title": "汝、星のごとく",
+  "author": "凪良ゆう",
+  "image": "media/books/award-h2023.jpg",
+  "price": "¥990",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "受賞作"
+  ],
+  "year": 2023,
+  "awards": [
+   "本屋大賞 2023年（第20回）"
+  ],
+  "buyUrl": "https://www.amazon.co.jp/dp/4065401887",
+  "status": "受賞作品",
+  "url": "",
+  "sns": "",
+  "savedAt": "2026-12-03",
+  "tags": [],
+  "memo": "本屋大賞 2023年（第20回）。講談社文庫"
+ },
+ {
+  "id": "award-n169a",
+  "title": "極楽征夷大将軍",
+  "author": "垣根涼介",
+  "image": "media/books/award-n169a.jpg",
+  "price": "¥990／¥990（上下巻）",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "受賞作"
+  ],
+  "year": 2023,
+  "awards": [
+   "直木賞 第169回（2023年上半期）"
+  ],
+  "buyUrl": "https://www.amazon.co.jp/dp/4167924935",
+  "status": "受賞作品",
+  "url": "",
+  "sns": "",
+  "savedAt": "2026-12-03",
+  "tags": [],
+  "memo": "直木賞 第169回（2023年上半期）。文春文庫。同時受賞"
+ },
+ {
+  "id": "award-n169b",
+  "title": "木挽町のあだ討ち",
+  "author": "永井紗耶子",
+  "image": "media/books/award-n169b.jpg",
+  "price": "¥781",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "受賞作"
+  ],
+  "year": 2023,
+  "awards": [
+   "直木賞 第169回（2023年上半期）"
+  ],
+  "buyUrl": "https://www.amazon.co.jp/dp/4101028834",
+  "status": "受賞作品",
+  "url": "",
+  "sns": "",
+  "savedAt": "2026-12-03",
+  "tags": [],
+  "memo": "直木賞 第169回（2023年上半期）。新潮文庫。同時受賞"
+ },
+ {
+  "id": "award-n170a",
+  "title": "ともぐい",
+  "author": "河﨑秋子",
+  "image": "media/books/award-n170a.jpg",
+  "price": "¥781",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "受賞作"
+  ],
+  "year": 2023,
+  "awards": [
+   "直木賞 第170回（2023年下半期）"
+  ],
+  "buyUrl": "https://www.amazon.co.jp/dp/4101070512",
+  "status": "受賞作品",
+  "url": "",
+  "sns": "",
+  "savedAt": "2026-12-03",
+  "tags": [],
+  "memo": "直木賞 第170回（2023年下半期）。新潮文庫。同時受賞"
+ },
+ {
+  "id": "award-n170b",
+  "title": "八月の御所グラウンド",
+  "author": "万城目学",
+  "image": "media/books/award-n170b.jpg",
+  "price": "¥781",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "受賞作"
+  ],
+  "year": 2023,
+  "awards": [
+   "直木賞 第170回（2023年下半期）"
+  ],
+  "buyUrl": "https://www.amazon.co.jp/dp/4167925400",
+  "status": "受賞作品",
+  "url": "",
+  "sns": "",
+  "savedAt": "2026-12-03",
+  "tags": [],
+  "memo": "直木賞 第170回（2023年下半期）。文春文庫。同時受賞"
+ },
+ {
+  "id": "award-h2022",
+  "title": "同志少女よ、敵を撃て",
+  "author": "逢坂冬馬",
+  "image": "media/books/award-h2022.jpg",
+  "price": "¥1,375",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "受賞作"
+  ],
+  "year": 2022,
+  "awards": [
+   "本屋大賞 2022年（第19回）"
+  ],
+  "buyUrl": "https://www.amazon.co.jp/dp/415031585X",
+  "status": "受賞作品",
+  "url": "",
+  "sns": "",
+  "savedAt": "2026-12-03",
+  "tags": [],
+  "memo": "本屋大賞 2022年（第19回）。ハヤカワ文庫JA"
+ },
+ {
+  "id": "award-n167",
+  "title": "夜に星を放つ",
+  "author": "窪美澄",
+  "image": "media/books/award-n167.jpg",
+  "price": "¥770",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "受賞作"
+  ],
+  "year": 2022,
+  "awards": [
+   "直木賞 第167回（2022年上半期）"
+  ],
+  "buyUrl": "https://www.amazon.co.jp/dp/4167923289",
+  "status": "受賞作品",
+  "url": "",
+  "sns": "",
+  "savedAt": "2026-12-03",
+  "tags": [],
+  "memo": "直木賞 第167回（2022年上半期）。文春文庫"
+ },
+ {
+  "id": "award-n168",
+  "title": "地図と拳",
+  "author": "小川哲",
+  "image": "media/books/award-n168.jpg",
+  "price": "¥913／¥913（上下巻）",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "受賞作"
+  ],
+  "year": 2022,
+  "awards": [
+   "直木賞 第168回（2022年下半期）"
+  ],
+  "buyUrl": "https://www.amazon.co.jp/dp/4087447774",
+  "status": "受賞作品",
+  "url": "",
+  "sns": "",
+  "savedAt": "2026-12-03",
+  "tags": [],
+  "memo": "直木賞 第168回（2022年下半期）。集英社文庫"
+ },
+ {
+  "id": "award-h2021",
+  "title": "52ヘルツのクジラたち",
+  "author": "町田そのこ",
+  "image": "media/books/award-h2021.jpg",
+  "price": "¥880",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "受賞作"
+  ],
+  "year": 2021,
+  "awards": [
+   "本屋大賞 2021年（第18回）"
+  ],
+  "buyUrl": "https://www.amazon.co.jp/dp/4122073707",
+  "status": "受賞作品",
+  "url": "",
+  "sns": "",
+  "savedAt": "2026-12-03",
+  "tags": [],
+  "memo": "本屋大賞 2021年（第18回）。中公文庫"
+ },
+ {
+  "id": "award-n165a",
+  "title": "テスカトリポカ",
+  "author": "佐藤究",
+  "image": "media/books/award-n165a.jpg",
+  "price": "¥1,188",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "受賞作"
+  ],
+  "year": 2021,
+  "awards": [
+   "直木賞 第165回（2021年上半期）"
+  ],
+  "buyUrl": "https://www.amazon.co.jp/dp/4041146186",
+  "status": "受賞作品",
+  "url": "",
+  "sns": "",
+  "savedAt": "2026-12-03",
+  "tags": [],
+  "memo": "直木賞 第165回（2021年上半期）。角川文庫。同時受賞"
+ },
+ {
+  "id": "award-n165b",
+  "title": "星落ちて、なお",
+  "author": "澤田瞳子",
+  "image": "media/books/award-n165b.jpg",
+  "price": "¥891",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "受賞作"
+  ],
+  "year": 2021,
+  "awards": [
+   "直木賞 第165回（2021年上半期）"
+  ],
+  "buyUrl": "https://www.amazon.co.jp/dp/4167921952",
+  "status": "受賞作品",
+  "url": "",
+  "sns": "",
+  "savedAt": "2026-12-03",
+  "tags": [],
+  "memo": "直木賞 第165回（2021年上半期）。文春文庫。同時受賞"
+ },
+ {
+  "id": "award-n166a",
+  "title": "塞王の楯",
+  "author": "今村翔吾",
+  "image": "media/books/award-n166a.jpg",
+  "price": "¥880／¥880（上下巻）",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "受賞作"
+  ],
+  "year": 2021,
+  "awards": [
+   "直木賞 第166回（2021年下半期）"
+  ],
+  "buyUrl": "https://www.amazon.co.jp/dp/4087446565",
+  "status": "受賞作品",
+  "url": "",
+  "sns": "",
+  "savedAt": "2026-12-03",
+  "tags": [],
+  "memo": "直木賞 第166回（2021年下半期）。集英社文庫。同時受賞"
+ },
+ {
+  "id": "award-n166b",
+  "title": "黒牢城",
+  "author": "米澤穂信",
+  "image": "media/books/award-n166b.jpg",
+  "price": "¥1,056",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "受賞作"
+  ],
+  "year": 2021,
+  "awards": [
+   "直木賞 第166回（2021年下半期）"
+  ],
+  "buyUrl": "https://www.amazon.co.jp/dp/4041147220",
+  "status": "受賞作品",
+  "url": "",
+  "sns": "",
+  "savedAt": "2026-12-03",
+  "tags": [],
+  "memo": "直木賞 第166回（2021年下半期）。角川文庫。同時受賞"
+ },
+ {
+  "id": "award-h2020",
+  "title": "流浪の月",
+  "author": "凪良ゆう",
+  "image": "media/books/award-h2020.jpg",
+  "price": "¥814",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "受賞作"
+  ],
+  "year": 2020,
+  "awards": [
+   "本屋大賞 2020年（第17回）"
+  ],
+  "buyUrl": "https://www.amazon.co.jp/dp/4488803016",
+  "status": "受賞作品",
+  "url": "",
+  "sns": "",
+  "savedAt": "2026-12-03",
+  "tags": [],
+  "memo": "本屋大賞 2020年（第17回）。創元文芸文庫"
+ },
+ {
+  "id": "award-n163",
+  "title": "少年と犬",
+  "author": "馳星周",
+  "image": "media/books/award-n163.jpg",
+  "price": "¥946",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "受賞作"
+  ],
+  "year": 2020,
+  "awards": [
+   "直木賞 第163回（2020年上半期）"
+  ],
+  "buyUrl": "https://www.amazon.co.jp/dp/4167920212",
+  "status": "受賞作品",
+  "url": "",
+  "sns": "",
+  "savedAt": "2026-12-03",
+  "tags": [],
+  "memo": "直木賞 第163回（2020年上半期）。文春文庫"
+ },
+ {
+  "id": "award-n164",
+  "title": "心淋し川",
+  "author": "西條奈加",
+  "image": "media/books/award-n164.jpg",
+  "price": "¥770",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "受賞作"
+  ],
+  "year": 2020,
+  "awards": [
+   "直木賞 第164回（2020年下半期）"
+  ],
+  "buyUrl": "https://www.amazon.co.jp/dp/4087445658",
+  "status": "受賞作品",
+  "url": "",
+  "sns": "",
+  "savedAt": "2026-12-03",
+  "tags": [],
+  "memo": "直木賞 第164回（2020年下半期）。集英社文庫"
+ },
+ {
+  "id": "award-h2019",
+  "title": "そして、バトンは渡された",
+  "author": "瀬尾まいこ",
+  "image": "media/books/award-h2019.jpg",
+  "price": "¥924",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "受賞作"
+  ],
+  "year": 2019,
+  "awards": [
+   "本屋大賞 2019年（第16回）"
+  ],
+  "buyUrl": "https://www.amazon.co.jp/dp/4167915545",
+  "status": "受賞作品",
+  "url": "",
+  "sns": "",
+  "savedAt": "2026-12-03",
+  "tags": [],
+  "memo": "本屋大賞 2019年（第16回）。文春文庫"
+ },
+ {
+  "id": "award-n161",
+  "title": "渦 妹背山婦女庭訓 魂結び",
+  "author": "大島真寿美",
+  "image": "media/books/award-n161.jpg",
+  "price": "¥869",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "受賞作"
+  ],
+  "year": 2019,
+  "awards": [
+   "直木賞 第161回（2019年上半期）"
+  ],
+  "buyUrl": "https://www.amazon.co.jp/dp/4167917300",
+  "status": "受賞作品",
+  "url": "",
+  "sns": "",
+  "savedAt": "2026-12-03",
+  "tags": [],
+  "memo": "直木賞 第161回（2019年上半期）。文春文庫"
+ },
+ {
+  "id": "award-n162",
+  "title": "熱源",
+  "author": "川越宗一",
+  "image": "media/books/award-n162.jpg",
+  "price": "¥902",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "受賞作"
+  ],
+  "year": 2019,
+  "awards": [
+   "直木賞 第162回（2019年下半期）"
+  ],
+  "buyUrl": "https://www.amazon.co.jp/dp/4167919028",
+  "status": "受賞作品",
+  "url": "",
+  "sns": "",
+  "savedAt": "2026-12-03",
+  "tags": [],
+  "memo": "直木賞 第162回（2019年下半期）。文春文庫"
+ },
+ {
+  "id": "award-h2018",
+  "title": "かがみの孤城",
+  "author": "辻村深月",
+  "image": "media/books/award-h2018.jpg",
+  "price": "¥858／¥858（上下巻）",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "受賞作"
+  ],
+  "year": 2018,
+  "awards": [
+   "本屋大賞 2018年（第15回）"
+  ],
+  "buyUrl": "https://www.amazon.co.jp/dp/4591169715",
+  "status": "受賞作品",
+  "url": "",
+  "sns": "",
+  "savedAt": "2026-12-03",
+  "tags": [],
+  "memo": "本屋大賞 2018年（第15回）。ポプラ文庫"
+ },
+ {
+  "id": "award-n159",
+  "title": "ファーストラヴ",
+  "author": "島本理生",
+  "image": "media/books/award-n159.jpg",
+  "price": "¥781",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "受賞作"
+  ],
+  "year": 2018,
+  "awards": [
+   "直木賞 第159回（2018年上半期）"
+  ],
+  "buyUrl": "https://www.amazon.co.jp/dp/4167914352",
+  "status": "受賞作品",
+  "url": "",
+  "sns": "",
+  "savedAt": "2026-12-03",
+  "tags": [],
+  "memo": "直木賞 第159回（2018年上半期）。文春文庫"
+ },
+ {
+  "id": "award-n160",
+  "title": "宝島",
+  "author": "真藤順丈",
+  "image": "media/books/award-n160.jpg",
+  "price": "¥924／¥715（上下巻）",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "受賞作"
+  ],
+  "year": 2018,
+  "awards": [
+   "直木賞 第160回（2018年下半期）"
+  ],
+  "buyUrl": "https://www.amazon.co.jp/dp/4065243734",
+  "status": "受賞作品",
+  "url": "",
+  "sns": "",
+  "savedAt": "2026-12-03",
+  "tags": [],
+  "memo": "直木賞 第160回（2018年下半期）。講談社文庫"
+ },
+ {
+  "id": "award-n157",
+  "title": "月の満ち欠け",
+  "author": "佐藤正午",
+  "image": "media/books/award-n157.jpg",
+  "price": "¥935",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "受賞作"
+  ],
+  "year": 2017,
+  "awards": [
+   "直木賞 第157回（2017年上半期）"
+  ],
+  "buyUrl": "https://www.amazon.co.jp/dp/4000014110",
+  "status": "受賞作品",
+  "url": "",
+  "sns": "",
+  "savedAt": "2026-12-03",
+  "tags": [],
+  "memo": "直木賞 第157回（2017年上半期）。岩波書店（岩波文庫的）。文庫サイズの単行本として刊行"
+ },
+ {
+  "id": "award-n158",
+  "title": "銀河鉄道の父",
+  "author": "門井慶喜",
+  "image": "media/books/award-n158.jpg",
+  "price": "¥1,012",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "受賞作"
+  ],
+  "year": 2017,
+  "awards": [
+   "直木賞 第158回（2017年下半期）"
+  ],
+  "buyUrl": "https://www.amazon.co.jp/dp/4065183812",
+  "status": "受賞作品",
+  "url": "",
+  "sns": "",
+  "savedAt": "2026-12-03",
+  "tags": [],
+  "memo": "直木賞 第158回（2017年下半期）。講談社文庫"
+ },
+ {
+  "id": "award-h2016",
+  "title": "羊と鋼の森",
+  "author": "宮下奈都",
+  "image": "media/books/award-h2016.jpg",
+  "price": "¥792",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "受賞作"
+  ],
+  "year": 2016,
+  "awards": [
+   "本屋大賞 2016年（第13回）"
+  ],
+  "buyUrl": "https://www.amazon.co.jp/dp/4167910101",
+  "status": "受賞作品",
+  "url": "",
+  "sns": "",
+  "savedAt": "2026-12-03",
+  "tags": [],
+  "memo": "本屋大賞 2016年（第13回）。文春文庫"
+ },
+ {
+  "id": "award-n155",
+  "title": "海の見える理髪店",
+  "author": "荻原浩",
+  "image": "media/books/award-n155.jpg",
+  "price": "¥693",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "受賞作"
+  ],
+  "year": 2016,
+  "awards": [
+   "直木賞 第155回（2016年上半期）"
+  ],
+  "buyUrl": "https://www.amazon.co.jp/dp/4087458725",
+  "status": "受賞作品",
+  "url": "",
+  "sns": "",
+  "savedAt": "2026-12-03",
+  "tags": [],
+  "memo": "直木賞 第155回（2016年上半期）。集英社文庫"
+ },
+ {
+  "id": "award-n156",
+  "title": "蜜蜂と遠雷",
+  "author": "恩田陸",
+  "image": "media/books/award-n156.jpg",
+  "price": "¥924／¥924（上下巻）",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "受賞作"
+  ],
+  "year": 2016,
+  "awards": [
+   "直木賞 第156回（2016年下半期）",
+   "本屋大賞 2017年（第14回）"
+  ],
+  "buyUrl": "https://www.amazon.co.jp/dp/4344428528",
+  "status": "受賞作品",
+  "url": "",
+  "sns": "",
+  "savedAt": "2026-12-03",
+  "tags": [],
+  "memo": "直木賞 第156回（2016年下半期）／本屋大賞 2017年（第14回）。幻冬舎文庫。直木賞と本屋大賞のダブル受賞"
+ }
+]

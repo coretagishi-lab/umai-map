@@ -25,7 +25,8 @@ const linkBtn = (url, label, cls = 'btn') => (url ? `<a class="${cls}" href="${h
 const draftTag = (x) => (x.draft ? '<span class="tag tag--draft">下書き</span>' : '');
 
 // ── 型C：本 ──
-const BOOK_STATUSES = ['読みたい', '本棚'];
+const BOOK_STATUSES = ['読みたい', '本棚', '受賞作品'];
+const AWARD = '受賞作品';
 const book = {
   prefix: 'b',
   layout: 'grid', canToggle: true, cover: 'book',
@@ -41,15 +42,19 @@ const book = {
     priority: num(o.priority),
     buyUrl: String(o.buyUrl || ''),
     status: BOOK_STATUSES.includes(o.status) ? o.status : '読みたい',
+    year: num(o.year),
+    awards: arr(o.awards),
   }),
   // 読みたい順（priority が小さい順、未設定は最後）
   sort: (a, b) => (a.priority ?? Infinity) - (b.priority ?? Infinity),
   // 「読みたい棚／本棚」の切替
-  segment: { key: 'status', options: [['読みたい', '読みたい棚'], ['本棚', '本棚']] },
+  segment: { key: 'status', options: [['読みたい', '読みたい棚'], ['本棚', '本棚'], [AWARD, '受賞作品棚']] },
+  // 受賞作品棚：年の見出しごとに、表紙だけを5列で1ページに全部並べる
+  shelf: { seg: AWARD, key: 'year', cols: 5, label: (y) => (y ? `${y}年` : '年不明') },
   // 読みたい棚は指でドラッグして並べ替えられる（並びはこの端末に保存し、JSONでふわに送り返す）
   reorder: '読みたい',
   filters: [{ key: 'genre', label: 'ジャンル', get: (x) => x.genre }],
-  text: (x) => [x.title, x.author, ...x.tags, x.memo, ...x.genre],
+  text: (x) => [x.title, x.author, ...x.tags, x.memo, ...x.genre, ...x.awards],
   sub: (x) => [x.author, x.price].filter(Boolean).join('・'),
   tile: (x) => `
     <span class="tile__img tile__img--book">${coverImg(x)}</span>
@@ -64,10 +69,11 @@ const book = {
   detail: (x) => `
     ${x.image ? `<div class="wdetail__img"><img src="${h(x.image)}" alt="" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></div>` : ''}
     <div class="card__main">
-      <div class="card__tags">${draftTag(x)}<span class="tag">${h(x.status === '本棚' ? '本棚（読了）' : '読みたい')}</span>${x.genre.map((g) => `<span class="tag">${h(g)}</span>`).join('')}</div>
+      <div class="card__tags">${draftTag(x)}<span class="tag">${h(x.status === '本棚' ? '本棚（読了）' : x.status === AWARD ? '受賞作品' : '読みたい')}</span>${x.genre.map((g) => `<span class="tag">${h(g)}</span>`).join('')}</div>
       ${x.author ? `<p class="wdetail__brand">${h(x.author)}</p>` : ''}
       <h2 class="card__name">${h(x.title)}</h2>
-      <div class="info">${row('紙の本', x.price)}${row('Kindle', x.priceKindle)}${row('Amazon評価', x.rating ? `★${x.rating}${x.ratingCount ? `（${x.ratingCount.toLocaleString()}件）` : ''}` : '')}${row('読みたい順', x._rank || x.priority)}${row('保存日', x.savedAt)}</div>
+      ${x.awards.length ? `<ul class="awards">${x.awards.map((a) => `<li>🏆 ${h(a)}</li>`).join('')}</ul>` : ''}
+      <div class="info">${row('紙の本', x.price)}${row('Kindle', x.priceKindle)}${row('Amazon評価', x.rating ? `★${x.rating}${x.ratingCount ? `（${x.ratingCount.toLocaleString()}件）` : ''}` : '')}${x.status === '読みたい' ? row('読みたい順', x._rank || x.priority) : ''}${row('保存日', x.savedAt)}</div>
       ${x.memo ? `<p class="card__memo">${h(x.memo)}</p>` : ''}
       <div class="card__actions">${linkBtn(x.buyUrl, '購入ページを開く', 'btn btn--theme')}${linkBtn(x.url, '元の投稿を開く')}</div>
     </div>`,
@@ -402,6 +408,7 @@ export function mountListView(col, root, { initialId } = {}) {
     }
     const n = T.filters.reduce((a, f) => a + state[f.key].size, 0);
     const rb = $('.wreorder'); if (rb) rb.hidden = seg !== T.reorder || shelf().length < 2;
+    const lb = $('.wlayout'); if (lb) lb.hidden = !!(T.shelf && seg === T.shelf.seg);
     badge.hidden = n === 0;
     badge.textContent = String(n);
     const list = filtered();
@@ -411,6 +418,23 @@ export function mountListView(col, root, { initialId } = {}) {
       listEl.innerHTML = `<p class="grid__empty">${items.length ? '条件に合うものがありません' : `まだ${h(col.name)}はありません。左下の「＋」から追加できます`}</p>`;
       return;
     }
+    if (T.shelf && seg === T.shelf.seg) {
+      listEl.className = 'yshelf';
+      // 新しい年が上。同じ年の中はデータの順
+      const groups = new Map();
+      [...list].sort((a, b) => (b[T.shelf.key] ?? -1) - (a[T.shelf.key] ?? -1)).forEach((x) => {
+        const k = x[T.shelf.key] ?? null;
+        if (!groups.has(k)) groups.set(k, []);
+        groups.get(k).push(x);
+      });
+      listEl.innerHTML = [...groups].map(([k, xs]) => `
+        <section class="ygroup">
+          <h3 class="ygroup__h">${h(T.shelf.label(k))}<small>${xs.length}冊</small></h3>
+          <div class="ygrid" style="--cols:${T.shelf.cols}">${xs.map((x) => `<div class="ytile" data-id="${h(x.id)}" role="button" tabindex="0" aria-label="${h(x.title)}">${coverImg(x)}</div>`).join('')}</div>
+        </section>`).join('');
+      return;
+    }
+    if (listEl.className === 'yshelf') listEl.className = layout === 'grid' ? 'grid' : 'lrows';
     listEl.innerHTML = list.map((x) => {
       const inner = layout === 'grid' ? T.tile(x) : layout === 'list' ? T.row(x) : T.card(x);
       const cls = layout === 'grid' ? 'tile' : layout === 'list' ? 'lrow' : 'icard';

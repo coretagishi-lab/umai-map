@@ -28,7 +28,8 @@
       "icon": "📚",
       "color": "#8e4ec6",
       "files": [
-        "data/books.json"
+        "data/books.json",
+        "data/award-books.json"
       ]
     },
     {
