@@ -3709,5 +3709,195 @@
   "savedAt": "2026-12-04",
   "sns": "instagram",
   "phone": "03-6454-0556"
+ },
+ {
+  "name": "三谷温泉 平野屋（平野屋 Ryokan & Sauna）",
+  "address": "〒443-0021 愛知県蒲郡市三谷町南山1-21",
+  "lat": 34.80849,
+  "lng": 137.26193,
+  "instagram_url": "https://www.instagram.com/reel/Df4IjLIAay6/",
+  "author": "hotel.hiranoya",
+  "area": "愛知・蒲郡",
+  "category": "other",
+  "subtype": "サウナ・温浴",
+  "hours": {},
+  "tags": [
+   "サウナ"
+  ],
+  "source": "places-to-go",
+  "savedAt": "2026-12-04",
+  "sns": "instagram",
+  "phone": "0533-68-5161"
+ },
+ {
+  "name": "サウナ&カプセル ミナミ 学芸大店",
+  "address": "〒152-0004 東京都目黒区鷹番3-9-9",
+  "lat": 35.63012,
+  "lng": 139.68581,
+  "instagram_url": "https://www.instagram.com/reel/Dfo7BFBhsAG/",
+  "author": "world_gym_hunter",
+  "area": "東京・学芸大学",
+  "category": "other",
+  "subtype": "サウナ・温浴",
+  "hours": {},
+  "tags": [
+   "サウナ"
+  ],
+  "source": "places-to-go",
+  "savedAt": "2026-12-04",
+  "sns": "instagram",
+  "phone": "03-3760-3731"
+ },
+ {
+  "name": "アクアヴィレッジ京都天橋立",
+  "address": "〒626-0068 京都府宮津市田井277-1（田井宮津ヨットハーバー隣接）",
+  "lat": 35.58275,
+  "lng": 135.22906,
+  "instagram_url": "https://www.instagram.com/reel/Dge7qNAhVVt/",
+  "author": "marinetopia__resort",
+  "area": "京都・天橋立",
+  "category": "other",
+  "subtype": "サウナ・温浴",
+  "hours": {},
+  "tags": [
+   "サウナ"
+  ],
+  "source": "places-to-go",
+  "savedAt": "2026-12-04",
+  "sns": "instagram",
+  "phone": "050-3135-2325（予約センター）／0772-22-6776（フロント）"
+ },
+ {
+  "name": "ヴィラ 宮津ハーバー",
+  "address": "〒626-0061 京都府宮津市波路400",
+  "lat": 35.53753,
+  "lng": 135.20378,
+  "instagram_url": "https://www.instagram.com/reel/Dge7qNAhVVt/",
+  "author": "marinetopia__resort",
+  "area": "京都・宮津",
+  "category": "other",
+  "subtype": "サウナ・温浴",
+  "hours": {},
+  "tags": [
+   "サウナ"
+  ],
+  "source": "places-to-go",
+  "savedAt": "2026-12-04",
+  "sns": "instagram",
+  "phone": "050-3161-4571（受付10:00〜18:00）"
+ },
+ {
+  "name": "オーベルジュヴィラ 久遠（KUON）",
+  "address": "〒626-0225 京都府宮津市日置3090-11",
+  "lat": 35.61135,
+  "lng": 135.22299,
+  "instagram_url": "https://www.instagram.com/reel/Dge7qNAhVVt/",
+  "author": "marinetopia__resort",
+  "area": "京都・宮津",
+  "category": "other",
+  "subtype": "サウナ・温浴",
+  "hours": {},
+  "tags": [
+   "サウナ"
+  ],
+  "source": "places-to-go",
+  "savedAt": "2026-12-04",
+  "sns": "instagram",
+  "phone": "0772-27-1101（受付9:00〜19:00）"
+ },
+ {
+  "name": "プライベートヴィラグランピング淡路",
+  "address": "〒656-2224 兵庫県淡路市大谷字坊池2071",
+  "lat": 34.44284,
+  "lng": 134.91286,
+  "instagram_url": "https://www.instagram.com/reel/Dge7qNAhVVt/",
+  "author": "pvg_awaji",
+  "area": "兵庫・淡路島",
+  "category": "other",
+  "subtype": "サウナ・温浴",
+  "hours": {},
+  "tags": [
+   "サウナ"
+  ],
+  "source": "places-to-go",
+  "savedAt": "2026-12-04",
+  "sns": "instagram",
+  "phone": "050-3135-2324"
+ },
+ {
+  "name": "Private Ocean Villa 藍水 -ransui-",
+  "address": "〒299-2842 千葉県鴨川市江見青木395",
+  "lat": 35.06,
+  "lng": 140.06,
+  "instagram_url": "https://www.instagram.com/reel/Dge7qNAhVVt/",
+  "author": "ransui_395",
+  "area": "千葉・鴨川",
+  "category": "other",
+  "subtype": "サウナ・温浴",
+  "hours": {},
+  "tags": [
+   "サウナ"
+  ],
+  "source": "places-to-go",
+  "savedAt": "2026-12-04",
+  "sns": "instagram",
+  "phone": "050-3085-6198"
+ },
+ {
+  "name": "COVA KAKUDA",
+  "address": "〒517-0701 三重県志摩市志摩町片田1397-14",
+  "lat": 34.25315,
+  "lng": 136.84605,
+  "instagram_url": "https://www.instagram.com/reel/DgcgWB5h6_F/",
+  "author": "cova_iseshima",
+  "area": "三重・志摩",
+  "category": "other",
+  "subtype": "サウナ・温浴",
+  "hours": {},
+  "tags": [
+   "サウナ"
+  ],
+  "source": "places-to-go",
+  "savedAt": "2026-12-04",
+  "sns": "instagram",
+  "phone": "0599-52-0231"
+ },
+ {
+  "name": "フィットネスクラブ＆サウナスパ ルネサンス 上大岡",
+  "address": "〒233-0002 神奈川県横浜市港南区上大岡西3-9-1 ヨークフーズ上大岡店2階",
+  "lat": 35.40455,
+  "lng": 139.59709,
+  "instagram_url": "https://www.instagram.com/reel/Dfyy1i9Tnze/",
+  "author": "tabigurume_yutaharu",
+  "area": "神奈川・上大岡",
+  "category": "other",
+  "subtype": "サウナ・温浴",
+  "hours": {},
+  "tags": [
+   "サウナ"
+  ],
+  "source": "places-to-go",
+  "savedAt": "2026-12-04",
+  "sns": "instagram",
+  "phone": "045-353-7109"
+ },
+ {
+  "name": "Spa Resort 菜々の湯",
+  "address": "〒275-0012 千葉県習志野市本大久保1-1-1",
+  "lat": 35.68429,
+  "lng": 140.03948,
+  "instagram_url": "https://www.instagram.com/reel/Df7GjZovTYY/",
+  "author": "saunacollection",
+  "area": "千葉・習志野",
+  "category": "other",
+  "subtype": "サウナ・温浴",
+  "hours": {},
+  "tags": [
+   "サウナ"
+  ],
+  "source": "places-to-go",
+  "savedAt": "2026-12-04",
+  "sns": "instagram",
+  "phone": "公式サイトで要確認"
  }
 ]
