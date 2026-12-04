@@ -85,5 +85,179 @@
   "tags": [],
   "title": "正欲",
   "url": ""
+ },
+ {
+  "id": "book-05",
+  "title": "グレート・ギャツビー",
+  "author": "F・スコット・フィッツジェラルド（村上春樹訳）",
+  "image": "media/books/book-05-gatsby.jpg",
+  "price": "¥1,320",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "海外文学",
+   "古典"
+  ],
+  "priority": 5,
+  "buyUrl": "https://www.amazon.co.jp/dp/4124035047",
+  "status": "読みたい",
+  "url": "",
+  "sns": "",
+  "savedAt": "2026-12-03",
+  "tags": [],
+  "memo": "中央公論新社（村上春樹翻訳ライブラリー）。1920年代アメリカ、謎の大富豪ギャツビーの愛と夢を隣人ニックの視点で描く古典名作"
+ },
+ {
+  "id": "book-06",
+  "title": "13階段",
+  "author": "高野和明",
+  "url": "https://www.instagram.com/reel/DgfFet5u8S_/",
+  "sns": "instagram",
+  "savedAt": "2026-12-04",
+  "tags": [
+   "小説",
+   "ミステリー"
+  ],
+  "memo": "死刑執行まで3ヶ月、記憶を失った死刑囚の冤罪を晴らす物語。第47回江戸川乱歩賞受賞作。文庫は2025年11月に新装版が出た",
+  "image": "media/books/book-06-13kaidan.jpg",
+  "price": "¥935（新装版）",
+  "priceKindle": "¥935（新装版・電子版）",
+  "rating": 4.2,
+  "ratingCount": 493,
+  "genre": [
+   "小説",
+   "ミステリー"
+  ],
+  "priority": 6,
+  "buyUrl": "https://www.amazon.co.jp/dp/406274838X",
+  "status": "読みたい"
+ },
+ {
+  "id": "book-07",
+  "title": "アナヅラさま",
+  "author": "四島祐之介",
+  "url": "https://www.instagram.com/reel/Df9dwmFuwfZ/",
+  "sns": "instagram",
+  "savedAt": "2026-12-04",
+  "tags": [
+   "小説",
+   "ミステリー",
+   "ホラー"
+  ],
+  "memo": "顔に穴のあいたバケモノ「アナヅラさま」の都市伝説を追う探偵のミステリーホラー。第24回『このミステリーがすごい！』大賞・文庫グランプリ受賞作",
+  "image": "media/books/book-07-anazura.jpg",
+  "price": "¥800",
+  "priceKindle": "¥720",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "小説",
+   "ミステリー"
+  ],
+  "priority": 7,
+  "buyUrl": "https://www.amazon.co.jp/dp/4299075641",
+  "status": "読みたい"
+ },
+ {
+  "id": "book-08",
+  "title": "殺人鬼フジコの衝動",
+  "author": "真梨幸子",
+  "url": "https://www.instagram.com/reel/Df9dwmFuwfZ/",
+  "sns": "instagram",
+  "savedAt": "2026-12-04",
+  "tags": [
+   "小説",
+   "ミステリー",
+   "イヤミス"
+  ],
+  "memo": "一家惨殺事件の生き残りの少女が殺人鬼・フジコへ変貌していく物語。50万部超のベストセラー。Huluでドラマ化",
+  "image": "media/books/book-08-fujiko.jpg",
+  "price": "¥957",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "小説",
+   "ミステリー"
+  ],
+  "priority": 8,
+  "buyUrl": "https://www.amazon.co.jp/dp/4198933677",
+  "status": "読みたい"
+ },
+ {
+  "id": "book-09",
+  "title": "魚が存在しない理由",
+  "author": "ルル・ミラー（上原裕美子訳）",
+  "url": "https://youtube.com/shorts/ZwMPyRobLMY",
+  "sns": "youtube",
+  "savedAt": "2026-12-04",
+  "tags": [
+   "ノンフィクション",
+   "科学"
+  ],
+  "memo": "魚類の分類に生涯を捧げた科学者デイヴィッド・スター・ジョーダンを追うノンフィクション。原題『Why Fish Don't Exist』。日本語版は単行本のみ（文庫なし）",
+  "image": "media/books/book-09-sakana.jpg",
+  "price": "¥2,310（単行本）",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "ノンフィクション"
+  ],
+  "priority": 9,
+  "buyUrl": "https://www.amazon.co.jp/dp/4763141783",
+  "status": "読みたい"
+ },
+ {
+  "id": "book-10",
+  "title": "テロリストのパラソル",
+  "author": "藤原伊織",
+  "url": "https://youtube.com/shorts/ZwMPyRobLMY",
+  "sns": "youtube",
+  "savedAt": "2026-12-04",
+  "tags": [
+   "小説",
+   "ハードボイルド"
+  ],
+  "memo": "アル中バーテンダーが新宿中央公園の爆弾テロに巻き込まれ、容疑者として追われながら真犯人に迫る。史上初の江戸川乱歩賞＆直木賞ダブル受賞作",
+  "image": "media/books/book-10-parasol.jpg",
+  "price": "¥748（文庫）",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "小説",
+   "ミステリー"
+  ],
+  "priority": 10,
+  "buyUrl": "https://www.amazon.co.jp/dp/4062638177",
+  "status": "読みたい"
+ },
+ {
+  "id": "book-11",
+  "title": "なめらかな世界と、その敵",
+  "author": "伴名練",
+  "url": "https://youtube.com/shorts/ZwMPyRobLMY",
+  "sns": "youtube",
+  "savedAt": "2026-12-04",
+  "tags": [
+   "小説",
+   "SF",
+   "短編集"
+  ],
+  "memo": "SF短編集。表題作のほか伊藤計劃『ハーモニー』へのトリビュート作「美亜羽へ贈る拳銃」等を収録",
+  "image": "media/books/book-11-nameraka.jpg",
+  "price": "¥880（文庫）",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "小説",
+   "SF"
+  ],
+  "priority": 11,
+  "buyUrl": "https://www.amazon.co.jp/dp/4150315183",
+  "status": "読みたい"
  }
 ]
