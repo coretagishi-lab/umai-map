@@ -19,7 +19,9 @@
   "status": "読みたい",
   "tags": [],
   "title": "贖罪",
-  "url": "https://www.instagram.com/reel/DdoKEVXvLQk/"
+  "url": "https://www.instagram.com/reel/DdoKEVXvLQk/",
+  "summary": "小学校の校庭で少女が殺された事件。現場に居合わせた4人の同級生と、被害者の母に「償いなさい」と言われた少女たちの、その後15年を連作形式で描くミステリー。",
+  "hasBunko": true
  },
  {
   "author": "湊かなえ",
@@ -41,7 +43,9 @@
   "status": "読みたい",
   "tags": [],
   "title": "リバース",
-  "url": ""
+  "url": "",
+  "summary": "平凡な会社員の主人公のもとに「人殺し」と書かれた告発文が届く。3年前の旅行で起きた親友の事故死をめぐり、隠してきた過去が少しずつ暴かれていくミステリー。",
+  "hasBunko": true
  },
  {
   "author": "藤崎翔",
@@ -63,7 +67,9 @@
   "status": "読みたい",
   "tags": [],
   "title": "逆転美人",
-  "url": ""
+  "url": "",
+  "summary": "「美人すぎることが不幸の始まりだった」と語る女性の手記。美貌ゆえに翻弄され続けた半生の告白が、最後にまったく違う姿を見せる問題作。",
+  "hasBunko": true
  },
  {
   "author": "朝井リョウ",
@@ -84,7 +90,9 @@
   "status": "読みたい",
   "tags": [],
   "title": "正欲",
-  "url": ""
+  "url": "",
+  "summary": "「多様性」が称揚される時代に、誰にも打ち明けられない欲望を抱えて生きる人々の群像劇。普通の幸せを願う検事、水に欲望を抱く青年、寝具店員の女性らの人生が静かに交錯する。",
+  "hasBunko": true
  },
  {
   "id": "book-05",
@@ -106,7 +114,9 @@
   "sns": "",
   "savedAt": "2026-12-03",
   "tags": [],
-  "memo": "中央公論新社（村上春樹翻訳ライブラリー）。1920年代アメリカ、謎の大富豪ギャツビーの愛と夢を隣人ニックの視点で描く古典名作"
+  "memo": "中央公論新社（村上春樹翻訳ライブラリー）。1920年代アメリカ、謎の大富豪ギャツビーの愛と夢を隣人ニックの視点で描く古典名作",
+  "summary": "1920年代のアメリカ。毎夜豪華なパーティを開く謎の大富豪ギャツビーの正体と、失われた恋人への一途な執着を、隣人の青年ニックの目を通して描くアメリカ文学の古典。",
+  "hasBunko": true
  },
  {
   "id": "book-06",
@@ -131,7 +141,9 @@
   ],
   "priority": 6,
   "buyUrl": "https://www.amazon.co.jp/dp/406274838X",
-  "status": "読みたい"
+  "status": "読みたい",
+  "summary": "死刑囚の冤罪を晴らすため、ベテラン刑務官と前科のある青年が10年前の事件を再調査する。死刑執行のタイムリミットが迫るなか、事件の真相に迫る社会派ミステリー。",
+  "hasBunko": true
  },
  {
   "id": "book-07",
@@ -157,7 +169,9 @@
   ],
   "priority": 7,
   "buyUrl": "https://www.amazon.co.jp/dp/4299075641",
-  "status": "読みたい"
+  "status": "読みたい",
+  "summary": "顔に穴のあいた怪物が人をさらうという都市伝説「アナヅラさま」が噂される地方都市で、女性の失踪事件が相次ぐ。探偵・小鳥遊穂香が都市伝説の裏に潜む連続殺人鬼を追うミステリーホラー。",
+  "hasBunko": true
  },
  {
   "id": "book-08",
@@ -183,7 +197,9 @@
   ],
   "priority": 8,
   "buyUrl": "https://www.amazon.co.jp/dp/4198933677",
-  "status": "読みたい"
+  "status": "読みたい",
+  "summary": "一家惨殺事件の生き残りだった少女フジコが、やがて大量殺人を繰り返す「殺人鬼」へと変貌していく過程を描く戦慄のイヤミス。",
+  "hasBunko": true
  },
  {
   "id": "book-09",
@@ -207,7 +223,9 @@
   ],
   "priority": 9,
   "buyUrl": "https://www.amazon.co.jp/dp/4763141783",
-  "status": "読みたい"
+  "status": "読みたい",
+  "summary": "「魚類」という分類は、科学的には存在しない。その事実にたどり着くまでを、魚類学の大家ジョーダンの生涯と、分類という営みの意味から追ったノンフィクション。",
+  "hasBunko": false
  },
  {
   "id": "book-10",
@@ -232,7 +250,9 @@
   ],
   "priority": 10,
   "buyUrl": "https://www.amazon.co.jp/dp/4062638177",
-  "status": "読みたい"
+  "status": "読みたい",
+  "summary": "新宿の公園で爆弾テロが発生し、たまたま居合わせた元学生運動の男・島村が容疑者として追われる。過去と現在が交錯する、江戸川乱歩賞受賞のハードボイルド。",
+  "hasBunko": true
  },
  {
   "id": "book-11",
@@ -258,6 +278,213 @@
   ],
   "priority": 11,
   "buyUrl": "https://www.amazon.co.jp/dp/4150315183",
-  "status": "読みたい"
+  "status": "読みたい",
+  "summary": "平行世界や歴史改変を題材に、人と世界の「なめらかさ」の意味を問うSF短編集。表題作のほか、伊藤計劃『ハーモニー』へのトリビュート「美亜羽へ贈る拳銃」など全6編を収録。",
+  "hasBunko": true
+ },
+ {
+  "id": "book-12",
+  "title": "タイタン",
+  "author": "野崎まど",
+  "url": "https://www.instagram.com/reel/Dd6NbZDu7i0/",
+  "sns": "instagram",
+  "savedAt": "2026-12-04",
+  "tags": [
+   "小説",
+   "SF"
+  ],
+  "memo": "至高のAI「タイタン」に仕事を奪われ人類が労働から解放された未来で、機能不全に陥ったAIのカウンセリングを頼まれる物語。「AIがもう働けないと悩む」という逆転の発想。@kuu_booklover の紹介リールから登録",
+  "image": "media/books/book-12-titan.jpg",
+  "price": "¥990（文庫）",
+  "priceKindle": "¥990",
+  "rating": 3.96,
+  "ratingCount": 155,
+  "genre": [
+   "小説",
+   "SF"
+  ],
+  "priority": 12,
+  "buyUrl": "https://www.amazon.co.jp/dp/4065302463",
+  "status": "読みたい",
+  "summary": "超高性能AI「タイタン」が全人類の労働を引き受ける未来。仕事を失った人類と、機能不全に陥ったタイタンの「カウンセリング」を任された心理士の物語。",
+  "hasBunko": true
+ },
+ {
+  "id": "book-13",
+  "title": "むかし僕が死んだ家",
+  "author": "東野圭吾",
+  "url": "https://www.instagram.com/reel/DdYtlJSuh2S/",
+  "sns": "instagram",
+  "savedAt": "2026-12-05",
+  "tags": [
+   "小説",
+   "ミステリー"
+  ],
+  "memo": "幼い頃の記憶がない元恋人と山中の家を訪れ、失われた記憶の謎に迫るミステリー。東野圭吾作品の中でも特に人気の一冊。2025年に新装版（¥803）も発売。@kuu_booklover の紹介リールから登録",
+  "image": "media/books/book-13-mukashi.jpg",
+  "price": "¥682（文庫）",
+  "priceKindle": "",
+  "rating": null,
+  "ratingCount": null,
+  "genre": [
+   "小説",
+   "ミステリー"
+  ],
+  "priority": 13,
+  "buyUrl": "https://www.amazon.co.jp/dp/4062635070",
+  "status": "読みたい",
+  "summary": "幼い頃の記憶がない女性とその元恋人が、記憶の手がかりを求めて山中の不気味な家を訪れる。家に残された記録から、封印された過去が少しずつ明かされていくミステリー。",
+  "hasBunko": true
+ },
+ {
+  "id": "book-14",
+  "title": "魔法少女山田",
+  "author": "夜馬裕（原作：寺内康太郎・福井鶴）",
+  "url": "https://www.amazon.co.jp/dp/404330143X",
+  "image": "media/books/book-14-mahoshojo.jpg",
+  "price": 1870,
+  "priceKindle": null,
+  "rating": null,
+  "ratingCount": null,
+  "genre": "ホラー・モキュメンタリー",
+  "priority": 14,
+  "buyUrl": "https://www.amazon.co.jp/dp/404330143X",
+  "status": "読みたい",
+  "sns": "instagram",
+  "savedAt": "2026-12-05",
+  "tags": [
+   "小説",
+   "ホラー",
+   "モキュメンタリー"
+  ],
+  "memo": "テレビ東京のフェイクドキュメンタリー『TXQ FICTION』第3弾（2025年7月放送）の小説版。KADOKAWA、四六判（文庫ではない）、2026年10月発売。カバーを外すとトラウマ級のデザインになる仕掛けあり。本男（@bookman4646）の紹介リールから登録",
+  "summary": "「唄うと死ぬ歌」を遺して死んだ元教師・山田正一郎をめぐるフェイクドキュメンタリー小説。関係者への取材という形式で、山田の生涯と歌の謎に迫るホラー。",
+  "hasBunko": false
+ },
+ {
+  "id": "book-15",
+  "title": "夏と花火と私の死体",
+  "author": "乙一",
+  "url": "https://www.amazon.co.jp/dp/4087471985",
+  "image": "media/books/book-15-natsutohanabi.jpg",
+  "price": 638,
+  "priceKindle": 440,
+  "rating": null,
+  "ratingCount": null,
+  "genre": "ホラー・ミステリー",
+  "priority": 15,
+  "buyUrl": "https://www.amazon.co.jp/dp/4087471985",
+  "status": "読みたい",
+  "sns": "instagram",
+  "savedAt": "2026-12-05",
+  "tags": [
+   "小説",
+   "ホラー",
+   "乙一"
+  ],
+  "memo": "集英社文庫。9歳の主人公が殺され、死体の視点で物語が進む乙一のデビュー作。死体を隠す兄妹の暗黒の冒険。本男（@bookman4646）の紹介リールから登録",
+  "summary": "9歳の少女「わたし」は、夏休みの遊びの最中に殺されてしまう。死体となった少女の視点で、死体を隠そうとする兄妹の数日間を描く、乙一16歳のデビュー作。",
+  "hasBunko": true
+ },
+ {
+  "id": "book-16",
+  "title": "こちらあみ子",
+  "author": "今村夏子",
+  "url": "https://www.amazon.co.jp/dp/4480431829",
+  "image": "media/books/book-16-amiko.jpg",
+  "price": 726,
+  "priceKindle": 715,
+  "rating": null,
+  "ratingCount": null,
+  "genre": "純文学",
+  "priority": 16,
+  "buyUrl": "https://www.amazon.co.jp/dp/4480431829",
+  "status": "読みたい",
+  "sns": "instagram",
+  "savedAt": "2026-12-05",
+  "tags": [
+   "小説",
+   "今村夏子",
+   "太宰治賞"
+  ],
+  "memo": "ちくま文庫。悪人のいない物語で、純粋すぎる少女あみ子の正直さが家族を静かに壊していく。第26回太宰治賞受賞作。本男（@bookman4646）が「人生1位の小説」と紹介したリールから登録",
+  "summary": "純粋で正直すぎる少女あみ子と、その家族の物語。悪人は一人も登場しないのに、あみ子の無垢な言動が家族の形を静かに変えていく。第26回太宰治賞受賞作。",
+  "hasBunko": true
+ },
+ {
+  "id": "book-17",
+  "title": "朝が来る",
+  "author": "辻村深月",
+  "url": "https://www.amazon.co.jp/dp/4167991330",
+  "image": "media/books/book-17-asagakuru.jpg",
+  "price": 814,
+  "priceKindle": 763,
+  "rating": null,
+  "ratingCount": null,
+  "genre": "ヒューマンドラマ",
+  "priority": 17,
+  "buyUrl": "https://www.amazon.co.jp/dp/4167991330",
+  "status": "読みたい",
+  "sns": "instagram",
+  "savedAt": "2026-12-05",
+  "tags": [
+   "小説",
+   "辻村深月",
+   "本屋大賞"
+  ],
+  "memo": "文春文庫。不妊治療の末に養子を迎えた夫婦のもとへ、6年後に実の母から「息子を返して」と電話が来る。本屋大賞2016年5位。本男（@bookman4646）の「1,000円以下の推し小説」リールで本人がラスト2冊を指定して登録",
+  "summary": "不妊治療の末、特別養子縁組で男の子を迎えた夫婦。6年後、息子の実の母を名乗る女性から「子どもを返してほしい」と電話がかかってくる。産みの母と育ての母、二つの家族を描く物語。",
+  "hasBunko": true
+ },
+ {
+  "id": "book-18",
+  "title": "その可能性はすでに考えた",
+  "author": "井上真偽",
+  "url": "https://www.amazon.co.jp/dp/4062938537",
+  "image": "media/books/book-18-sonokanousei.jpg",
+  "price": 858,
+  "priceKindle": 858,
+  "rating": null,
+  "ratingCount": null,
+  "genre": "本格ミステリー",
+  "priority": 18,
+  "buyUrl": "https://www.amazon.co.jp/dp/4062938537",
+  "status": "読みたい",
+  "sns": "instagram",
+  "savedAt": "2026-12-05",
+  "tags": [
+   "小説",
+   "ミステリー",
+   "井上真偽"
+  ],
+  "memo": "講談社文庫。カルト教団の集団自殺から生き延びた少女は「首のない幼馴染に抱えられて逃げた」と主張する。その奇跡を論理で証明しようとする探偵の物語。本男（@bookman4646）の「1,000円以下の推し小説」リールで本人がラスト2冊を指定して登録",
+  "summary": "カルト教団の集団自殺から生還した少女は「首のない幼馴染に抱えられて逃げた」と証言した。その「奇跡」が真実だと証明するため、探偵が論理で挑む本格ミステリー。",
+  "hasBunko": true
+ },
+ {
+  "id": "book-19",
+  "title": "毒殺村 ―二〇世紀最大の「夫殺しカルト」―",
+  "author": "ホープ・リース（訳：広瀬恭子）",
+  "url": "https://www.amazon.co.jp/dp/430920953X",
+  "image": "media/books/book-19-dokusatsumura.jpg",
+  "price": 2640,
+  "priceKindle": null,
+  "rating": null,
+  "ratingCount": null,
+  "genre": "ノンフィクション",
+  "priority": 19,
+  "buyUrl": "https://www.amazon.co.jp/dp/430920953X",
+  "status": "読みたい",
+  "sns": "instagram",
+  "savedAt": "2026-12-05",
+  "tags": [
+   "ノンフィクション",
+   "実話",
+   "事件",
+   "ホープ・リース"
+  ],
+  "memo": "河出書房新社、単行本のみ（文庫なし）。原題 The Women Are Not Fine。本男（@bookman4646）の「実在したカルト村」リールから特定・登録。リールでは小説紹介の文脈だが実態は実話ノンフィクション",
+  "summary": "第1次世界大戦前後のハンガリーの寒村で、貧困と夫の暴力に追い詰められた妻たちが、蝿取り紙から煮出したヒ素で夫たちを次々に毒殺し、犠牲者は300人を超えた。綿密な調査で事件の実像に迫る実話ノンフィクション。",
+  "hasBunko": false
  }
 ]

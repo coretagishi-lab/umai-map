@@ -45,6 +45,8 @@ const book = {
     year: num(o.year),
     awards: arr(o.awards),
     summary: String(o.summary || ''),
+    // 文庫が出ているか（true の本は表紙に細い青フレーム。未記入は false 扱い）
+    hasBunko: o.hasBunko === true,
   }),
   // 読みたい順（priority が小さい順、未設定は最後）
   sort: (a, b) => (a.priority ?? Infinity) - (b.priority ?? Infinity),
@@ -57,22 +59,26 @@ const book = {
   // 読みたい棚は指でドラッグして並べ替えられる（並びはこの端末に保存し、JSONでふわに送り返す）
   reorder: '読みたい',
   filters: [{ key: 'genre', label: 'ジャンル', get: (x) => x.genre }],
+  // 「文庫のみ」ボタン：押すと文庫が出ている本だけにする（3つの棚すべてで効く）
+  quick: { label: '文庫のみ', test: (x) => x.hasBunko },
+  // 表紙につける印（文庫あり＝青フレーム）
+  coverCls: (x) => (x.hasBunko ? ' cover--bunko' : ''),
   text: (x) => [x.title, x.author, ...x.tags, x.memo, ...x.genre, ...x.awards, x.summary],
   sub: (x) => [x.author, x.price].filter(Boolean).join('・'),
   tile: (x) => `
-    <span class="tile__img tile__img--book">${coverImg(x)}</span>
+    <span class="tile__img tile__img--book${book.coverCls(x)}">${coverImg(x)}</span>
     <span class="tile__brand">${h(x.author)}</span>
     <span class="tile__title">${h(x.title)}</span>
     <span class="tile__price">${x.rating ? `★${x.rating}` : ''}${x.ratingCount ? `<small>（${x.ratingCount.toLocaleString()}）</small>` : ''}</span>`,
   row: (x) => `
-    <span class="lrow__thumb lrow__thumb--book">${coverImg(x)}</span>
+    <span class="lrow__thumb lrow__thumb--book${book.coverCls(x)}">${coverImg(x)}</span>
     <span class="lrow__text"><span class="lrow__title">${draftTag(x)}${h(x.title)}</span>
     <span class="lrow__sub">${h([x.author, x.genre.join('・')].filter(Boolean).join(' ／ '))}</span>
     <span class="lrow__sub">${x.rating ? `★${x.rating}` : ''}${x._rank ? `　読みたい順 ${x._rank}` : x.priority != null ? `　読みたい順 ${x.priority}` : ''}</span></span>`,
   detail: (x) => `
     ${x.image ? `<div class="wdetail__img"><img src="${h(x.image)}" alt="" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></div>` : ''}
     <div class="card__main">
-      <div class="card__tags">${draftTag(x)}<span class="tag">${h(x.status === '本棚' ? '本棚（読了）' : x.status === AWARD ? '受賞作品' : '読みたい')}</span>${x.genre.map((g) => `<span class="tag">${h(g)}</span>`).join('')}</div>
+      <div class="card__tags">${draftTag(x)}<span class="tag">${h(x.status === '本棚' ? '本棚（読了）' : x.status === AWARD ? '受賞作品' : '読みたい')}</span>${x.hasBunko ? '<span class="tag tag--bunko">文庫あり</span>' : ''}${x.genre.map((g) => `<span class="tag">${h(g)}</span>`).join('')}</div>
       ${x.author ? `<p class="wdetail__brand">${h(x.author)}</p>` : ''}
       <h2 class="card__name">${h(x.title)}</h2>
       ${x.awards.length ? `<ul class="awards">${x.awards.map((a) => `<li>🏆 ${h(a)}</li>`).join('')}</ul>` : ''}
@@ -189,7 +195,7 @@ export function mountListView(col, root, { initialId } = {}) {
       ${T.segment ? `<div class="seg" role="tablist">${T.segment.options.map(([v, l], i) => `<button type="button" role="tab" data-seg="${h(v)}" aria-selected="${i === 0}">${h(l)}</button>`).join('')}</div>` : ''}
       <div class="filters wfilters" hidden></div>
     </header>
-    <div class="wbar"><p class="wcount"></p><span class="wbar__btns">${T.reorder ? '<button type="button" class="link-btn wreorder">↕ 並べ替え</button>' : ''}${T.canToggle ? '<button type="button" class="link-btn wlayout">リスト表示</button>' : ''}</span></div>
+    <div class="wbar"><p class="wcount"></p><span class="wbar__btns">${T.quick ? `<button type="button" class="link-btn wquick" aria-pressed="false">${h(T.quick.label)}</button>` : ''}${T.reorder ? '<button type="button" class="link-btn wreorder">↕ 並べ替え</button>' : ''}${T.canToggle ? '<button type="button" class="link-btn wlayout">リスト表示</button>' : ''}</span></div>
     ${T.reorder ? '<div class="rbar" hidden></div>' : ''}
     <div class="${T.layout === 'grid' ? 'grid' : 'cards'}"></div>
     <div class="wdetail" hidden role="dialog" aria-modal="true">
@@ -208,6 +214,7 @@ export function mountListView(col, root, { initialId } = {}) {
   let query = '';
   let seg = T.segment ? T.segment.options[0][0] : null;
   const state = Object.fromEntries(T.filters.map((f) => [f.key, new Set()]));
+  let quickOn = false;
 
   const ready = (async () => {
     const parts = await Promise.all((col.files || []).map((f) => fetch(f, { cache: 'no-cache' }).then((r) => {
@@ -267,6 +274,11 @@ export function mountListView(col, root, { initialId } = {}) {
     buildFilters();
     render();
   }));
+  $('.wquick')?.addEventListener('click', (e) => {
+    quickOn = !quickOn;
+    e.currentTarget.setAttribute('aria-pressed', String(quickOn));
+    render();
+  });
   $('.wlayout')?.addEventListener('click', (e) => {
     layout = layout === 'grid' ? 'list' : 'grid';
     e.target.textContent = layout === 'grid' ? 'リスト表示' : '表紙表示';
@@ -281,6 +293,7 @@ export function mountListView(col, root, { initialId } = {}) {
   function filtered() {
     const words = toKey(query).split(/\s+/).filter(Boolean);
     const list = items.filter((x) => inSegment(x)
+      && (!quickOn || T.quick.test(x))
       && T.filters.every((f) => !state[f.key].size || f.get(x).some((v) => state[f.key].has(v)))
       && words.every((w) => x._key.includes(w)));
     if (T.sort) list.sort(T.sort);
@@ -434,7 +447,7 @@ export function mountListView(col, root, { initialId } = {}) {
       listEl.innerHTML = [...groups].map(([k, xs]) => `
         <section class="ygroup">
           <h3 class="ygroup__h">${h(T.shelf.label(k))}<small>${xs.length}冊</small></h3>
-          <div class="ygrid" style="--cols:${T.shelf.cols}">${xs.map((x) => `<div class="ytile" data-id="${h(x.id)}" role="button" tabindex="0" aria-label="${h(x.title)}">${coverImg(x)}</div>`).join('')}</div>
+          <div class="ygrid" style="--cols:${T.shelf.cols}">${xs.map((x) => `<div class="ytile${T.coverCls ? T.coverCls(x) : ''}" data-id="${h(x.id)}" role="button" tabindex="0" aria-label="${h(x.title)}">${coverImg(x)}</div>`).join('')}</div>
         </section>`).join('');
       return;
     }
@@ -442,7 +455,7 @@ export function mountListView(col, root, { initialId } = {}) {
     if (T.coverCols && layout === 'grid') {
       listEl.className = 'ygrid ygrid--page';
       listEl.style.setProperty('--cols', T.coverCols);
-      listEl.innerHTML = list.map((x) => `<div class="ytile${x.draft ? ' ytile--draft' : ''}" data-id="${h(x.id)}" role="button" tabindex="0" aria-label="${h(x.title)}">${coverImg(x)}</div>`).join('');
+      listEl.innerHTML = list.map((x) => `<div class="ytile${x.draft ? ' ytile--draft' : ''}${T.coverCls ? T.coverCls(x) : ''}" data-id="${h(x.id)}" role="button" tabindex="0" aria-label="${h(x.title)}">${coverImg(x)}</div>`).join('');
       return;
     }
     listEl.innerHTML = list.map((x) => {

@@ -527,3 +527,9 @@ body:has(.wdetail:not([hidden])) .add-btn { display: none; }
 .synopsis p { margin: 0; font-size: 14px; line-height: 1.7; }
 .hours--text p { margin: 0; font-size: 14px; line-height: 1.6; }
 .hours--text .hours__note { font-size: 12px; }
+/* 本：文庫が出ている本の表紙に細い青フレーム（画像の上に重ねる）。「文庫のみ」ボタン */
+:root { --bunko: #2f6fde; }
+.cover--bunko::after { content: ""; position: absolute; inset: 0; border: 1.5px solid var(--bunko); border-radius: inherit; pointer-events: none; z-index: 1; }
+.tile__img--book.cover--bunko, .lrow__thumb--book.cover--bunko { position: relative; }
+.wquick[aria-pressed="true"] { background: var(--bunko); color: #fff; font-weight: 700; }
+.tag--bunko { background: color-mix(in srgb, var(--bunko) 12%, white); color: var(--bunko); font-weight: 700; }
