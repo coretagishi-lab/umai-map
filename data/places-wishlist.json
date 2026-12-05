@@ -4351,5 +4351,111 @@
   ],
   "image": null,
   "thumbnail": null
+ },
+ {
+  "name": "鳩ノ巣渓谷",
+  "address": "東京都西多摩郡奥多摩町棚澤〜白丸エリア",
+  "lat": 35.81494,
+  "lng": 139.12871,
+  "area": "東京・奥多摩",
+  "category": "other",
+  "hours": {
+   "備考": "営業時間の概念なし（渓谷散策・遊歩道）",
+   "確認日": "2026-12-04"
+  },
+  "instagram_url": "https://www.instagram.com/reel/DdjIciov8vD/",
+  "author": "mii_solotravel",
+  "source": "places-to-go",
+  "savedAt": "2026-12-04",
+  "sns": "instagram",
+  "tags": [
+   "渓谷",
+   "散策"
+  ],
+  "image": null,
+  "thumbnail": null
+ },
+ {
+  "name": "だしまき玉子専門店 卵道",
+  "address": "東京都西多摩郡奥多摩町小丹波549",
+  "lat": 35.81601,
+  "lng": 139.15068,
+  "area": "東京・奥多摩",
+  "category": "food",
+  "hours": {
+   "月": "11:00〜15:00頃",
+   "水": "11:00〜15:00頃",
+   "木": "11:00〜15:00頃",
+   "金": "11:00〜15:00頃",
+   "土": "11:00〜15:00頃",
+   "日": "11:00〜15:00頃",
+   "火": "定休日",
+   "確認日": "2026-12-04"
+  },
+  "phone": "0428-85-8337",
+  "instagram_url": "https://www.instagram.com/reel/DdjIciov8vD/",
+  "author": "mii_solotravel",
+  "source": "places-to-go",
+  "savedAt": "2026-12-04",
+  "sns": "instagram",
+  "tags": [
+   "だし巻き玉子"
+  ],
+  "image": null,
+  "thumbnail": null
+ },
+ {
+  "name": "CAFE 雫",
+  "address": "東京都青梅市沢井2-748",
+  "lat": 35.8055,
+  "lng": 139.19302,
+  "area": "東京・青梅",
+  "category": "food",
+  "hours": {
+   "火": "10:30〜16:30（L.O.16:00）",
+   "水": "10:30〜16:30（L.O.16:00）",
+   "木": "10:30〜16:30（L.O.16:00）",
+   "金": "10:30〜16:30（L.O.16:00）",
+   "土": "10:30〜16:30（L.O.16:00）",
+   "日": "10:30〜16:30（L.O.16:00）",
+   "月": "定休日",
+   "備考": "冬季は11:00〜16:00。月曜が祝日の場合は翌火曜休み",
+   "確認日": "2026-12-04"
+  },
+  "phone": "0428-78-9523",
+  "instagram_url": "https://www.instagram.com/reel/DdjIciov8vD/",
+  "author": "mii_solotravel",
+  "source": "places-to-go",
+  "savedAt": "2026-12-04",
+  "sns": "instagram",
+  "tags": [
+   "カフェ",
+   "日本酒"
+  ],
+  "image": null,
+  "thumbnail": null
+ },
+ {
+  "name": "清流ガーデン 澤乃井園",
+  "address": "東京都青梅市沢井2丁目",
+  "lat": 35.8055,
+  "lng": 139.19302,
+  "area": "東京・青梅",
+  "category": "other",
+  "hours": {
+   "備考": "営業時間の概念なし（庭園）",
+   "確認日": "2026-12-04"
+  },
+  "instagram_url": "https://www.instagram.com/reel/DdjIciov8vD/",
+  "author": "mii_solotravel",
+  "source": "places-to-go",
+  "savedAt": "2026-12-04",
+  "sns": "instagram",
+  "tags": [
+   "庭園",
+   "日本酒"
+  ],
+  "image": null,
+  "thumbnail": null
  }
 ]

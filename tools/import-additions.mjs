@@ -17,7 +17,10 @@ const dst = 'data/places-wishlist.json';
 
 const col = read('data/collections.json').collections.find((c) => c.type === 'place');
 const urlKey = (u) => String(u || '').replace(/[?#].*$/, '').replace(/\/+$/, '').replace('/reels/', '/reel/');
-const have = new Set(col.files.flatMap((f) => read(f)).map((p) => urlKey(p.instagram_url || p.instagramUrl)).filter(Boolean));
+// 同じ投稿で複数の店を紹介していることがあるので、「投稿URL＋店名」で同じ店かどうかを見る
+const nameKey = (n) => String(n || '').normalize('NFKC').replace(/\s+/g, '').toLowerCase();
+const placeKey = (p) => { const u = urlKey(p.instagram_url || p.instagramUrl); return u ? `${u}|${nameKey(p.name)}` : ''; };
+const have = new Set(col.files.flatMap((f) => read(f)).map(placeKey).filter(Boolean));
 const code = (u) => (String(u).match(/instagram\.com\/(?:reels?|p)\/([^/?#]+)/) || [])[1] || '';
 
 const list = JSON.parse(fs.readFileSync(src, 'utf8'));
@@ -26,7 +29,7 @@ for (const raw of list) {
   if (only.length && !only.includes(raw.name)) continue;
   const p = { ...raw };
   const name = p.name || '（名前なし）';
-  if (have.has(urlKey(p.instagram_url))) { skipped.push(name); continue; }
+  if (have.has(placeKey(p))) { skipped.push(name); continue; }
   const why = [];
   if (!p.name) why.push('店名がない');
   if (typeof p.lat !== 'number' || typeof p.lng !== 'number' || p.lat < 20 || p.lat > 46 || p.lng < 122 || p.lng > 154) why.push('座標がない・日本の範囲外');
@@ -39,7 +42,7 @@ for (const raw of list) {
   if (!p.hours || !Object.keys(p.hours).length) p.hours = {};
   if (!p.source) p.source = 'places-to-go';
   added.push(p);
-  have.add(urlKey(p.instagram_url));
+  have.add(placeKey(p));
   if (!fs.existsSync(path.join(root, 'data/thumbs', `${code(p.instagram_url)}.jpg`))) noThumb.push(`${name}（${code(p.instagram_url)}.jpg）`);
 }
 if (added.length && !dry) {
