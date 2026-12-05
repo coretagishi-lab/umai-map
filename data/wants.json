@@ -454,5 +454,103 @@
    "物",
    "ゲーム"
   ]
+ },
+ {
+  "id": "want-20",
+  "title": "VIPEK V50 伸縮式クローゼットラック",
+  "url": "https://www.instagram.com/reel/DgfAjQ1SX76/",
+  "sns": "instagram",
+  "savedAt": "2026-12-04",
+  "tags": [
+   "収納",
+   "家具"
+  ],
+  "memo": "壁一面がクローゼットになる伸縮式ラック。型番は動画の構造からの同定で未確定",
+  "status": "ほしい",
+  "image": "",
+  "price": "$199.99",
+  "priceJpy": null,
+  "buyUrl": "https://www.vipek.com/products/vipek-v50-basic-expandable-clothes-rack",
+  "color": "ブラック",
+  "use": "衣類収納",
+  "brand": "VIPEK",
+  "genre": [
+   "物",
+   "収納"
+  ]
+ },
+ {
+  "id": "want-21",
+  "title": "PuttOut Air Break MAX（エアブレイクマックス）",
+  "url": "https://www.instagram.com/reel/DdTYWxpzZ5n/",
+  "sns": "instagram",
+  "savedAt": "2026-12-04",
+  "tags": [
+   "ゴルフ",
+   "練習器具"
+  ],
+  "memo": "エアポンプで傾斜を変えられる可変式パッティングマット。自動返球・グリーン読みアプリ付き",
+  "status": "ほしい",
+  "image": "",
+  "price": "¥129,800",
+  "priceJpy": 129800,
+  "buyUrl": "https://puttout.golf/products/airbreak-max",
+  "color": "",
+  "use": "ゴルフ練習",
+  "brand": "PuttOut",
+  "genre": [
+   "物",
+   "スポーツ"
+  ]
+ },
+ {
+  "id": "want-22",
+  "title": "Izestee（アイゼスティー）卓上エアロポニック栽培機",
+  "url": "https://youtube.com/shorts/oA6nRq7iD7Q",
+  "sns": "youtube",
+  "savedAt": "2026-12-05",
+  "tags": [
+   "植物",
+   "ガジェット",
+   "栽培"
+  ],
+  "memo": "土も鉢も使わず、透明キューブの中で根を空中に浮かせて超音波ミストで育てるデスクトップ型エアロポニック栽培機。根の成長が丸見え。フルスペクトルLEDライト・加温（最大45℃）・ミスト3段階。日本ではMakuakeで「izestee リトルフォレスト」として¥19,990、Kickstarterでは1セット$150（配送2026年3月予定）",
+  "status": "ほしい",
+  "image": "",
+  "price": "¥19,990（Makuake）",
+  "priceJpy": 19990,
+  "buyUrl": "https://www.makuake.com/project/izestee/",
+  "color": "",
+  "use": "観葉植物の栽培・観察",
+  "brand": "Izestee",
+  "genre": [
+   "物",
+   "ガジェット"
+  ]
+ },
+ {
+  "id": "want-23",
+  "title": "BLANC101（ブラン101）シミ・汚れクリーナー",
+  "url": "https://www.instagram.com/reel/DghcXYjBZ7N/",
+  "sns": "instagram",
+  "savedAt": "2026-12-05",
+  "tags": [
+   "日用品",
+   "洗濯",
+   "シミ抜き"
+  ],
+  "memo": "韓国の洗濯ブランドBLANC101のシミ抜きスプレー。シュッシュしてそのまま洗濯するだけ。食べこぼし・襟元・袖口の汚れ向けで、白物の色を落とさずシミだけ落とす。天然素材で赤ちゃんの服にも使える。楽天市場（dibambi）で販売、スーパーセール時は割引あり",
+  "status": "ほしい",
+  "image": "",
+  "price": "¥2,900（楽天・通常価格、セール時¥1,500）",
+  "priceJpy": 2900,
+  "buyUrl": "https://search.rakuten.co.jp/search/mall/blanc101+%E3%82%B7%E3%83%9F/",
+  "color": "",
+  "use": "衣類のシミ抜き",
+  "brand": "BLANC101",
+  "genre": [
+   "物",
+   "日用品"
+  ]
  }
 ]
