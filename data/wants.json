@@ -639,5 +639,61 @@
   "price": "¥3,740（税込）",
   "priceJpy": 3740,
   "buyUrl": "https://genshoten.com"
+ },
+ {
+  "id": "want-28",
+  "title": "KTC MegPad A25Q5（メガパット）",
+  "url": "https://www.instagram.com/reel/DejRedUJgzw/",
+  "sns": "instagram",
+  "savedAt": "2026-12-08",
+  "tags": [
+   "ガジェット",
+   "ポータブルモニター",
+   "スマートモニター",
+   "キャンプ"
+  ],
+  "memo": "24.5型のポータブルスマートモニター。Android 14（Google EDLA認証）搭載で単体でYouTube・Netflix等が動く。1920×1080 IPS・10点マルチタッチ・輝度400cd/m²、Snapdragon SM6115＋8GB/128GB。5000mAhバッテリーで6〜8時間駆動、ハンドル付き、縦横置き・VESA対応。カメラ内蔵でビデオ会議可、USB Type-CでPCのサブモニターにもなる。元リールはPR投稿（5%OFFクーポン付き）",
+  "status": "気になる",
+  "image": "",
+  "price": "定価¥72,980（税込）／価格.com最安¥62,980",
+  "priceJpy": 72980,
+  "buyUrl": "https://jp.ktcplay.com/"
+ },
+ {
+  "id": "want-29",
+  "title": "TENGAサウナハット",
+  "url": "https://www.instagram.com/reel/DgUjpg6TF_w/",
+  "sns": "instagram",
+  "savedAt": "2026-12-08",
+  "tags": [
+   "サウナ",
+   "サウナハット",
+   "TENGA"
+  ],
+  "memo": "TENGAが2026年11月26日（いい風呂の日）に発売した自立型サウナハット。脱いで置くと立つ。ポリエステル100%メッシュ、レッドのみ、高さ約25cm・横幅約37cm。深めのつば、キーポケット付き、枕・ボディスポンジ兼用、洗濯可。販売はTENGA STORE TOKYO（阪急メンズ東京6F）、TENGA LAND（ハラカド）、公式オンライン、ZOZOTOWN",
+  "status": "気になる",
+  "image": "",
+  "price": "¥4,400（税込）",
+  "priceJpy": 4400,
+  "buyUrl": "https://www.tenga.co.jp/topics/20137/"
+ },
+ {
+  "id": "want-30",
+  "title": "TOTONOW アニマルサウナハット",
+  "url": "https://www.instagram.com/p/DeySECcz-05/",
+  "sns": "instagram",
+  "savedAt": "2026-12-08",
+  "tags": [
+   "サウナ",
+   "サウナハット",
+   "TOTONOW",
+   "アニマル柄"
+  ],
+  "memo": "TOTONOWのAnimal Fur Sauna Hat。ふわふわの無地（ブラック/ダークグレー、合掌ロゴ刺繍）とアニマル柄ファーのリバーシブル。厚手で深め・大きめ（頭周り62cm・高さ25cm）、ポリエステル。公式オンラインは即完売の人気で転売も出ている。元投稿は表参道samomoの入荷案内",
+  "status": "気になる",
+  "image": "",
+  "price": "¥4,900（税込）",
+  "priceJpy": 4900,
+  "buyUrl": "https://totonow.stores.jp/"
  }
 ]
