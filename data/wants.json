@@ -619,7 +619,8 @@
   "image": "",
   "price": "¥14,500（税込）",
   "priceJpy": 14500,
-  "buyUrl": ""
+  "buyUrl": "",
+  "genre": "物"
  },
  {
   "id": "want-27",
@@ -638,7 +639,8 @@
   "image": "",
   "price": "¥3,740（税込）",
   "priceJpy": 3740,
-  "buyUrl": "https://genshoten.com"
+  "buyUrl": "https://genshoten.com",
+  "genre": "物"
  },
  {
   "id": "want-28",
@@ -657,7 +659,8 @@
   "image": "",
   "price": "定価¥72,980（税込）／価格.com最安¥62,980",
   "priceJpy": 72980,
-  "buyUrl": "https://jp.ktcplay.com/"
+  "buyUrl": "https://jp.ktcplay.com/",
+  "genre": "物"
  },
  {
   "id": "want-29",
@@ -675,7 +678,8 @@
   "image": "",
   "price": "¥4,400（税込）",
   "priceJpy": 4400,
-  "buyUrl": "https://www.tenga.co.jp/topics/20137/"
+  "buyUrl": "https://www.tenga.co.jp/topics/20137/",
+  "genre": "物"
  },
  {
   "id": "want-30",
@@ -694,6 +698,70 @@
   "image": "",
   "price": "¥4,900（税込）",
   "priceJpy": 4900,
-  "buyUrl": "https://totonow.stores.jp/"
+  "buyUrl": "https://totonow.stores.jp/",
+  "genre": "物"
+ },
+ {
+  "id": "want-31",
+  "title": "イージーソーダ EZSODA02",
+  "url": "https://www.instagram.com/reel/DguKKb-Ty2c/",
+  "sns": "instagram",
+  "savedAt": "2026-12-10",
+  "tags": [
+   "炭酸水",
+   "炭酸メーカー",
+   "キッチン",
+   "ガジェット",
+   "Makuake"
+  ],
+  "memo": "ガスシリンダー・電源不要の化学反応式炭酸水メーカー。ペットボトル2本の間に付けるアルミ削り出しのふた（直径38mm・高さ24mm・33g、日本製）で、クエン酸+重曹のCO2を冷水に溶かす。ランニングコストはメーカー試算で450〜500mlあたり約13円。材料とペットボトルは別途必要",
+  "status": "気になる",
+  "image": "",
+  "price": "¥10,428（税込）",
+  "priceJpy": 10428,
+  "buyUrl": "https://item.rakuten.co.jp/makuake-store/mka21555",
+  "genre": "物"
+ },
+ {
+  "id": "want-32",
+  "title": "プロテインディスペンサー DP-M2（Miaomada）",
+  "url": "https://www.instagram.com/reel/DguL_3BTIqf/",
+  "sns": "instagram",
+  "savedAt": "2026-12-10",
+  "tags": [
+   "プロテイン",
+   "ディスペンサー",
+   "筋トレ",
+   "キッチン",
+   "ガジェット"
+  ],
+  "memo": "プロテイン1kgを入れてレバーで約10gずつ出せるディスペンサー。スプーン不要で手が汚れない。1回分は粉の種類で10〜14gとブレる。公式¥22,800、Amazon¥15,800",
+  "status": "気になる",
+  "image": "",
+  "price": "¥15,800（Amazon）／公式¥22,800",
+  "priceJpy": 15800,
+  "buyUrl": "https://item.rakuten.co.jp/miaomada/dp-m2/",
+  "genre": "物"
+ },
+ {
+  "id": "want-33",
+  "title": "ボードゲーム『ギフテッド大富豪』（Rulemaker）",
+  "url": "https://www.instagram.com/reel/Dd8xUOqR-g6/",
+  "sns": "instagram",
+  "savedAt": "2026-12-10",
+  "tags": [
+   "ボードゲーム",
+   "カードゲーム",
+   "大富豪",
+   "パーティー",
+   "Rulemaker"
+  ],
+  "memo": "大富豪に「才能（ギフテッド）」の編成・育成要素を足したボードゲーム。才能は140種類以上、最大2段階まで覚醒。3返し・7渡し・8切りに加え4ムーブ・6シャッフル・12サルベージ等の独自能力あり。手札の並び順が固定で、場のカードを回収して手札を作る仕組み。2〜5人・20〜50分。2026年10月発売、12月下旬に再販予約あり",
+  "status": "気になる",
+  "image": "",
+  "price": "¥3,300（税込）",
+  "priceJpy": 3300,
+  "buyUrl": "",
+  "genre": "物"
  }
 ]
