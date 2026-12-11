@@ -1,712 +1,717 @@
 [
  {
+  "brand": "CASIO",
+  "buyUrl": "https://www.casio.com/jp/watches/casio/product.SAN-100H-1B/",
+  "color": "ブラック",
+  "genre": [
+   "物",
+   "サウナ用品"
+  ],
   "id": "casio-san-100h-1b",
-  "title": "CASIO サ時計 SAN-100H-1BJR",
-  "url": "",
-  "sns": "instagram",
+  "image": "https://www.casio.com/content/dam/casio/product-info/locales/jp/ja/timepiece/product/watch/S/sa/san/san-100h-1b/assets/SAN-100H-1B.png",
+  "memo": "サウナモード（12分計）搭載。オレンジ×白文字盤もあり",
+  "price": "¥16,500",
+  "priceJpy": 16500,
   "savedAt": "2026-11-12",
+  "sns": "instagram",
+  "status": "気になる",
   "tags": [
    "サウナ",
    "時計"
   ],
-  "memo": "サウナモード（12分計）搭載。オレンジ×白文字盤もあり",
-  "status": "気になる",
-  "image": "https://www.casio.com/content/dam/casio/product-info/locales/jp/ja/timepiece/product/watch/S/sa/san/san-100h-1b/assets/SAN-100H-1B.png",
-  "price": "¥16,500",
-  "priceJpy": 16500,
-  "buyUrl": "https://www.casio.com/jp/watches/casio/product.SAN-100H-1B/",
-  "color": "ブラック",
-  "use": "サウナ用",
-  "brand": "CASIO",
-  "genre": [
-   "物",
-   "サウナ用品"
-  ]
+  "title": "CASIO サ時計 SAN-100H-1BJR",
+  "url": "",
+  "use": "サウナ用"
  },
  {
+  "brand": "MINICAS HK",
+  "buyUrl": "https://minicashk.com/products/card-tag",
+  "color": "霧黒（マットブラック）",
+  "genre": [
+   "物",
+   "カード用品"
+  ],
   "id": "minicas-card-tag",
-  "title": "CARD-TAG（Topps F1カード用吊りケース）",
-  "url": "",
-  "sns": "web",
+  "image": "https://cdn.shopify.com/s/files/1/0798/3546/3998/files/M12-BK-FS_R01_123084f2-4d4f-487f-9461-f82e30d75a07.jpg?v=1793085669",
+  "memo": "カード本体は含まない。日本への発送は香港店のみ",
+  "price": "HK$149（約¥3,100）",
+  "priceJpy": 3100,
   "savedAt": "2026-11-14",
+  "sns": "web",
+  "status": "気になる",
   "tags": [
    "カード",
    "ケース"
   ],
-  "memo": "カード本体は含まない。日本への発送は香港店のみ",
-  "status": "気になる",
-  "image": "https://cdn.shopify.com/s/files/1/0798/3546/3998/files/M12-BK-FS_R01_123084f2-4d4f-487f-9461-f82e30d75a07.jpg?v=1793085669",
-  "price": "HK$149（約¥3,100）",
-  "priceJpy": 3100,
-  "buyUrl": "https://minicashk.com/products/card-tag",
-  "color": "霧黒（マットブラック）",
-  "use": "カードの展示・持ち歩き",
-  "brand": "MINICAS HK",
-  "genre": [
-   "物",
-   "カード用品"
-  ]
+  "title": "CARD-TAG（Topps F1カード用吊りケース）",
+  "url": "",
+  "use": "カードの展示・持ち歩き"
  },
  {
+  "brand": "HORI",
+  "buyUrl": "https://horistore.com/shop/g/gNSX-190/",
+  "color": "赤",
+  "genre": [
+   "物",
+   "バッグ（ゲーム用品）"
+  ],
   "id": "hori-nsx-190",
-  "title": "HORI ショルダーポーチ for Nintendo Switch 2 Pixel 赤（NSX-190）",
-  "url": "https://www.instagram.com/reel/DfxeCbKismm/",
-  "sns": "instagram",
+  "image": "https://image.biccamera.com/img/00000015382684_A01.jpg?sr.dw=600&sr.dh=600&sr.mat=1",
+  "memo": "リールのモンスターボールクリップは投稿者の私物（付属なし）。緑もあり",
+  "price": "¥4,980",
+  "priceJpy": 4980,
   "savedAt": "2026-11-16",
+  "sns": "instagram",
+  "status": "気になる",
   "tags": [
    "Switch 2",
    "ポーチ"
   ],
-  "memo": "リールのモンスターボールクリップは投稿者の私物（付属なし）。緑もあり",
-  "status": "気になる",
-  "image": "https://image.biccamera.com/img/00000015382684_A01.jpg?sr.dw=600&sr.dh=600&sr.mat=1",
-  "price": "¥4,980",
-  "priceJpy": 4980,
-  "buyUrl": "https://horistore.com/shop/g/gNSX-190/",
-  "color": "赤",
-  "use": "ゲーム機の持ち運び",
-  "brand": "HORI",
-  "genre": [
-   "物",
-   "バッグ（ゲーム用品）"
-  ]
+  "title": "HORI ショルダーポーチ for Nintendo Switch 2 Pixel 赤（NSX-190）",
+  "url": "https://www.instagram.com/reel/DfxeCbKismm/",
+  "use": "ゲーム機の持ち運び"
  },
  {
+  "brand": "SAUNA NOVA",
+  "buyUrl": "https://saunanova.shop/products/vaceous-sauna-hat-pro-shisyu",
+  "color": "ブラック",
+  "genre": [
+   "物",
+   "サウナ用品"
+  ],
   "id": "saunanova-vaceous-pro-shisyu",
-  "title": "SAUNA NOVA Vaceous Sauna Hat PRO 刺繍（名入れ）モデル",
-  "url": "https://www.instagram.com/p/DfqWxI7sX1d/",
-  "sns": "instagram",
+  "image": "https://cdn.shopify.com/s/files/1/0689/7077/4763/files/sauna-hat-pro-sishyu-img-1_1.jpg?v=1776157054",
+  "memo": "他に3色あり。刺繍品は注文から約10営業日",
+  "price": "¥16,000",
+  "priceJpy": 16000,
   "savedAt": "2026-11-18",
+  "sns": "instagram",
+  "status": "気になる",
   "tags": [
    "サウナ",
    "サウナハット"
   ],
-  "memo": "他に3色あり。刺繍品は注文から約10営業日",
-  "status": "気になる",
-  "image": "https://cdn.shopify.com/s/files/1/0689/7077/4763/files/sauna-hat-pro-sishyu-img-1_1.jpg?v=1776157054",
-  "price": "¥16,000",
-  "priceJpy": 16000,
-  "buyUrl": "https://saunanova.shop/products/vaceous-sauna-hat-pro-shisyu",
-  "color": "ブラック",
-  "use": "サウナ用",
-  "brand": "SAUNA NOVA",
-  "genre": [
-   "物",
-   "サウナ用品"
-  ]
+  "title": "SAUNA NOVA Vaceous Sauna Hat PRO 刺繍（名入れ）モデル",
+  "url": "https://www.instagram.com/p/DfqWxI7sX1d/",
+  "use": "サウナ用"
  },
  {
+  "brand": "BARBELL BAG",
+  "buyUrl": "https://thebarbellbag.com/products/barbell-bag-v2",
+  "color": "",
+  "genre": [
+   "物",
+   "ジム用品"
+  ],
   "id": "barbell-bag-v2",
-  "title": "BARBELL BAG V2",
-  "url": "https://www.instagram.com/reel/DgNHknpJC-4/",
-  "sns": "instagram",
+  "image": "https://cdn.shopify.com/s/files/1/0782/3838/4164/files/4_41dbabe1-3204-4b67-9648-7905e7be854e.png?v=1790676248",
+  "memo": "公式はソールドアウト中",
+  "price": "AU$135",
+  "priceJpy": null,
   "savedAt": "2026-11-27",
+  "sns": "instagram",
+  "status": "気になる",
   "tags": [
    "ジム",
    "バッグ"
   ],
-  "memo": "公式はソールドアウト中",
-  "status": "気になる",
-  "image": "https://cdn.shopify.com/s/files/1/0782/3838/4164/files/4_41dbabe1-3204-4b67-9648-7905e7be854e.png?v=1790676248",
-  "price": "AU$135",
-  "priceJpy": null,
-  "buyUrl": "https://thebarbellbag.com/products/barbell-bag-v2",
-  "color": "",
-  "use": "ジム・遠征用",
-  "brand": "BARBELL BAG",
-  "genre": [
-   "物",
-   "ジム用品"
-  ]
+  "title": "BARBELL BAG V2",
+  "url": "https://www.instagram.com/reel/DgNHknpJC-4/",
+  "use": "ジム・遠征用"
  },
  {
+  "brand": "coz;",
+  "buyUrl": "https://cozsemicolon.base.shop/items/163659088",
+  "color": "バンド色オレンジ（リールで使用）",
+  "genre": [
+   "物",
+   "文房具"
+  ],
   "id": "coz-book-cover-crear",
-  "title": "coz; ブックカバー CREAR",
-  "url": "https://www.instagram.com/reel/DgJ5e8LhcAw/",
-  "sns": "instagram",
+  "image": "https://baseec-img-mng.akamaized.net/images/item/origin/6d3d712d344514d89a06832cbe3b098c.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
+  "memo": "全色SOLD OUT（＋送料¥300）",
+  "price": "¥3,800",
+  "priceJpy": 3800,
   "savedAt": "2026-11-27",
+  "sns": "instagram",
+  "status": "気になる",
   "tags": [
    "ブックカバー",
    "文房具"
   ],
-  "memo": "全色SOLD OUT（＋送料¥300）",
-  "status": "気になる",
-  "image": "https://baseec-img-mng.akamaized.net/images/item/origin/6d3d712d344514d89a06832cbe3b098c.jpg?imformat=generic&q=90&im=Resize,width=1200,type=normal",
-  "price": "¥3,800",
-  "priceJpy": 3800,
-  "buyUrl": "https://cozsemicolon.base.shop/items/163659088",
-  "color": "バンド色オレンジ（リールで使用）",
-  "use": "読書用",
-  "brand": "coz;",
-  "genre": [
-   "物",
-   "文房具"
-  ]
+  "title": "coz; ブックカバー CREAR",
+  "url": "https://www.instagram.com/reel/DgJ5e8LhcAw/",
+  "use": "読書用"
  },
  {
+  "brand": "BREEDEN",
+  "buyUrl": "https://www.amazon.co.jp/dp/B0DMZN9TDS",
+  "color": "ブラック／ホワイト",
+  "genre": [
+   "物",
+   "日用品・トラベル"
+  ],
   "id": "breeden-skin-bottle-9in1",
-  "title": "BREEDEN スキンボトル トラベルボトル 9in1",
-  "url": "https://www.instagram.com/p/DWknn-0AGL7/",
-  "sns": "instagram",
+  "image": "https://bottlelab1.cafe24.com/HOMEPAGE/RECOMMEND/skin-white-02.jpg",
+  "memo": "",
+  "price": "¥6,780",
+  "priceJpy": 6780,
   "savedAt": "2026-11-28",
+  "sns": "instagram",
+  "status": "気になる",
   "tags": [
    "トラベル",
    "スキンケア"
   ],
-  "memo": "",
-  "status": "気になる",
-  "image": "https://bottlelab1.cafe24.com/HOMEPAGE/RECOMMEND/skin-white-02.jpg",
-  "price": "¥6,780",
-  "priceJpy": 6780,
-  "buyUrl": "https://www.amazon.co.jp/dp/B0DMZN9TDS",
-  "color": "ブラック／ホワイト",
-  "use": "旅行・携帯用",
-  "brand": "BREEDEN",
-  "genre": [
-   "物",
-   "日用品・トラベル"
-  ]
+  "title": "BREEDEN スキンボトル トラベルボトル 9in1",
+  "url": "https://www.instagram.com/p/DWknn-0AGL7/",
+  "use": "旅行・携帯用"
  },
  {
+  "brand": "Karaku",
+  "buyUrl": "https://karakubuy.com/products/krk-gz-ss2022077",
+  "color": "インディゴブルー",
+  "genre": [
+   "服",
+   "ジャケット"
+  ],
   "id": "karaku-swedish-army-mc-jacket",
-  "title": "Karaku 13ozデニム スウェーデン軍モーターサイクルジャケット",
-  "url": "https://www.instagram.com/p/DfQ-5ETExWf/",
-  "sns": "instagram",
+  "image": "https://cdn.shopify.com/s/files/1/0054/1858/2051/files/KRK-GZ-SS2022077-01.jpg?v=1755684445",
+  "memo": "2026-11-30 本人判断で見送り。爪金具が緩いというレビュー複数あり",
+  "price": "¥25,980",
+  "priceJpy": 25980,
   "savedAt": "2026-11-30",
+  "sns": "instagram",
+  "status": "見送り",
   "tags": [
    "デニム",
    "ミリタリー"
   ],
-  "memo": "2026-11-30 本人判断で見送り。爪金具が緩いというレビュー複数あり",
-  "status": "見送り",
-  "image": "https://cdn.shopify.com/s/files/1/0054/1858/2051/files/KRK-GZ-SS2022077-01.jpg?v=1755684445",
-  "price": "¥25,980",
-  "priceJpy": 25980,
-  "buyUrl": "https://karakubuy.com/products/krk-gz-ss2022077",
-  "color": "インディゴブルー",
-  "use": "普段着",
-  "brand": "Karaku",
+  "title": "Karaku 13ozデニム スウェーデン軍モーターサイクルジャケット",
+  "url": "https://www.instagram.com/p/DfQ-5ETExWf/",
+  "use": "普段着"
+ },
+ {
+  "brand": "Shellrus",
+  "buyUrl": "https://shellrus.com/collections/ink-case",
+  "color": "",
+  "genre": [
+   "物",
+   "ガジェット"
+  ],
+  "id": "shellrus-emo-tag",
+  "image": "https://cdn.shopify.com/s/files/1/0509/6865/8069/files/851.png?v=1787305144",
+  "memo": "国内同等品：XYZA「6色E Inkスマートキーホルダー」¥3,500（Amazon https://www.amazon.co.jp/dp/B0HSXHL3PM/ ）",
+  "price": "約$29",
+  "priceJpy": null,
+  "savedAt": "2026-11-30",
+  "sns": "instagram",
+  "status": "気になる",
+  "tags": [
+   "電子ペーパー",
+   "NFC"
+  ],
+  "title": "Shellrus emo tag（NFC電子ペーパーキーホルダー）",
+  "url": "https://www.instagram.com/reel/Df-CQXOvmsI/",
+  "use": "キーホルダー"
+ },
+ {
+  "brand": "ENILINX",
+  "buyUrl": "https://www.kickstarter.com/projects/enilinx/ticket-refresh-it-new-clip-it-on-carry-your-moment",
+  "color": "",
+  "genre": [
+   "物",
+   "ガジェット"
+  ],
+  "id": "enilinx-ticket",
+  "image": "https://i.kickstarter.com/assets/054/533/635/d8149bed5d07bd58040465ab2e4df6e3_original.png?fit=scale-down&origin=ugc&q=100&v=1784817885&width=680&sig=rW%2FbLNfByNDhQv%2F7iPpAr%2B%2FPUg2MzzXSmkHccwHLAsU%3D",
+  "memo": "Kickstarter中（現名はTICKEY）。標準版$49.90、出荷は2026年11〜12月予定",
+  "price": "US$49.90",
+  "priceJpy": null,
+  "savedAt": "2026-11-30",
+  "sns": "instagram",
+  "status": "気になる",
+  "tags": [
+   "電子ペーパー",
+   "NFC"
+  ],
+  "title": "ENILINX TICKET!（チケット型カラー電子ペーパー）",
+  "url": "https://www.instagram.com/reel/Dc8ly2uROid/",
+  "use": "キーホルダー・卓上表示"
+ },
+ {
+  "brand": "LURAKU",
+  "buyUrl": "https://zozo.jp/shop/leadproject/goods/111104273/",
+  "color": "",
   "genre": [
    "服",
    "ジャケット"
-  ]
- },
- {
-  "id": "shellrus-emo-tag",
-  "title": "Shellrus emo tag（NFC電子ペーパーキーホルダー）",
-  "url": "https://www.instagram.com/reel/Df-CQXOvmsI/",
-  "sns": "instagram",
-  "savedAt": "2026-11-30",
-  "tags": [
-   "電子ペーパー",
-   "NFC"
   ],
-  "memo": "国内同等品：XYZA「6色E Inkスマートキーホルダー」¥3,500（Amazon https://www.amazon.co.jp/dp/B0HSXHL3PM/ ）",
-  "status": "気になる",
-  "image": "https://cdn.shopify.com/s/files/1/0509/6865/8069/files/851.png?v=1787305144",
-  "price": "約$29",
-  "priceJpy": null,
-  "buyUrl": "https://shellrus.com/collections/ink-case",
-  "color": "",
-  "use": "キーホルダー",
-  "brand": "Shellrus",
-  "genre": [
-   "物",
-   "ガジェット"
-  ]
- },
- {
-  "id": "enilinx-ticket",
-  "title": "ENILINX TICKET!（チケット型カラー電子ペーパー）",
-  "url": "https://www.instagram.com/reel/Dc8ly2uROid/",
-  "sns": "instagram",
-  "savedAt": "2026-11-30",
-  "tags": [
-   "電子ペーパー",
-   "NFC"
-  ],
-  "memo": "Kickstarter中（現名はTICKEY）。標準版$49.90、出荷は2026年11〜12月予定",
-  "status": "気になる",
-  "image": "https://i.kickstarter.com/assets/054/533/635/d8149bed5d07bd58040465ab2e4df6e3_original.png?fit=scale-down&origin=ugc&q=100&v=1784817885&width=680&sig=rW%2FbLNfByNDhQv%2F7iPpAr%2B%2FPUg2MzzXSmkHccwHLAsU%3D",
-  "price": "US$49.90",
-  "priceJpy": null,
-  "buyUrl": "https://www.kickstarter.com/projects/enilinx/ticket-refresh-it-new-clip-it-on-carry-your-moment",
-  "color": "",
-  "use": "キーホルダー・卓上表示",
-  "brand": "ENILINX",
-  "genre": [
-   "物",
-   "ガジェット"
-  ]
- },
- {
   "id": "luraku-wool-jacket",
-  "title": "LURAKU ウールジャケット",
-  "url": "https://www.instagram.com/reel/DgKLoXcBccN/",
-  "sns": "instagram",
+  "image": "",
+  "memo": "型は Wool Zip Blouson と Wool Tailored Jacket の2候補で未特定",
+  "price": "¥15,950",
+  "priceJpy": 15950,
   "savedAt": "2026-11-28",
+  "sns": "instagram",
+  "status": "気になる",
   "tags": [
    "ウール",
    "セットアップ"
   ],
-  "memo": "型は Wool Zip Blouson と Wool Tailored Jacket の2候補で未特定",
-  "status": "気になる",
-  "image": "",
-  "price": "¥15,950",
-  "priceJpy": 15950,
-  "buyUrl": "https://zozo.jp/shop/leadproject/goods/111104273/",
-  "color": "",
-  "use": "普段着",
-  "brand": "LURAKU",
-  "genre": [
-   "服",
-   "ジャケット"
-  ]
+  "title": "LURAKU ウールジャケット",
+  "url": "https://www.instagram.com/reel/DgKLoXcBccN/",
+  "use": "普段着"
  },
  {
+  "brand": "Topologie",
+  "buyUrl": "https://topologie.jp/products/bottle-sacoche-medium",
+  "color": "Deep Teal",
+  "genre": [
+   "服",
+   "バッグ"
+  ],
   "id": "topologie-bottle-sacoche-m",
-  "title": "Topologie Bottle Sacoche Medium",
-  "url": "https://www.instagram.com/reel/DYHcgCKv6Fy/",
-  "sns": "instagram",
+  "image": "https://topologie.jp/cdn/shop/files/BottleSacocheMediumd2.jpg?v=1769957351",
+  "memo": "ストラップ別売り。購入リンクは日本公式の商品ページ（Deep Teal は掲載なし）",
+  "price": "¥11,990",
+  "priceJpy": 11990,
   "savedAt": "2026-12-01",
+  "sns": "instagram",
+  "status": "気になる",
   "tags": [
    "サコッシュ",
    "ボトル"
   ],
-  "memo": "ストラップ別売り。購入リンクは日本公式の商品ページ（Deep Teal は掲載なし）",
-  "status": "気になる",
-  "image": "https://topologie.jp/cdn/shop/files/BottleSacocheMediumd2.jpg?v=1769957351",
-  "price": "¥11,990",
-  "priceJpy": 11990,
-  "buyUrl": "https://topologie.jp/products/bottle-sacoche-medium",
-  "color": "Deep Teal",
-  "use": "普段使い・外出用",
-  "brand": "Topologie",
-  "genre": [
-   "服",
-   "バッグ"
-  ]
+  "title": "Topologie Bottle Sacoche Medium",
+  "url": "https://www.instagram.com/reel/DYHcgCKv6Fy/",
+  "use": "普段使い・外出用"
  },
  {
+  "brand": "Gpath",
+  "buyUrl": "https://getgpath.com/products/gpath-pin",
+  "color": "",
+  "genre": [
+   "物",
+   "筋トレ"
+  ],
   "id": "gpath-pin",
-  "title": "Gpath Pin（筋トレ自動記録センサー）",
-  "url": "https://www.instagram.com/reel/DdlgeNWIoMW/",
-  "sns": "instagram",
+  "image": "",
+  "memo": "バーベルやマシンのウェイトスタックにマグネット装着し、レップ数・速度・パワー・可動域をアプリに自動記録。公式価格533 PLN（約¥21,000）",
+  "price": "約¥21,000",
+  "priceJpy": 21000,
   "savedAt": "2026-12-03",
+  "sns": "instagram",
+  "status": "気になる",
   "tags": [
    "筋トレ",
    "センサー"
   ],
-  "memo": "バーベルやマシンのウェイトスタックにマグネット装着し、レップ数・速度・パワー・可動域をアプリに自動記録。公式価格533 PLN（約¥21,000）",
-  "status": "気になる",
-  "image": "",
-  "price": "約¥21,000",
-  "priceJpy": 21000,
-  "buyUrl": "https://getgpath.com/products/gpath-pin",
-  "color": "",
-  "use": "筋トレ記録",
-  "brand": "Gpath",
-  "genre": [
-   "物",
-   "筋トレ"
-  ]
+  "title": "Gpath Pin（筋トレ自動記録センサー）",
+  "url": "https://www.instagram.com/reel/DdlgeNWIoMW/",
+  "use": "筋トレ記録"
  },
  {
+  "brand": "モンベル",
+  "buyUrl": "https://webshop.montbell.jp/",
+  "color": "ネイビー",
+  "genre": [
+   "物",
+   "バッグ"
+  ],
   "id": "montbell-light-pouch-navy",
-  "title": "モンベル ポケッタブル ライトポーチ（ネイビー）＋編み込みストラップ",
-  "url": "https://www.instagram.com/reel/DdvKPz_yu2c/",
-  "sns": "instagram",
+  "image": "",
+  "memo": "リールはモンベルの小型ナイロンポーチにカラフルな編み込みストラップとクマのキーホルダーを付けた組み合わせ。ストラップは付け替え前提。型番はS／Mのどちらか未確定",
+  "price": "",
+  "priceJpy": null,
   "savedAt": "2026-12-03",
+  "sns": "instagram",
+  "status": "気になる",
   "tags": [
    "ポーチ",
    "アウトドア"
   ],
-  "memo": "リールはモンベルの小型ナイロンポーチにカラフルな編み込みストラップとクマのキーホルダーを付けた組み合わせ。ストラップは付け替え前提。型番はS／Mのどちらか未確定",
-  "status": "気になる",
-  "image": "",
-  "price": "",
-  "priceJpy": null,
-  "buyUrl": "https://webshop.montbell.jp/",
-  "color": "ネイビー",
-  "use": "普段使い・外出用",
-  "brand": "モンベル",
-  "genre": [
-   "物",
-   "バッグ"
-  ]
+  "title": "モンベル ポケッタブル ライトポーチ（ネイビー）＋編み込みストラップ",
+  "url": "https://www.instagram.com/reel/DdvKPz_yu2c/",
+  "use": "普段使い・外出用"
  },
  {
+  "brand": "KARAKU",
+  "buyUrl": "https://karakubuy.com/collections/tiger-pattern",
+  "color": "",
+  "genre": [
+   "服",
+   "シャツ"
+  ],
   "id": "karaku-tora-shirt",
-  "title": "KARAKU×田中ラオウ「Green drift」虎刺繍シャツ",
-  "url": "https://www.instagram.com/p/Dgcn7ePksrO/",
-  "sns": "instagram",
+  "image": "",
+  "memo": "定価¥14,980。公式の虎柄コレクションでセール価格¥11,200の表示あり（2026-12-02時点）",
+  "price": "¥14,980",
+  "priceJpy": 14980,
   "savedAt": "2026-12-02",
+  "sns": "instagram",
+  "status": "気になる",
   "tags": [
    "虎",
    "刺繍"
   ],
-  "memo": "定価¥14,980。公式の虎柄コレクションでセール価格¥11,200の表示あり（2026-12-02時点）",
-  "status": "気になる",
-  "image": "",
-  "price": "¥14,980",
-  "priceJpy": 14980,
-  "buyUrl": "https://karakubuy.com/collections/tiger-pattern",
-  "color": "",
-  "use": "普段着",
-  "brand": "KARAKU",
-  "genre": [
-   "服",
-   "シャツ"
-  ]
+  "title": "KARAKU×田中ラオウ「Green drift」虎刺繍シャツ",
+  "url": "https://www.instagram.com/p/Dgcn7ePksrO/",
+  "use": "普段着"
  },
  {
+  "brand": "FDFIT",
+  "buyUrl": "https://fdfitstore.com/products/build-your-own-weightlifting-belt",
+  "color": "",
+  "genre": [
+   "物",
+   "筋トレ"
+  ],
   "id": "fdfit-custom-belt",
-  "title": "FDFIT カスタム リフティングベルト（Build Your Own Belt）",
-  "url": "https://www.instagram.com/reel/DgaCVqShJw3/",
-  "sns": "instagram",
+  "image": "",
+  "memo": "自分仕様にカスタムできるリフティングベルト。通常モデルは$149",
+  "price": "$169",
+  "priceJpy": null,
   "savedAt": "2026-12-02",
+  "sns": "instagram",
+  "status": "気になる",
   "tags": [
    "筋トレ",
    "ベルト"
   ],
-  "memo": "自分仕様にカスタムできるリフティングベルト。通常モデルは$149",
-  "status": "気になる",
-  "image": "",
-  "price": "$169",
-  "priceJpy": null,
-  "buyUrl": "https://fdfitstore.com/products/build-your-own-weightlifting-belt",
-  "color": "",
-  "use": "筋トレ",
-  "brand": "FDFIT",
-  "genre": [
-   "物",
-   "筋トレ"
-  ]
+  "title": "FDFIT カスタム リフティングベルト（Build Your Own Belt）",
+  "url": "https://www.instagram.com/reel/DgaCVqShJw3/",
+  "use": "筋トレ"
  },
  {
+  "brand": "VOLIX",
+  "buyUrl": "https://volix.jp",
+  "color": "",
+  "genre": [
+   "物",
+   "バッグ"
+  ],
   "id": "volix-utility-backpack",
-  "title": "VOLIX Utility Backpack",
-  "url": "https://www.instagram.com/reel/DcVqbepxNfB/",
-  "sns": "instagram",
+  "image": "",
+  "memo": "45Lの大容量ユーティリティバックパック。公式オンラインストアで発売",
+  "price": "¥27,800",
+  "priceJpy": 27800,
   "savedAt": "2026-12-02",
+  "sns": "instagram",
+  "status": "気になる",
   "tags": [
    "バックパック",
    "45L"
   ],
-  "memo": "45Lの大容量ユーティリティバックパック。公式オンラインストアで発売",
-  "status": "気になる",
-  "image": "",
-  "price": "¥27,800",
-  "priceJpy": 27800,
-  "buyUrl": "https://volix.jp",
-  "color": "",
-  "use": "普段使い・旅行",
-  "brand": "VOLIX",
-  "genre": [
-   "物",
-   "バッグ"
-  ]
+  "title": "VOLIX Utility Backpack",
+  "url": "https://www.instagram.com/reel/DcVqbepxNfB/",
+  "use": "普段使い・旅行"
  },
  {
+  "brand": "地底人ONLINE",
+  "buyUrl": "https://www.titeizin.com",
+  "color": "ブラック",
+  "genre": [
+   "服",
+   "パンツ"
+  ],
   "id": "titeizin-l2111-black",
-  "title": "地底人ONLINE バルーンスウェットパンツ L2111（ブラック）",
-  "url": "https://www.instagram.com/reel/DQlsquFAbRe/",
-  "sns": "instagram",
+  "image": "",
+  "memo": "新バルーンスウェットパンツ L2111 ¥7,990。2026-12-02時点でブラックはXS・M・L在庫あり、S・XL売り切れ（リール着用はXL）",
+  "price": "¥7,990",
+  "priceJpy": 7990,
   "savedAt": "2026-12-02",
+  "sns": "instagram",
+  "status": "気になる",
   "tags": [
    "バルーンパンツ",
    "スウェット"
   ],
-  "memo": "新バルーンスウェットパンツ L2111 ¥7,990。2026-12-02時点でブラックはXS・M・L在庫あり、S・XL売り切れ（リール着用はXL）",
-  "status": "気になる",
-  "image": "",
-  "price": "¥7,990",
-  "priceJpy": 7990,
-  "buyUrl": "https://www.titeizin.com",
-  "color": "ブラック",
-  "use": "普段着",
-  "brand": "地底人ONLINE",
-  "genre": [
-   "服",
-   "パンツ"
-  ]
+  "title": "地底人ONLINE バルーンスウェットパンツ L2111（ブラック）",
+  "url": "https://www.instagram.com/reel/DQlsquFAbRe/",
+  "use": "普段着"
  },
  {
+  "brand": "AOLION",
+  "buyUrl": "https://minixpc.com/products/aolion-k30-wireless-gaming-controller",
+  "color": "ホワイト",
+  "genre": [
+   "物",
+   "ゲーム"
+  ],
   "id": "aolion-k30",
-  "title": "AOLION K30 ワイヤレス ゲームコントローラー",
-  "url": "https://www.instagram.com/reel/Df3AmxcBRD4/",
-  "sns": "instagram",
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/S21c3b59961ba42f5b0c33eea6f59584cl.jpg",
+  "memo": "TMRスティック、ホール効果トリガー、ABXY物理切替、RGB。PC／Switch／Switch 2／iOS／Android対応。日本正規価格は未確認",
+  "price": "$49.99",
+  "priceJpy": null,
   "savedAt": "2026-12-04",
+  "sns": "instagram",
+  "status": "気になる",
   "tags": [
    "ゲーム",
    "コントローラー"
   ],
-  "memo": "TMRスティック、ホール効果トリガー、ABXY物理切替、RGB。PC／Switch／Switch 2／iOS／Android対応。日本正規価格は未確認",
-  "status": "気になる",
-  "image": "https://ae-pic-a1.aliexpress-media.com/kf/S21c3b59961ba42f5b0c33eea6f59584cl.jpg",
-  "price": "$49.99",
-  "priceJpy": null,
-  "buyUrl": "https://minixpc.com/products/aolion-k30-wireless-gaming-controller",
-  "color": "ホワイト",
-  "use": "ゲーム用",
-  "brand": "AOLION",
-  "genre": [
-   "物",
-   "ゲーム"
-  ]
+  "title": "AOLION K30 ワイヤレス ゲームコントローラー",
+  "url": "https://www.instagram.com/reel/Df3AmxcBRD4/",
+  "use": "ゲーム用"
  },
  {
+  "brand": "VIPEK",
+  "buyUrl": "https://www.vipek.com/products/vipek-v50-basic-expandable-clothes-rack",
+  "color": "ブラック",
+  "genre": [
+   "物",
+   "収納"
+  ],
   "id": "want-20",
-  "title": "VIPEK V50 伸縮式クローゼットラック",
-  "url": "https://www.instagram.com/reel/DgfAjQ1SX76/",
-  "sns": "instagram",
+  "image": "",
+  "memo": "壁一面がクローゼットになる伸縮式ラック。型番は動画の構造からの同定で未確定",
+  "price": "$199.99",
+  "priceJpy": null,
   "savedAt": "2026-12-04",
+  "sns": "instagram",
+  "status": "気になる",
   "tags": [
    "収納",
    "家具"
   ],
-  "memo": "壁一面がクローゼットになる伸縮式ラック。型番は動画の構造からの同定で未確定",
-  "status": "気になる",
-  "image": "",
-  "price": "$199.99",
-  "priceJpy": null,
-  "buyUrl": "https://www.vipek.com/products/vipek-v50-basic-expandable-clothes-rack",
-  "color": "ブラック",
-  "use": "衣類収納",
-  "brand": "VIPEK",
-  "genre": [
-   "物",
-   "収納"
-  ]
+  "title": "VIPEK V50 伸縮式クローゼットラック",
+  "url": "https://www.instagram.com/reel/DgfAjQ1SX76/",
+  "use": "衣類収納"
  },
  {
+  "brand": "PuttOut",
+  "buyUrl": "https://puttout.golf/products/airbreak-max",
+  "color": "",
+  "genre": [
+   "物",
+   "スポーツ"
+  ],
   "id": "want-21",
-  "title": "PuttOut Air Break MAX（エアブレイクマックス）",
-  "url": "https://www.instagram.com/reel/DdTYWxpzZ5n/",
-  "sns": "instagram",
+  "image": "",
+  "memo": "エアポンプで傾斜を変えられる可変式パッティングマット。自動返球・グリーン読みアプリ付き",
+  "price": "¥129,800",
+  "priceJpy": 129800,
   "savedAt": "2026-12-04",
+  "sns": "instagram",
+  "status": "気になる",
   "tags": [
    "ゴルフ",
    "練習器具"
   ],
-  "memo": "エアポンプで傾斜を変えられる可変式パッティングマット。自動返球・グリーン読みアプリ付き",
-  "status": "気になる",
-  "image": "",
-  "price": "¥129,800",
-  "priceJpy": 129800,
-  "buyUrl": "https://puttout.golf/products/airbreak-max",
-  "color": "",
-  "use": "ゴルフ練習",
-  "brand": "PuttOut",
-  "genre": [
-   "物",
-   "スポーツ"
-  ]
+  "title": "PuttOut Air Break MAX（エアブレイクマックス）",
+  "url": "https://www.instagram.com/reel/DdTYWxpzZ5n/",
+  "use": "ゴルフ練習"
  },
  {
+  "brand": "Izestee",
+  "buyUrl": "https://www.makuake.com/project/izestee/",
+  "color": "",
+  "genre": [
+   "物",
+   "ガジェット"
+  ],
   "id": "want-22",
-  "title": "Izestee（アイゼスティー）卓上エアロポニック栽培機",
-  "url": "https://youtube.com/shorts/oA6nRq7iD7Q",
-  "sns": "youtube",
+  "image": "",
+  "memo": "土も鉢も使わず、透明キューブの中で根を空中に浮かせて超音波ミストで育てるデスクトップ型エアロポニック栽培機。根の成長が丸見え。フルスペクトルLEDライト・加温（最大45℃）・ミスト3段階。日本ではMakuakeで「izestee リトルフォレスト」として¥19,990、Kickstarterでは1セット$150（配送2026年3月予定）",
+  "price": "¥19,990（Makuake）",
+  "priceJpy": 19990,
   "savedAt": "2026-12-05",
+  "sns": "youtube",
+  "status": "気になる",
   "tags": [
    "植物",
    "ガジェット",
    "栽培"
   ],
-  "memo": "土も鉢も使わず、透明キューブの中で根を空中に浮かせて超音波ミストで育てるデスクトップ型エアロポニック栽培機。根の成長が丸見え。フルスペクトルLEDライト・加温（最大45℃）・ミスト3段階。日本ではMakuakeで「izestee リトルフォレスト」として¥19,990、Kickstarterでは1セット$150（配送2026年3月予定）",
-  "status": "気になる",
-  "image": "",
-  "price": "¥19,990（Makuake）",
-  "priceJpy": 19990,
-  "buyUrl": "https://www.makuake.com/project/izestee/",
-  "color": "",
-  "use": "観葉植物の栽培・観察",
-  "brand": "Izestee",
-  "genre": [
-   "物",
-   "ガジェット"
-  ]
+  "title": "Izestee（アイゼスティー）卓上エアロポニック栽培機",
+  "url": "https://youtube.com/shorts/oA6nRq7iD7Q",
+  "use": "観葉植物の栽培・観察"
  },
  {
+  "brand": "BLANC101",
+  "buyUrl": "https://search.rakuten.co.jp/search/mall/blanc101+%E3%82%B7%E3%83%9F/",
+  "color": "",
+  "genre": [
+   "物",
+   "日用品"
+  ],
   "id": "want-23",
-  "title": "BLANC101（ブラン101）シミ・汚れクリーナー",
-  "url": "https://www.instagram.com/reel/DghcXYjBZ7N/",
-  "sns": "instagram",
+  "image": "",
+  "memo": "韓国の洗濯ブランドBLANC101のシミ抜きスプレー。シュッシュしてそのまま洗濯するだけ。食べこぼし・襟元・袖口の汚れ向けで、白物の色を落とさずシミだけ落とす。天然素材で赤ちゃんの服にも使える。楽天市場（dibambi）で販売、スーパーセール時は割引あり",
+  "price": "¥2,900（楽天・通常価格、セール時¥1,500）",
+  "priceJpy": 2900,
   "savedAt": "2026-12-05",
+  "sns": "instagram",
+  "status": "気になる",
   "tags": [
    "日用品",
    "洗濯",
    "シミ抜き"
   ],
-  "memo": "韓国の洗濯ブランドBLANC101のシミ抜きスプレー。シュッシュしてそのまま洗濯するだけ。食べこぼし・襟元・袖口の汚れ向けで、白物の色を落とさずシミだけ落とす。天然素材で赤ちゃんの服にも使える。楽天市場（dibambi）で販売、スーパーセール時は割引あり",
-  "status": "気になる",
-  "image": "",
-  "price": "¥2,900（楽天・通常価格、セール時¥1,500）",
-  "priceJpy": 2900,
-  "buyUrl": "https://search.rakuten.co.jp/search/mall/blanc101+%E3%82%B7%E3%83%9F/",
-  "color": "",
-  "use": "衣類のシミ抜き",
-  "brand": "BLANC101",
-  "genre": [
-   "物",
-   "日用品"
-  ]
+  "title": "BLANC101（ブラン101）シミ・汚れクリーナー",
+  "url": "https://www.instagram.com/reel/DghcXYjBZ7N/",
+  "use": "衣類のシミ抜き"
  },
  {
+  "brand": "Aurzen",
+  "buyUrl": "https://www.yodobashi.com/product/100000001009460896/",
+  "color": "グレー／ゴールド",
+  "genre": [
+   "物",
+   "ガジェット"
+  ],
   "id": "want-24",
-  "title": "Aurzen ZIP 三つ折りミニプロジェクター",
-  "url": "https://www.instagram.com/reel/DfV6-vvBUz4/",
-  "sns": "instagram",
+  "image": "",
+  "memo": "世界初のZ型三つ折り構造の超小型DLPプロジェクター。折りたたむと84×78×26mm・280gでポケットに入る。720p・100ANSIルーメン、5000mAhバッテリーで最大1.5時間、オートフォーカス・自動台形補正、折りたたみ自体がスタンドになって天井投影もできる。リールはポコホーム @pokotto_home のPR投稿",
+  "price": "¥69,999（定価。Amazonでは約¥53,999〜）",
+  "priceJpy": 69999,
   "savedAt": "2026-12-05",
+  "sns": "instagram",
+  "status": "気になる",
   "tags": [
    "ガジェット",
    "プロジェクター",
    "ポータブル"
   ],
-  "memo": "世界初のZ型三つ折り構造の超小型DLPプロジェクター。折りたたむと84×78×26mm・280gでポケットに入る。720p・100ANSIルーメン、5000mAhバッテリーで最大1.5時間、オートフォーカス・自動台形補正、折りたたみ自体がスタンドになって天井投影もできる。リールはポコホーム @pokotto_home のPR投稿",
-  "status": "気になる",
-  "image": "",
-  "price": "¥69,999（定価。Amazonでは約¥53,999〜）",
-  "priceJpy": 69999,
-  "buyUrl": "https://www.yodobashi.com/product/100000001009460896/",
-  "color": "グレー／ゴールド",
-  "use": "ポータブルプロジェクター",
-  "brand": "Aurzen",
-  "genre": [
-   "物",
-   "ガジェット"
-  ]
+  "title": "Aurzen ZIP 三つ折りミニプロジェクター",
+  "url": "https://www.instagram.com/reel/DfV6-vvBUz4/",
+  "use": "ポータブルプロジェクター"
  },
  {
+  "brand": "Speediance",
+  "buyUrl": "https://jp.speediance.com/products/speediance-gym-monster-3?variant=47560052113492",
+  "color": "",
+  "genre": [
+   "物",
+   "筋トレ"
+  ],
   "id": "want-25",
-  "title": "Speediance Gym Monster 3S（スマートホームジム）",
-  "url": "https://www.instagram.com/p/DeyUloxA3os/",
-  "sns": "instagram",
+  "image": "",
+  "memo": "モーターでケーブルを引くデジタル負荷のオールインワン・スマートホームジム。最大120kgを1kg刻みで調整、広げて約0.84㎡・畳むと約0.25㎡、本体約86kg。ベンチプレスからケーブル種目まで1台で全身が鍛えられる。AIコーチング（Wellness+）は有料プランで、基本トレーニングは月額なしでも使える。公式ストア価格はセットで Core 626,999円／Studio 666,999円／Station 719,999円（税込）",
+  "price": "¥626,999〜（公式・税込、セットにより異なる）",
+  "priceJpy": 626999,
   "savedAt": "2026-12-05",
+  "sns": "instagram",
+  "status": "気になる",
   "tags": [
    "筋トレ",
    "ホームジム",
    "ガジェット"
   ],
-  "memo": "モーターでケーブルを引くデジタル負荷のオールインワン・スマートホームジム。最大120kgを1kg刻みで調整、広げて約0.84㎡・畳むと約0.25㎡、本体約86kg。ベンチプレスからケーブル種目まで1台で全身が鍛えられる。AIコーチング（Wellness+）は有料プランで、基本トレーニングは月額なしでも使える。公式ストア価格はセットで Core 626,999円／Studio 666,999円／Station 719,999円（税込）",
-  "status": "気になる",
-  "image": "",
-  "price": "¥626,999〜（公式・税込、セットにより異なる）",
-  "priceJpy": 626999,
-  "buyUrl": "https://jp.speediance.com/products/speediance-gym-monster-3?variant=47560052113492",
-  "color": "",
-  "use": "自宅トレーニング",
-  "brand": "Speediance",
-  "genre": [
-   "物",
-   "筋トレ"
-  ]
+  "title": "Speediance Gym Monster 3S（スマートホームジム）",
+  "url": "https://www.instagram.com/p/DeyUloxA3os/",
+  "use": "自宅トレーニング"
  },
  {
+  "buyUrl": "",
+  "genre": "物",
   "id": "want-26",
-  "title": "SHOW DOWN 1（サウォッチ第2世代）",
-  "url": "https://www.instagram.com/reel/DHiwNGySJcS/",
-  "sns": "instagram",
+  "image": "",
+  "memo": "「サの国」のサウナ専用スマートウォッチ第2世代（2024年12月発売）。物理ボタン搭載、サウナ・水風呂・休憩のデータを記録し、心拍・皮膚温をアプリ「サの国」と連動して評価する。防水IP68/5ATM、高温対応バッテリー。バンド幅18mmで市販バンドに交換可。販売は公式ストア「100plus web store」",
+  "price": "¥14,500（税込）",
+  "priceJpy": 14500,
   "savedAt": "2026-12-08",
+  "sns": "instagram",
+  "status": "気になる",
   "tags": [
    "サウナ",
    "スマートウォッチ",
    "ガジェット"
   ],
-  "memo": "「サの国」のサウナ専用スマートウォッチ第2世代（2024年12月発売）。物理ボタン搭載、サウナ・水風呂・休憩のデータを記録し、心拍・皮膚温をアプリ「サの国」と連動して評価する。防水IP68/5ATM、高温対応バッテリー。バンド幅18mmで市販バンドに交換可。販売は公式ストア「100plus web store」",
-  "status": "気になる",
-  "image": "",
-  "price": "¥14,500（税込）",
-  "priceJpy": 14500,
-  "buyUrl": "",
-  "genre": "物"
+  "title": "SHOW DOWN 1（サウォッチ第2世代）",
+  "url": "https://www.instagram.com/reel/DHiwNGySJcS/"
  },
  {
+  "buyUrl": "https://genshoten.com",
+  "genre": "物",
   "id": "want-27",
-  "title": "源商店 サウナハットタオル LOT301",
-  "url": "https://www.instagram.com/p/CzdW2GXvcsX/",
-  "sns": "instagram",
+  "image": "",
+  "memo": "1枚のタオルがサウナハットになる源商店の定番品（実用新案登録済）。今治タオル認定、綿100%、約W880×H300mm、SEK抗菌・防臭加工。頭・口元・目元まで包める。カラー5色。元投稿はKAZE_TO_MORI別注モデル（LOT.301ブラックベース、刺繍・黒タグ・着脱ループ紐付き、イベント限定）",
+  "price": "¥3,740（税込）",
+  "priceJpy": 3740,
   "savedAt": "2026-12-08",
+  "sns": "instagram",
+  "status": "気になる",
   "tags": [
    "サウナ",
    "サウナハット",
    "タオル",
    "今治タオル"
   ],
-  "memo": "1枚のタオルがサウナハットになる源商店の定番品（実用新案登録済）。今治タオル認定、綿100%、約W880×H300mm、SEK抗菌・防臭加工。頭・口元・目元まで包める。カラー5色。元投稿はKAZE_TO_MORI別注モデル（LOT.301ブラックベース、刺繍・黒タグ・着脱ループ紐付き、イベント限定）",
-  "status": "気になる",
-  "image": "",
-  "price": "¥3,740（税込）",
-  "priceJpy": 3740,
-  "buyUrl": "https://genshoten.com",
-  "genre": "物"
+  "title": "源商店 サウナハットタオル LOT301",
+  "url": "https://www.instagram.com/p/CzdW2GXvcsX/"
  },
  {
+  "buyUrl": "https://jp.ktcplay.com/",
+  "genre": "物",
   "id": "want-28",
-  "title": "KTC MegPad A25Q5（メガパット）",
-  "url": "https://www.instagram.com/reel/DejRedUJgzw/",
-  "sns": "instagram",
+  "image": "",
+  "memo": "24.5型のポータブルスマートモニター。Android 14（Google EDLA認証）搭載で単体でYouTube・Netflix等が動く。1920×1080 IPS・10点マルチタッチ・輝度400cd/m²、Snapdragon SM6115＋8GB/128GB。5000mAhバッテリーで6〜8時間駆動、ハンドル付き、縦横置き・VESA対応。カメラ内蔵でビデオ会議可、USB Type-CでPCのサブモニターにもなる。元リールはPR投稿（5%OFFクーポン付き）",
+  "price": "定価¥72,980（税込）／価格.com最安¥62,980",
+  "priceJpy": 72980,
   "savedAt": "2026-12-08",
+  "sns": "instagram",
+  "status": "気になる",
   "tags": [
    "ガジェット",
    "ポータブルモニター",
    "スマートモニター",
    "キャンプ"
   ],
-  "memo": "24.5型のポータブルスマートモニター。Android 14（Google EDLA認証）搭載で単体でYouTube・Netflix等が動く。1920×1080 IPS・10点マルチタッチ・輝度400cd/m²、Snapdragon SM6115＋8GB/128GB。5000mAhバッテリーで6〜8時間駆動、ハンドル付き、縦横置き・VESA対応。カメラ内蔵でビデオ会議可、USB Type-CでPCのサブモニターにもなる。元リールはPR投稿（5%OFFクーポン付き）",
-  "status": "気になる",
-  "image": "",
-  "price": "定価¥72,980（税込）／価格.com最安¥62,980",
-  "priceJpy": 72980,
-  "buyUrl": "https://jp.ktcplay.com/",
-  "genre": "物"
+  "title": "KTC MegPad A25Q5（メガパット）",
+  "url": "https://www.instagram.com/reel/DejRedUJgzw/"
  },
  {
+  "buyUrl": "https://www.tenga.co.jp/topics/20137/",
+  "genre": "物",
   "id": "want-29",
-  "title": "TENGAサウナハット",
-  "url": "https://www.instagram.com/reel/DgUjpg6TF_w/",
-  "sns": "instagram",
+  "image": "",
+  "memo": "TENGAが2026年11月26日（いい風呂の日）に発売した自立型サウナハット。脱いで置くと立つ。ポリエステル100%メッシュ、レッドのみ、高さ約25cm・横幅約37cm。深めのつば、キーポケット付き、枕・ボディスポンジ兼用、洗濯可。販売はTENGA STORE TOKYO（阪急メンズ東京6F）、TENGA LAND（ハラカド）、公式オンライン、ZOZOTOWN",
+  "price": "¥4,400（税込）",
+  "priceJpy": 4400,
   "savedAt": "2026-12-08",
+  "sns": "instagram",
+  "status": "気になる",
   "tags": [
    "サウナ",
    "サウナハット",
    "TENGA"
   ],
-  "memo": "TENGAが2026年11月26日（いい風呂の日）に発売した自立型サウナハット。脱いで置くと立つ。ポリエステル100%メッシュ、レッドのみ、高さ約25cm・横幅約37cm。深めのつば、キーポケット付き、枕・ボディスポンジ兼用、洗濯可。販売はTENGA STORE TOKYO（阪急メンズ東京6F）、TENGA LAND（ハラカド）、公式オンライン、ZOZOTOWN",
-  "status": "気になる",
-  "image": "",
-  "price": "¥4,400（税込）",
-  "priceJpy": 4400,
-  "buyUrl": "https://www.tenga.co.jp/topics/20137/",
-  "genre": "物"
+  "title": "TENGAサウナハット",
+  "url": "https://www.instagram.com/reel/DgUjpg6TF_w/"
  },
  {
+  "buyUrl": "https://totonow.stores.jp/",
+  "genre": "物",
   "id": "want-30",
-  "title": "TOTONOW アニマルサウナハット",
-  "url": "https://www.instagram.com/p/DeySECcz-05/",
-  "sns": "instagram",
+  "image": "",
+  "memo": "TOTONOWのAnimal Fur Sauna Hat。ふわふわの無地（ブラック/ダークグレー、合掌ロゴ刺繍）とアニマル柄ファーのリバーシブル。厚手で深め・大きめ（頭周り62cm・高さ25cm）、ポリエステル。公式オンラインは即完売の人気で転売も出ている。元投稿は表参道samomoの入荷案内",
+  "price": "¥4,900（税込）",
+  "priceJpy": 4900,
   "savedAt": "2026-12-08",
+  "sns": "instagram",
+  "status": "気になる",
   "tags": [
    "サウナ",
    "サウナハット",
    "TOTONOW",
    "アニマル柄"
   ],
-  "memo": "TOTONOWのAnimal Fur Sauna Hat。ふわふわの無地（ブラック/ダークグレー、合掌ロゴ刺繍）とアニマル柄ファーのリバーシブル。厚手で深め・大きめ（頭周り62cm・高さ25cm）、ポリエステル。公式オンラインは即完売の人気で転売も出ている。元投稿は表参道samomoの入荷案内",
-  "status": "気になる",
-  "image": "",
-  "price": "¥4,900（税込）",
-  "priceJpy": 4900,
-  "buyUrl": "https://totonow.stores.jp/",
-  "genre": "物"
+  "title": "TOTONOW アニマルサウナハット",
+  "url": "https://www.instagram.com/p/DeySECcz-05/"
  },
  {
+  "buyUrl": "https://item.rakuten.co.jp/makuake-store/mka21555",
+  "genre": "物",
   "id": "want-31",
-  "title": "イージーソーダ EZSODA02",
-  "url": "https://www.instagram.com/reel/DguKKb-Ty2c/",
-  "sns": "instagram",
+  "image": "",
+  "memo": "ガスシリンダー・電源不要の化学反応式炭酸水メーカー。ペットボトル2本の間に付けるアルミ削り出しのふた（直径38mm・高さ24mm・33g、日本製）で、クエン酸+重曹のCO2を冷水に溶かす。ランニングコストはメーカー試算で450〜500mlあたり約13円。材料とペットボトルは別途必要",
+  "price": "¥10,428（税込）",
+  "priceJpy": 10428,
   "savedAt": "2026-12-10",
+  "sns": "instagram",
+  "status": "気になる",
   "tags": [
    "炭酸水",
    "炭酸メーカー",
@@ -714,20 +719,20 @@
    "ガジェット",
    "Makuake"
   ],
-  "memo": "ガスシリンダー・電源不要の化学反応式炭酸水メーカー。ペットボトル2本の間に付けるアルミ削り出しのふた（直径38mm・高さ24mm・33g、日本製）で、クエン酸+重曹のCO2を冷水に溶かす。ランニングコストはメーカー試算で450〜500mlあたり約13円。材料とペットボトルは別途必要",
-  "status": "気になる",
-  "image": "",
-  "price": "¥10,428（税込）",
-  "priceJpy": 10428,
-  "buyUrl": "https://item.rakuten.co.jp/makuake-store/mka21555",
-  "genre": "物"
+  "title": "イージーソーダ EZSODA02",
+  "url": "https://www.instagram.com/reel/DguKKb-Ty2c/"
  },
  {
+  "buyUrl": "https://item.rakuten.co.jp/miaomada/dp-m2/",
+  "genre": "物",
   "id": "want-32",
-  "title": "プロテインディスペンサー DP-M2（Miaomada）",
-  "url": "https://www.instagram.com/reel/DguL_3BTIqf/",
-  "sns": "instagram",
+  "image": "",
+  "memo": "プロテイン1kgを入れてレバーで約10gずつ出せるディスペンサー。スプーン不要で手が汚れない。1回分は粉の種類で10〜14gとブレる。公式¥22,800、Amazon¥15,800",
+  "price": "¥15,800（Amazon）／公式¥22,800",
+  "priceJpy": 15800,
   "savedAt": "2026-12-10",
+  "sns": "instagram",
+  "status": "気になる",
   "tags": [
    "プロテイン",
    "ディスペンサー",
@@ -735,20 +740,20 @@
    "キッチン",
    "ガジェット"
   ],
-  "memo": "プロテイン1kgを入れてレバーで約10gずつ出せるディスペンサー。スプーン不要で手が汚れない。1回分は粉の種類で10〜14gとブレる。公式¥22,800、Amazon¥15,800",
-  "status": "気になる",
-  "image": "",
-  "price": "¥15,800（Amazon）／公式¥22,800",
-  "priceJpy": 15800,
-  "buyUrl": "https://item.rakuten.co.jp/miaomada/dp-m2/",
-  "genre": "物"
+  "title": "プロテインディスペンサー DP-M2（Miaomada）",
+  "url": "https://www.instagram.com/reel/DguL_3BTIqf/"
  },
  {
+  "buyUrl": "",
+  "genre": "物",
   "id": "want-33",
-  "title": "ボードゲーム『ギフテッド大富豪』（Rulemaker）",
-  "url": "https://www.instagram.com/reel/Dd8xUOqR-g6/",
-  "sns": "instagram",
+  "image": "",
+  "memo": "大富豪に「才能（ギフテッド）」の編成・育成要素を足したボードゲーム。才能は140種類以上、最大2段階まで覚醒。3返し・7渡し・8切りに加え4ムーブ・6シャッフル・12サルベージ等の独自能力あり。手札の並び順が固定で、場のカードを回収して手札を作る仕組み。2〜5人・20〜50分。2026年10月発売、12月下旬に再販予約あり",
+  "price": "¥3,300（税込）",
+  "priceJpy": 3300,
   "savedAt": "2026-12-10",
+  "sns": "instagram",
+  "status": "気になる",
   "tags": [
    "ボードゲーム",
    "カードゲーム",
@@ -756,12 +761,70 @@
    "パーティー",
    "Rulemaker"
   ],
-  "memo": "大富豪に「才能（ギフテッド）」の編成・育成要素を足したボードゲーム。才能は140種類以上、最大2段階まで覚醒。3返し・7渡し・8切りに加え4ムーブ・6シャッフル・12サルベージ等の独自能力あり。手札の並び順が固定で、場のカードを回収して手札を作る仕組み。2〜5人・20〜50分。2026年10月発売、12月下旬に再販予約あり",
-  "status": "気になる",
+  "title": "ボードゲーム『ギフテッド大富豪』（Rulemaker）",
+  "url": "https://www.instagram.com/reel/Dd8xUOqR-g6/"
+ },
+ {
+  "buyUrl": "https://www.amazon.co.jp/dp/B0DZNKXCL7/ref=cm_sw_r_as_gl_api_gl_i_MW7D1ERPK8N2VTCJTXNA",
+  "genre": "物",
+  "id": "want-34",
   "image": "",
-  "price": "¥3,300（税込）",
-  "priceJpy": 3300,
+  "memo": "壁に貼ってレバーを押すと、中の固形石鹸が削れてパウダーになって手に落ちるディスペンサー。出粉量は3段階調整、防水フタ付きで石鹸がベタベタにならない。注意点は硬くて乾いた石鹸専用で保湿系の柔らかい石鹸は詰まること、対応サイズは最大約8.76×5.79×3.20cm。benri_finds（@benri_finds）の紹介リールから登録",
+  "price": "¥2,199（Amazon）",
+  "priceJpy": 2199,
+  "savedAt": "2026-12-10",
+  "sns": "instagram",
+  "status": "気になる",
+  "tags": [
+   "洗面所",
+   "キッチン",
+   "固形石鹸",
+   "壁掛け収納",
+   "便利グッズ"
+  ],
+  "title": "壁掛け固形石鹸グラインダー（ソープバーディスペンサー）",
+  "url": "https://www.instagram.com/reel/DfG7zX5PhCR/"
+ },
+ {
   "buyUrl": "",
-  "genre": "物"
+  "genre": "物",
+  "id": "want-35",
+  "image": "",
+  "memo": "テカらず自然なツヤのリップ。細くて塗りやすく、マットブラックのケースに重量感があり、キャップを閉めるとカチッと鳴る。TINTはかなりナチュラルな色づきで、SPF18・PA++付き。クリアもあり。資生堂ジャパンの美容部員Goken（@goken_beautypartner_shiseido）の紹介リールから登録",
+  "price": "¥2,750（税込）",
+  "priceJpy": 2750,
+  "savedAt": "2026-12-10",
+  "sns": "instagram",
+  "status": "気になる",
+  "tags": [
+   "メンズ美容",
+   "リップ",
+   "資生堂",
+   "SHISEIDO MEN",
+   "スキンケア"
+  ],
+  "title": "SHISEIDO MEN モイスチャライジング リップ クリエイター（TINT／クリア）",
+  "url": "https://www.instagram.com/reel/DgM11b4zg-n/"
+ },
+ {
+  "buyUrl": "https://lara-star.com/en-jp/products/ls0671-walkers-series-wrist-wraps",
+  "genre": "物",
+  "id": "want-36",
+  "image": "",
+  "memo": "鎖かたびらを思わせる紅と黒のパターンに、ゴールドモチーフと「悟」の一文字を入れたリストラップ。ベンチプレス・ショルダープレス用の手首サポート。サイズは55×8cmのワンサイズ、カラーはRed／White／Blackの3色。@larastar.jpの投稿から登録",
+  "price": "¥2,400（公式、定価¥2,900）",
+  "priceJpy": 2400,
+  "savedAt": "2026-12-11",
+  "sns": "instagram",
+  "status": "気になる",
+  "tags": [
+   "筋トレ",
+   "リストラップ",
+   "手首サポート",
+   "ベンチプレス",
+   "LARASTAR"
+  ],
+  "title": "LARASTAR 行者シリーズ リストラップ（WALKERS SERIES）",
+  "url": "https://www.instagram.com/p/DfI26vdE0bc/"
  }
 ]

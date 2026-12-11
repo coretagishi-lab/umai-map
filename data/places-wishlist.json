@@ -6477,5 +6477,676 @@
   "image": null,
   "thumbnail": null,
   "memo": "2024年4月オープンのトレーラーハウス型タイニーホテル。全棟に専用薪サウナ・水風呂・焚き火台・キッチン完備。1泊2名¥36,500〜（食事なし）。ペット同伴可で宿泊費無料。冬は雪中サウナ"
+ },
+ {
+  "address": "大阪府大阪市北区堂島浜2-1-13 日宝堂島浜ビル1F",
+  "area": "大阪・北新地",
+  "author": "noa_osaka",
+  "category": "food",
+  "hours": {
+   "備考": "定休日は水曜日。渡辺橋駅から徒歩約3分",
+   "土": "17:00-23:00",
+   "日": "17:00-23:00",
+   "月": "17:00-23:00",
+   "木": "17:00-23:00",
+   "水": "定休日",
+   "火": "17:00-23:00",
+   "確認日": "2026-12-11",
+   "祝": "17:00-23:00",
+   "金": "17:00-23:00"
+  },
+  "image": "",
+  "instagram_url": "https://www.instagram.com/reel/DgwzRpzzud4/",
+  "lat": 34.694,
+  "lng": 135.492,
+  "memo": "幻の純血但馬牛（純但馬うすなが牛）を使う焼肉コースの店。クリスマス限定コース¥16,800/1人（12/21〜26、23日定休）。のあ|大阪グルメのPR投稿から登録。座標は堂島浜地区の代表点",
+  "name": "堂島焼肉料理店",
+  "savedAt": "2026-12-11",
+  "sns": "instagram",
+  "source": "instagram",
+  "tags": [
+   "焼肉",
+   "和牛",
+   "但馬牛",
+   "コース",
+   "北新地"
+  ],
+  "thumbnail": ""
+ },
+ {
+  "address": "香川県高松市西の丸町11-19",
+  "area": "香川・高松",
+  "author": "saba_gourmet",
+  "category": "food",
+  "hours": {
+   "備考": "不定休。高松駅近く",
+   "土": "17:00-23:00",
+   "日": "17:00-23:00",
+   "月": "17:00-23:00",
+   "木": "17:00-23:00",
+   "水": "17:00-23:00",
+   "火": "17:00-23:00",
+   "確認日": "2026-12-11",
+   "祝": "17:00-23:00",
+   "金": "17:00-23:00"
+  },
+  "image": "",
+  "instagram_url": "https://www.instagram.com/reel/DQiOz-Tk0GQ/",
+  "lat": 34.352,
+  "lng": 134.043,
+  "memo": "タコ消費量日本一の香川で、タコの刺身・天ぷら・タコぶつが味わえる店。予算¥4,000〜5,000。鯖グルメのプロモーション投稿から登録。座標は西の丸町地区の代表点",
+  "name": "さしみ・一品料理 たこ讃",
+  "savedAt": "2026-12-11",
+  "sns": "instagram",
+  "source": "instagram",
+  "tags": [
+   "海鮮",
+   "たこ",
+   "刺身",
+   "居酒屋",
+   "高松"
+  ],
+  "thumbnail": ""
+ },
+ {
+  "address": "東京都港区白金台4-19-17 1F・2F",
+  "area": "東京・白金台",
+  "author": "gurumejoshi.tokyo",
+  "category": "food",
+  "hours": {
+   "備考": "白金台駅から徒歩約5分。営業時間は要確認",
+   "土": "11:30-24:00",
+   "日": "11:30-24:00",
+   "月": "11:30-24:00",
+   "木": "11:30-24:00",
+   "水": "11:30-24:00",
+   "火": "11:30-24:00",
+   "確認日": "2026-12-11",
+   "祝": "11:30-24:00",
+   "金": "11:30-24:00"
+  },
+  "image": "",
+  "instagram_url": "https://www.instagram.com/reel/DgFM98EzH_9/",
+  "lat": 35.6415,
+  "lng": 139.728,
+  "memo": "古城のような一軒家レストラン。吹き抜けシャンデリアと螺旋階段のクラシカルな空間で本格イタリアン。夜予算¥3,000〜3,999、飲み放題2時間¥2,750。グルメ女子東京のリールから登録。座標は白金台地区の代表点",
+  "name": "カフェ ラ・ボエム 白金",
+  "savedAt": "2026-12-11",
+  "sns": "instagram",
+  "source": "instagram",
+  "tags": [
+   "イタリアン",
+   "カフェレストラン",
+   "シャンデリア",
+   "記念日",
+   "白金台"
+  ],
+  "thumbnail": ""
+ },
+ {
+  "address": "東京都港区麻布十番1-10-10 ジュールA 2F L区画",
+  "area": "東京・麻布十番",
+  "author": "tokyo_season_gourmet",
+  "category": "food",
+  "hours": {
+   "備考": "麻布十番駅から徒歩1分",
+   "土": "17:00-23:30",
+   "日": "17:00-23:30",
+   "月": "17:00-23:30",
+   "木": "17:00-23:30",
+   "水": "17:00-23:30",
+   "火": "17:00-23:30",
+   "確認日": "2026-12-11",
+   "祝": "17:00-23:30",
+   "金": "17:00-23:30"
+  },
+  "image": "",
+  "instagram_url": "https://www.instagram.com/reel/DgwdWWURxED/",
+  "lat": 35.656,
+  "lng": 139.736,
+  "memo": "2025年12月ニューオープン。20品コース¥8,800、日本酒ペアリング付き¥14,300。赤酢シャリ、大間のマグロ食べ比べ、鮑のリゾットが推し。春夏秋冬グルメのリールから登録。座標は麻布十番地区の代表点",
+  "name": "麻布十番 鮨 天万",
+  "savedAt": "2026-12-11",
+  "sns": "instagram",
+  "source": "instagram",
+  "tags": [
+   "鮨",
+   "寿司",
+   "ペアリング",
+   "麻布十番"
+  ],
+  "thumbnail": ""
+ },
+ {
+  "address": "東京都大田区田園調布1-53-12",
+  "area": "東京・田園調布",
+  "author": "hiziri_travel",
+  "category": "spot",
+  "hours": {
+   "備考": "多摩川駅から徒歩約1分。開館時間は要確認",
+   "確認日": "2026-12-11"
+  },
+  "image": "",
+  "instagram_url": "https://www.instagram.com/reel/DglbbfEz3Iq/",
+  "lat": 35.596,
+  "lng": 139.671,
+  "memo": "多摩川台公園に隣接する大田区の公共施設。隈研吾設計、木のルーバーと水盤が美しい。ひじりのリールから登録。座標は田園調布地区の代表点",
+  "name": "田園調布せせらぎ館",
+  "savedAt": "2026-12-11",
+  "sns": "instagram",
+  "source": "instagram",
+  "tags": [
+   "建築",
+   "公園",
+   "隈研吾",
+   "田園調布"
+  ],
+  "thumbnail": ""
+ },
+ {
+  "address": "東京都新宿区西新宿1-9-16 明治安田新宿ビル B1F",
+  "area": "東京・新宿",
+  "author": "ayumaru_gurume",
+  "category": "food",
+  "hours": {
+   "備考": "新宿駅西改札から徒歩3分。L.O.22:00",
+   "土": "11:00-23:00",
+   "日": "11:00-23:00",
+   "月": "11:00-23:00",
+   "木": "11:00-23:00",
+   "水": "11:00-23:00",
+   "火": "11:00-23:00",
+   "確認日": "2026-12-11",
+   "祝": "11:00-23:00",
+   "金": "11:00-23:00"
+  },
+  "image": "",
+  "instagram_url": "https://www.instagram.com/reel/Dgw1kFmBZwo/",
+  "lat": 35.6925,
+  "lng": 139.697,
+  "memo": "2026年11月末オープン。豪快な肉料理が看板、カルパッチョから〆パスタ、固めプリンまで本格派。予算¥5,000〜6,000。あゆまるのPR投稿から登録。座標は西新宿地区の代表点",
+  "name": "Bistro JILL 新宿",
+  "savedAt": "2026-12-11",
+  "sns": "instagram",
+  "source": "instagram",
+  "tags": [
+   "ビストロ",
+   "肉料理",
+   "新宿"
+  ],
+  "thumbnail": ""
+ },
+ {
+  "address": "千葉県富津市",
+  "area": "千葉・富津",
+  "author": "chiba_yui11",
+  "category": "spot",
+  "hours": {
+   "備考": "詳細は要確認",
+   "確認日": "2026-12-11"
+  },
+  "image": "",
+  "instagram_url": "https://www.instagram.com/reel/Dgw_wrZx3RF/",
+  "lat": 35.33,
+  "lng": 139.9,
+  "memo": "崖に掘られた横穴墓の遺跡。磨崖仏が並ぶ静かで不思議な空間。yuiの千葉神秘スポット5選リールから登録。座標は地区の代表点",
+  "name": "岩谷観音堂やぐら群",
+  "savedAt": "2026-12-11",
+  "sns": "instagram",
+  "source": "instagram",
+  "tags": [
+   "遺跡",
+   "千葉",
+   "神秘スポット"
+  ],
+  "thumbnail": ""
+ },
+ {
+  "address": "千葉県富津市",
+  "area": "千葉・富津",
+  "author": "chiba_yui11",
+  "category": "spot",
+  "hours": {
+   "備考": "詳細は要確認",
+   "確認日": "2026-12-11"
+  },
+  "image": "",
+  "instagram_url": "https://www.instagram.com/reel/Dgw_wrZx3RF/",
+  "lat": 35.33,
+  "lng": 139.9,
+  "memo": "不動堂のそばの湧き水。日照りでも涸れたことがないといわれる。yuiの千葉神秘スポット5選リールから登録。座標は地区の代表点",
+  "name": "銘水滝の不動尊",
+  "savedAt": "2026-12-11",
+  "sns": "instagram",
+  "source": "instagram",
+  "tags": [
+   "湧水",
+   "千葉",
+   "神秘スポット"
+  ],
+  "thumbnail": ""
+ },
+ {
+  "address": "千葉県夷隅郡御宿町 最明寺",
+  "area": "千葉・御宿",
+  "author": "chiba_yui11",
+  "category": "spot",
+  "hours": {
+   "備考": "詳細は要確認",
+   "確認日": "2026-12-11"
+  },
+  "image": "",
+  "instagram_url": "https://www.instagram.com/reel/Dgw_wrZx3RF/",
+  "lat": 35.19,
+  "lng": 140.35,
+  "memo": "最明寺裏手の洞窟。大日如来と波乗り観音を安置。yuiの千葉神秘スポット5選リールから登録。座標は地区の代表点",
+  "name": "大日洞",
+  "savedAt": "2026-12-11",
+  "sns": "instagram",
+  "source": "instagram",
+  "tags": [
+   "洞窟",
+   "千葉",
+   "神秘スポット"
+  ],
+  "thumbnail": ""
+ },
+ {
+  "address": "千葉県夷隅郡大多喜町",
+  "area": "千葉・大多喜",
+  "author": "chiba_yui11",
+  "category": "spot",
+  "hours": {
+   "備考": "詳細は要確認",
+   "確認日": "2026-12-11"
+  },
+  "image": "",
+  "instagram_url": "https://www.instagram.com/reel/Dgw_wrZx3RF/",
+  "lat": 35.28,
+  "lng": 140.24,
+  "memo": "飛び石を渡る川に囲まれた神社。上総中野駅徒歩7分、駐車場なし、増水時は渡れない。yuiの千葉神秘スポット5選リールから登録。座標は地区の代表点",
+  "name": "山神水神神社",
+  "savedAt": "2026-12-11",
+  "sns": "instagram",
+  "source": "instagram",
+  "tags": [
+   "神社",
+   "千葉",
+   "神秘スポット"
+  ],
+  "thumbnail": ""
+ },
+ {
+  "address": "千葉県長生郡長南町",
+  "area": "千葉・長南",
+  "author": "chiba_yui11",
+  "category": "spot",
+  "hours": {
+   "備考": "詳細は要確認",
+   "確認日": "2026-12-11"
+  },
+  "image": "",
+  "instagram_url": "https://www.instagram.com/reel/Dgw_wrZx3RF/",
+  "lat": 35.43,
+  "lng": 140.24,
+  "memo": "弘法大師の霊泉といわれる湧水。飲用時は煮沸を。yuiの千葉神秘スポット5選リールから登録。座標は地区の代表点",
+  "name": "熊野の清水",
+  "savedAt": "2026-12-11",
+  "sns": "instagram",
+  "source": "instagram",
+  "tags": [
+   "湧水",
+   "千葉",
+   "神秘スポット"
+  ],
+  "thumbnail": ""
+ },
+ {
+  "address": "東京都港区芝大門",
+  "area": "東京・大門",
+  "author": "connect_tokyo_",
+  "category": "food",
+  "hours": {
+   "備考": "大門駅・浜松町駅近く。営業時間は要確認",
+   "確認日": "2026-12-11"
+  },
+  "image": "",
+  "instagram_url": "https://www.instagram.com/reel/DgKenBxTOdF/",
+  "lat": 35.656,
+  "lng": 139.754,
+  "memo": "高級焼肉のような雰囲気なのにほぼ一皿500円台。ハラミ・カルビ・牛タン各¥550、特上厚切りタン¥990。予算¥5,000〜6,000。コネクト東京のプロモーション投稿から登録。座標は大門地区の代表点",
+  "name": "焼肉 悟百苑 大門本店",
+  "savedAt": "2026-12-11",
+  "sns": "instagram",
+  "source": "instagram",
+  "tags": [
+   "焼肉",
+   "コスパ",
+   "大門"
+  ],
+  "thumbnail": ""
+ },
+ {
+  "address": "東京都台東区上野7-2-16",
+  "area": "東京・上野",
+  "author": "natsu_sento1010",
+  "category": "spot",
+  "hours": {
+   "備考": "上野駅から徒歩約1分。男性専用、女性はレディースデイのみ",
+   "確認日": "2026-12-11"
+  },
+  "image": "",
+  "instagram_url": "https://www.instagram.com/reel/DfhS1lBP6S3/",
+  "lat": 35.711,
+  "lng": 139.776,
+  "memo": "サウナの聖地。男性専用で女性はレディースデイのみ。外気浴とサ飯が名物。銭湯番台なつのリールから登録。座標は上野地区の代表点",
+  "name": "サウナ＆カプセルホテル 北欧",
+  "savedAt": "2026-12-11",
+  "sns": "instagram",
+  "source": "instagram",
+  "tags": [
+   "サウナ",
+   "上野",
+   "聖地"
+  ],
+  "thumbnail": ""
+ },
+ {
+  "address": "山梨県南巨摩郡早川町湯島",
+  "area": "山梨・早川",
+  "author": "travel_lifeman",
+  "category": "spot",
+  "hours": {
+   "備考": "705年創業、世界最古の宿。詳細は要確認",
+   "確認日": "2026-12-11"
+  },
+  "image": "",
+  "instagram_url": "https://www.instagram.com/reel/DgyYgOwSY-g/",
+  "lat": 35.45,
+  "lng": 138.3,
+  "memo": "705年創業、ギネス認定の世界最古の宿。南アルプスの麓、西山温泉の源泉かけ流し。旅んちゅLifeのリールから登録。座標は早川町地区の代表点",
+  "name": "西山温泉 慶雲館",
+  "savedAt": "2026-12-11",
+  "sns": "instagram",
+  "source": "instagram",
+  "tags": [
+   "温泉宿",
+   "山梨",
+   "世界最古"
+  ],
+  "thumbnail": ""
+ },
+ {
+  "address": "神奈川県足柄下郡湯河原町宮上473-1",
+  "area": "神奈川・湯河原",
+  "author": "fufutrip_tokyo",
+  "category": "other",
+  "hours": {
+   "備考": "チェックイン15:00／チェックアウト11:00",
+   "確認日": "2026-12-11"
+  },
+  "image": "",
+  "instagram_url": "https://www.instagram.com/reel/Df3YjGcRTPI/",
+  "lat": 35.146854,
+  "lng": 139.075409,
+  "memo": "全10棟のプライベートヴィラ型グランピング。全棟源泉掛け流し温泉露天風呂・焚き火スペース付き、サウナ付き棟もあり。素泊まり2名54,648円〜。公式 https://thebase-gp.com/yugawara 。ふたりっぷのリールから登録。座標は国土地理院ジオコーディング（宮上473番地）",
+  "name": "THE BASE GLAMPING YUGAWARA",
+  "phone": "0465-20-8112",
+  "savedAt": "2026-12-11",
+  "sns": "instagram",
+  "source": "instagram",
+  "tags": [
+   "グランピング",
+   "温泉",
+   "湯河原",
+   "サウナ"
+  ],
+  "thumbnail": ""
+ },
+ {
+  "address": "東京都港区芝公園3丁目5-4 1F",
+  "area": "東京・芝公園",
+  "author": "mgmg.gourmepo",
+  "category": "food",
+  "hours": {
+   "備考": "ランチ11:30〜15:00（L.O.14:00）／ディナー17:00〜22:30（L.O.21:30）、不定休（貸切・婚礼で臨時休業あり）",
+   "確認日": "2026-12-11"
+  },
+  "image": "",
+  "instagram_url": "https://www.instagram.com/reel/DgKJ6xfTF8I/",
+  "lat": 35.660172,
+  "lng": 139.746017,
+  "memo": "東京タワーの目の前、結婚式場The Place of Tokyoの1階テラスダイニング。お祝い・クリスマスプランが名物（花火付きケーキ、薔薇とマカロンの宝箱、オマール海老、あか牛）。公式 https://www.tango-tpt.com/ 。@mgmg.gourmepoのリール（キャプション「実はここ…」のみ）からフレームのロゴで特定。座標は国土地理院ジオコーディング（芝公園三丁目5番）",
+  "name": "Terrace Dining TANGO",
+  "phone": "03-5733-6866",
+  "savedAt": "2026-12-11",
+  "sns": "instagram",
+  "source": "instagram",
+  "tags": [
+   "レストラン",
+   "東京タワー",
+   "夜景",
+   "お祝い",
+   "クリスマス"
+  ],
+  "thumbnail": ""
+ },
+ {
+  "address": "東京都目黒区青葉台1-16-9 サクラガーデンイースト2F",
+  "area": "東京・中目黒",
+  "author": "koi_gantsu_tokyo",
+  "category": "food",
+  "hours": {
+   "備考": "完全予約制・1日4回入替制（11:00〜13:00／13:30〜15:30／16:00〜18:00／18:30〜20:30、各2時間）",
+   "確認日": "2026-12-11"
+  },
+  "image": "",
+  "instagram_url": "https://www.instagram.com/reel/DgxffFwp7Qy/",
+  "lat": 35.647243,
+  "lng": 139.696671,
+  "memo": "四季ごとに内装もメニューも変わるアフタヌーンティー専門店（表参道店もあり）。コース¥4,500〜、通常¥6,800前後。中目黒駅徒歩6分、目黒川沿い。公式 https://www.hautecouturecafe.com/nakameguro/ 。@koi_gantsu_tokyoのリール「一度は行きたいお出かけ5選」1件目。座標は国土地理院ジオコーディング（青葉台一丁目16番9号）",
+  "name": "HAUTE COUTURE CAFE 中目黒",
+  "phone": "03-6416-9926",
+  "savedAt": "2026-12-11",
+  "sns": "instagram",
+  "source": "instagram",
+  "tags": [
+   "カフェ",
+   "アフタヌーンティー",
+   "中目黒",
+   "デート"
+  ],
+  "thumbnail": ""
+ },
+ {
+  "address": "神奈川県横浜市中区新港2-1-2",
+  "area": "神奈川・横浜みなとみらい",
+  "author": "koi_gantsu_tokyo",
+  "category": "spot",
+  "hours": {
+   "備考": "平日10:00〜21:00、土日祝10:00〜22:00（時期で変動、運休日あり。公式要確認）",
+   "確認日": "2026-12-11"
+  },
+  "image": "",
+  "instagram_url": "https://www.instagram.com/reel/DgxffFwp7Qy/",
+  "lat": 35.453079,
+  "lng": 139.63855,
+  "memo": "日本初の都市型循環式ロープウェイ。JR桜木町駅前〜運河パーク駅、片道約630m・約5分。片道大人¥1,000、往復¥1,800。コスモクロック21とのセット券あり。公式 https://yokohama-air-cabin.jp/ 。同リール2件目。座標は国土地理院ジオコーディング（新港二丁目1番）",
+  "name": "YOKOHAMA AIR CABIN",
+  "phone": "045-319-4931",
+  "savedAt": "2026-12-11",
+  "sns": "instagram",
+  "source": "instagram",
+  "tags": [
+   "ロープウェイ",
+   "横浜",
+   "夜景",
+   "デート"
+  ],
+  "thumbnail": ""
+ },
+ {
+  "address": "東京都千代田区丸の内1-5-1 新丸ビル7F",
+  "area": "東京・丸の内",
+  "author": "koi_gantsu_tokyo",
+  "category": "food",
+  "hours": {
+   "備考": "平日・土曜11:00〜23:00、日曜・祝日11:00〜22:00（店舗により異なる、テラスは強風時閉鎖あり）",
+   "確認日": "2026-12-11"
+  },
+  "image": "",
+  "instagram_url": "https://www.instagram.com/reel/DgxffFwp7Qy/",
+  "lat": 35.682579,
+  "lng": 139.764313,
+  "memo": "新丸ビル7階の飲食店ゾーン。フロアを囲むテラス席で東京駅丸の内駅舎と夜景を眺めながら食事できる。東京駅徒歩約1〜2分。公式 https://www.marunouchi-house.com/ 。同リール3件目。座標は国土地理院ジオコーディング（丸の内一丁目5番）",
+  "name": "(marunouchi) HOUSE 丸の内ハウス",
+  "phone": "03-5218-5100",
+  "savedAt": "2026-12-11",
+  "sns": "instagram",
+  "source": "instagram",
+  "tags": [
+   "テラス",
+   "丸の内",
+   "夜景",
+   "デート"
+  ],
+  "thumbnail": ""
+ },
+ {
+  "address": "東京都渋谷区恵比寿南2-3-2 Tナカムラビル3F",
+  "area": "東京・恵比寿",
+  "author": "koi_gantsu_tokyo",
+  "category": "food",
+  "hours": {
+   "備考": "17:00〜翌1:00、不定休（年末年始休み）",
+   "確認日": "2026-12-11"
+  },
+  "image": "",
+  "instagram_url": "https://www.instagram.com/reel/DgxffFwp7Qy/",
+  "lat": 35.645584,
+  "lng": 139.707886,
+  "memo": "全席完全個室、ベッド個室がカップルに人気の隠れ家ダイニングバー。恵比寿駅徒歩3分。平均予算¥7,000前後、アニバーサリーコース飲み放題付き2h¥9,500／3h¥12,000。同リール4件目。座標は国土地理院ジオコーディング（恵比寿南二丁目3番2号）",
+  "name": "3×3 DINING LOUNGE サザンダイニングラウンジ",
+  "phone": "03-5720-3399",
+  "savedAt": "2026-12-11",
+  "sns": "instagram",
+  "source": "instagram",
+  "tags": [
+   "ダイニングバー",
+   "恵比寿",
+   "個室",
+   "記念日"
+  ],
+  "thumbnail": ""
+ },
+ {
+  "address": "東京都中央区銀座2-4-12 ミキモトギンザ2 8F・9F",
+  "area": "東京・銀座",
+  "author": "koi_gantsu_tokyo",
+  "category": "food",
+  "hours": {
+   "備考": "ランチ平日11:30〜15:00（土日祝〜16:00）、ディナー17:30〜22:30（土日祝17:00〜）、8F BAR 17:00〜23:00",
+   "確認日": "2026-12-11"
+  },
+  "image": "",
+  "instagram_url": "https://www.instagram.com/reel/DgxffFwp7Qy/",
+  "lat": 35.673706,
+  "lng": 139.765884,
+  "memo": "吹き抜けと巨大ワインセラーが圧巻のイタリアン。銀座駅C8出口徒歩1分。ランチ¥5,000〜、ディナー¥10,000〜14,999。公式 https://www.huge.co.jp/service/restaurant/restaurant_dazzle/dazzle/ 。同リール5件目。座標は国土地理院ジオコーディング（銀座二丁目4番12号）",
+  "name": "RESTAURANT DAZZLE ダズル",
+  "phone": "03-5159-0991",
+  "savedAt": "2026-12-11",
+  "sns": "instagram",
+  "source": "instagram",
+  "tags": [
+   "イタリアン",
+   "銀座",
+   "ワインセラー",
+   "デート"
+  ],
+  "thumbnail": ""
+ },
+ {
+  "address": "東京都新宿区歌舞伎町2-14-5 新宿グランベルホテル13F",
+  "area": "東京・新宿",
+  "author": "koi_gantsu_tokyo",
+  "category": "food",
+  "hours": {
+   "備考": "月〜土17:00〜翌4:00、日曜・祝日14:00〜22:30",
+   "確認日": "2026-12-11"
+  },
+  "image": "",
+  "instagram_url": "https://www.instagram.com/reel/DgxffFwp7Qy/",
+  "lat": 35.696609,
+  "lng": 139.705276,
+  "memo": "歌舞伎町の中心、新宿グランベルホテル13階のルーフトップバー。新宿の夜景を一望できるテラス62席。東新宿駅徒歩4分。公式 https://www.granbellhotel.jp/shinjuku/restaurant/ 。同リール6件目（タイトルは5選だがテロップは6件）。座標は国土地理院ジオコーディング（歌舞伎町二丁目14番5号）",
+  "name": "roof top bar & terrace G",
+  "phone": "03-5155-2412",
+  "savedAt": "2026-12-11",
+  "sns": "instagram",
+  "source": "instagram",
+  "tags": [
+   "バー",
+   "ルーフトップ",
+   "新宿",
+   "夜景"
+  ],
+  "thumbnail": ""
+ },
+ {
+  "address": "兵庫県神戸市北区山田町小部字妙賀11-1",
+  "area": "兵庫・神戸市北区",
+  "author": "_kurochan_days_",
+  "category": "sauna",
+  "hours": {
+   "備考": "10:00〜24:00（最終受付23:00）、年中無休（メンテナンス休館あり）",
+   "確認日": "2026-12-11"
+  },
+  "image": "",
+  "instagram_url": "https://www.instagram.com/reel/Df_v2QuBCh2/",
+  "lat": 34.73518,
+  "lng": 135.160309,
+  "memo": "地下1100mの弱アルカリ性単純温泉「美肌の湯」と日本名水百選「宮水」。神戸最大級の庭園露天風呂（竹林・紅葉、定期的に男女入替）、オートロウリュのドライサウナ、スチームサウナ、岩盤浴4種、ハーブ浴（予約制¥4,500）。食事処「神戸温泉 創作ダイニング蒼」は食べログ食堂百名店。大人平日¥1,000・土日祝¥1,200、岩盤浴プラン¥2,000。三宮・谷上・鈴蘭台・北鈴蘭台から無料送迎バス、北鈴蘭台駅から徒歩約17分、無料駐車場250台。公式 https://suzurannoyu.jp/ 。座標は国土地理院ジオコーディング（山田町小部妙賀11番地）",
+  "name": "有馬街道温泉すずらんの湯",
+  "phone": "078-593-1126",
+  "savedAt": "2026-12-11",
+  "sns": "instagram",
+  "source": "instagram",
+  "tags": [
+   "温泉",
+   "サウナ",
+   "岩盤浴",
+   "露天風呂",
+   "神戸"
+  ],
+  "thumbnail": ""
+ },
+ {
+  "address": "宮崎県都城市菖蒲原町24-2-5 敷地内",
+  "area": "宮崎・都城市",
+  "author": "yuzuiro_gurumetabi",
+  "category": "food",
+  "hours": {
+   "備考": "15:00〜19:30（無くなり次第閉店）、定休日は日曜・祝日。予約受付9:00〜",
+   "確認日": "2026-12-11"
+  },
+  "image": "",
+  "instagram_url": "https://www.instagram.com/reel/Dfb8RMSz1pR/",
+  "lat": 31.7276,
+  "lng": 131.08461,
+  "memo": "新鮮な鶏料理のテイクアウト専門店。鶏レバ刺し・砂ズリ刺し・鶏ササミ刺し・種鶏モモたたき・霜降牛たたきなど刺し・たたきが豊富、400円〜。駐車場あり。店舗Instagram @kokorozashi.itibanndori。座標は国土地理院ジオコーディング（菖蒲原町24番）",
+  "name": "志・一番鶏",
+  "phone": "090-3986-4988",
+  "savedAt": "2026-12-11",
+  "sns": "instagram",
+  "source": "instagram",
+  "tags": [
+   "鶏料理",
+   "テイクアウト",
+   "刺し",
+   "たたき",
+   "都城"
+  ],
+  "thumbnail": ""
  }
 ]
