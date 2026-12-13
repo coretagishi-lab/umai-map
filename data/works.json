@@ -1,610 +1,619 @@
 [
  {
   "id": "work-01",
-  "title": "レッド・スパロー",
+  "image": "https://media.eiga.com/images/buzz/70417/df2f90c1b4016cf0/640.jpg",
+  "memo": "見放題はDisney+のみ（対象外）。Primeの見放題は終了した可能性が高い",
   "originalTitle": "Red Sparrow",
-  "year": 2018,
-  "image": "",
+  "savedAt": "2026-11-16",
+  "searchTerm": "レッド・スパロー",
   "services": {
    "dmm": "レンタル",
-   "prime": "なし",
-   "netflix": "なし"
+   "netflix": "なし",
+   "prime": "なし"
   },
-  "searchTerm": "レッド・スパロー",
-  "status": "見たい",
-  "url": "https://www.instagram.com/reel/DfwqmAUxWoJ/",
   "sns": "instagram",
-  "savedAt": "2026-11-16",
+  "status": "見たい",
   "tags": [],
-  "memo": "見放題はDisney+のみ（対象外）。Primeの見放題は終了した可能性が高い"
+  "title": "レッド・スパロー",
+  "url": "https://www.instagram.com/reel/DfwqmAUxWoJ/",
+  "year": 2018
  },
  {
   "id": "work-02",
-  "title": "悪魔を見た",
+  "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/91/I_Saw_the_Devil_film_poster.jpg/250px-I_Saw_the_Devil_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "memo": "U-NEXTでも見放題。DMMは情報が食い違い未確認",
   "originalTitle": "I Saw the Devil",
-  "year": 2010,
-  "image": "",
+  "savedAt": "2026-11-16",
+  "searchTerm": "悪魔を見た",
   "services": {
    "dmm": "なし",
-   "prime": "見放題",
-   "netflix": "なし"
+   "netflix": "なし",
+   "prime": "見放題"
   },
-  "searchTerm": "悪魔を見た",
-  "status": "見たい",
-  "url": "https://www.instagram.com/reel/DfrlkVtILBs/",
   "sns": "instagram",
-  "savedAt": "2026-11-16",
+  "status": "見たい",
   "tags": [],
-  "memo": "U-NEXTでも見放題。DMMは情報が食い違い未確認"
+  "title": "悪魔を見た",
+  "url": "https://www.instagram.com/reel/DfrlkVtILBs/",
+  "year": 2010
  },
  {
   "id": "work-03",
-  "title": "オオカミ狩り",
+  "image": "https://0.soompi.io/wp-content/uploads/2022/08/17152342/Project-Wolf-Hunting.jpeg",
+  "memo": "U-NEXT・FODでも見放題",
   "originalTitle": "Project Wolf Hunting",
-  "year": 2022,
-  "image": "",
+  "savedAt": "2026-11-16",
+  "searchTerm": "オオカミ狩り",
   "services": {
    "dmm": "見放題",
-   "prime": "見放題",
-   "netflix": "なし"
+   "netflix": "なし",
+   "prime": "見放題"
   },
-  "searchTerm": "オオカミ狩り",
-  "status": "見たい",
-  "url": "https://www.instagram.com/reel/DfxsydBRfTu/",
   "sns": "instagram",
-  "savedAt": "2026-11-16",
+  "status": "見たい",
   "tags": [],
-  "memo": "U-NEXT・FODでも見放題"
+  "title": "オオカミ狩り",
+  "url": "https://www.instagram.com/reel/DfxsydBRfTu/",
+  "year": 2022
  },
  {
   "id": "work-04",
-  "title": "ダーク・マテリアルズ / ライラと黄金の羅針盤",
+  "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4f/His_Dark_Materials_TV_Title_Card.png/250px-His_Dark_Materials_TV_Title_Card.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "memo": "TVドラマ全3シーズン。見放題はU-NEXTのみ（対象外）",
   "originalTitle": "His Dark Materials",
-  "year": 2019,
-  "image": "",
+  "savedAt": "2026-11-16",
+  "searchTerm": "ダーク・マテリアルズ",
   "services": {
    "dmm": "なし",
-   "prime": "レンタル",
-   "netflix": "なし"
+   "netflix": "なし",
+   "prime": "レンタル"
   },
-  "searchTerm": "ダーク・マテリアルズ",
-  "status": "見たい",
-  "url": "https://www.instagram.com/reel/De29Pg4hB_n/",
   "sns": "instagram",
-  "savedAt": "2026-11-16",
+  "status": "見たい",
   "tags": [],
-  "memo": "TVドラマ全3シーズン。見放題はU-NEXTのみ（対象外）"
+  "title": "ダーク・マテリアルズ / ライラと黄金の羅針盤",
+  "url": "https://www.instagram.com/reel/De29Pg4hB_n/",
+  "year": 2019
  },
  {
   "id": "work-05",
-  "title": "お嬢さん",
+  "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/a2/The_Handmaiden_film.png/250px-The_Handmaiden_film.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "memo": "U-NEXTでも見放題",
   "originalTitle": "The Handmaiden",
-  "year": 2016,
-  "image": "",
+  "savedAt": "2026-11-16",
+  "searchTerm": "お嬢さん",
   "services": {
    "dmm": "見放題",
-   "prime": "見放題",
-   "netflix": "なし"
+   "netflix": "なし",
+   "prime": "見放題"
   },
-  "searchTerm": "お嬢さん",
-  "status": "見たい",
-  "url": "https://www.instagram.com/reel/DfuwLupRBBC/",
   "sns": "instagram",
-  "savedAt": "2026-11-16",
+  "status": "見たい",
   "tags": [],
-  "memo": "U-NEXTでも見放題"
+  "title": "お嬢さん",
+  "url": "https://www.instagram.com/reel/DfuwLupRBBC/",
+  "year": 2016
  },
  {
   "id": "work-06",
-  "title": "イル・モストロ: フィレンツェの怪物",
+  "image": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/520/728/cg79mb22fa2tqb3fktk8gt3yq8o9/_.jpg",
+  "memo": "Netflixリミテッドシリーズ全4話",
   "originalTitle": "The Monster of Florence",
-  "year": 2025,
-  "image": "",
+  "savedAt": "2026-11-16",
+  "searchTerm": "イル・モストロ: フィレンツェの怪物",
   "services": {
    "dmm": "なし",
-   "prime": "なし",
-   "netflix": "見放題"
+   "netflix": "見放題",
+   "prime": "なし"
   },
-  "searchTerm": "イル・モストロ: フィレンツェの怪物",
-  "status": "見たい",
-  "url": "https://www.instagram.com/reel/DfBZjK7MMpw/",
   "sns": "instagram",
-  "savedAt": "2026-11-16",
+  "status": "見たい",
   "tags": [],
-  "memo": "Netflixリミテッドシリーズ全4話"
+  "title": "イル・モストロ: フィレンツェの怪物",
+  "url": "https://www.instagram.com/reel/DfBZjK7MMpw/",
+  "year": 2025
  },
  {
   "id": "work-07",
-  "title": "ランバージャック・マン",
+  "image": "https://upload.wikimedia.org/wikipedia/en/f/f1/Lumberjack_Man_%282015%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "memo": "日本では配信自体なし（輸入盤DVDのみ）",
   "originalTitle": "Lumberjack Man",
-  "year": 2015,
-  "image": "",
+  "savedAt": "2026-11-16",
+  "searchTerm": "ランバージャック・マン",
   "services": {
    "dmm": "なし",
-   "prime": "なし",
-   "netflix": "なし"
+   "netflix": "なし",
+   "prime": "なし"
   },
-  "searchTerm": "ランバージャック・マン",
-  "status": "見たい",
-  "url": "https://www.instagram.com/reel/DeZxbSsTwCE/",
   "sns": "instagram",
-  "savedAt": "2026-11-16",
+  "status": "見たい",
   "tags": [],
-  "memo": "日本では配信自体なし（輸入盤DVDのみ）"
+  "title": "ランバージャック・マン",
+  "url": "https://www.instagram.com/reel/DeZxbSsTwCE/",
+  "year": 2015
  },
  {
   "id": "work-08",
-  "title": "中国の詐欺园区ショートドラマ（タイトル未確定）",
-  "originalTitle": "",
-  "year": null,
   "image": "",
+  "memo": "タイトル未確定。候補は《被骗园区：我孤注一掷》。日本の3サービスでは視聴不可",
+  "originalTitle": "",
+  "savedAt": "2026-11-16",
+  "searchTerm": "",
   "services": {
    "dmm": "なし",
-   "prime": "なし",
-   "netflix": "なし"
+   "netflix": "なし",
+   "prime": "なし"
   },
-  "searchTerm": "",
-  "status": "見たい",
-  "url": "https://www.instagram.com/reel/DcKeBQ_BLzR/",
   "sns": "instagram",
-  "savedAt": "2026-11-16",
+  "status": "見たい",
   "tags": [],
-  "memo": "タイトル未確定。候補は《被骗园区：我孤注一掷》。日本の3サービスでは視聴不可"
+  "title": "中国の詐欺园区ショートドラマ（タイトル未確定）",
+  "url": "https://www.instagram.com/reel/DcKeBQ_BLzR/",
+  "year": null
  },
  {
   "id": "work-09",
-  "title": "テレーズ 情欲に溺れて",
+  "image": "https://m.media-amazon.com/images/I/519lgu4tRlL._SX152_.jpg",
+  "memo": "Primeは情報が食い違い未確認。U-NEXT・Huluでも見放題",
   "originalTitle": "In Secret",
-  "year": 2013,
-  "image": "",
+  "savedAt": "2026-11-16",
+  "searchTerm": "テレーズ 情欲に溺れて",
   "services": {
    "dmm": "見放題",
-   "prime": "不明",
-   "netflix": "なし"
+   "netflix": "なし",
+   "prime": "不明"
   },
-  "searchTerm": "テレーズ 情欲に溺れて",
-  "status": "見たい",
-  "url": "https://www.instagram.com/reel/DfMpTZ5tCyR/",
   "sns": "instagram",
-  "savedAt": "2026-11-16",
+  "status": "見たい",
   "tags": [],
-  "memo": "Primeは情報が食い違い未確認。U-NEXT・Huluでも見放題"
+  "title": "テレーズ 情欲に溺れて",
+  "url": "https://www.instagram.com/reel/DfMpTZ5tCyR/",
+  "year": 2013
  },
  {
   "id": "work-10",
-  "title": "パラレル 多次元世界",
+  "image": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/1xyxzrk4hlk8ab7s60jlfx15v4dv/_.jpg",
+  "memo": "U-NEXT・Hulu・FOD等でも見放題",
   "originalTitle": "Parallel",
-  "year": 2018,
-  "image": "",
+  "savedAt": "2026-11-16",
+  "searchTerm": "パラレル 多次元世界",
   "services": {
    "dmm": "見放題",
-   "prime": "見放題",
-   "netflix": "なし"
+   "netflix": "なし",
+   "prime": "見放題"
   },
-  "searchTerm": "パラレル 多次元世界",
-  "status": "見たい",
-  "url": "https://www.instagram.com/reel/Ddq1cRVNCyW/",
   "sns": "instagram",
-  "savedAt": "2026-11-16",
+  "status": "見たい",
   "tags": [],
-  "memo": "U-NEXT・Hulu・FOD等でも見放題"
+  "title": "パラレル 多次元世界",
+  "url": "https://www.instagram.com/reel/Ddq1cRVNCyW/",
+  "year": 2018
  },
  {
   "id": "work-11",
-  "title": "レイプ・ザ・ビースト",
+  "image": "https://upload.wikimedia.org/wikipedia/en/4/45/Even_Lambs_Have_Teeth_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "memo": "視聴手段はTSUTAYA DISCASの宅配DVDレンタルのみ",
   "originalTitle": "Even Lambs Have Teeth",
-  "year": 2015,
-  "image": "",
+  "savedAt": "2026-11-17",
+  "searchTerm": "レイプ・ザ・ビースト",
   "services": {
    "dmm": "なし",
-   "prime": "なし",
-   "netflix": "なし"
+   "netflix": "なし",
+   "prime": "なし"
   },
-  "searchTerm": "レイプ・ザ・ビースト",
-  "status": "見たい",
-  "url": "https://www.instagram.com/reel/DcWD6v7xc_T/",
   "sns": "instagram",
-  "savedAt": "2026-11-17",
+  "status": "見たい",
   "tags": [],
-  "memo": "視聴手段はTSUTAYA DISCASの宅配DVDレンタルのみ"
+  "title": "レイプ・ザ・ビースト",
+  "url": "https://www.instagram.com/reel/DcWD6v7xc_T/",
+  "year": 2015
  },
  {
   "id": "work-12",
-  "title": "オールド・ガード",
+  "image": "https://upload.wikimedia.org/wikipedia/en/0/02/The_Old_Guard_2020_film_poster.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+  "memo": "Netflixオリジナル映画。続編もNetflixで配信",
   "originalTitle": "The Old Guard",
-  "year": 2020,
-  "image": "",
+  "savedAt": "2026-11-17",
+  "searchTerm": "オールド・ガード",
   "services": {
    "dmm": "なし",
-   "prime": "なし",
-   "netflix": "見放題"
+   "netflix": "見放題",
+   "prime": "なし"
   },
-  "searchTerm": "オールド・ガード",
-  "status": "見たい",
-  "url": "https://www.instagram.com/reel/Dfl7_CgKpOW/",
   "sns": "instagram",
-  "savedAt": "2026-11-17",
+  "status": "見たい",
   "tags": [],
-  "memo": "Netflixオリジナル映画。続編もNetflixで配信"
+  "title": "オールド・ガード",
+  "url": "https://www.instagram.com/reel/Dfl7_CgKpOW/",
+  "year": 2020
  },
  {
   "id": "work-13",
-  "title": "インモラル・ゲーム 淫らな遊戯",
+  "image": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/6h1p68xr2wc91ee4gvaacsl8sm1j/_.jpg",
+  "memo": "U-NEXTでも見放題",
   "originalTitle": "We (Wij)",
-  "year": 2018,
-  "image": "",
+  "savedAt": "2026-11-18",
+  "searchTerm": "インモラル・ゲーム",
   "services": {
    "dmm": "見放題",
-   "prime": "レンタル",
-   "netflix": "なし"
+   "netflix": "なし",
+   "prime": "レンタル"
   },
-  "searchTerm": "インモラル・ゲーム",
-  "status": "見たい",
-  "url": "https://www.instagram.com/reel/Df2mKjUtKts/",
   "sns": "instagram",
-  "savedAt": "2026-11-18",
+  "status": "見たい",
   "tags": [],
-  "memo": "U-NEXTでも見放題"
+  "title": "インモラル・ゲーム 淫らな遊戯",
+  "url": "https://www.instagram.com/reel/Df2mKjUtKts/",
+  "year": 2018
  },
  {
   "id": "work-14",
-  "title": "グランド・アーミー",
+  "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/46/Grand_Army_%28TV_series%29_Title_Card.png/250px-Grand_Army_%28TV_series%29_Title_Card.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "memo": "Netflixシリーズ全9話（1シーズンで終了）",
   "originalTitle": "Grand Army",
-  "year": 2020,
-  "image": "",
+  "savedAt": "2026-11-18",
+  "searchTerm": "グランド・アーミー",
   "services": {
    "dmm": "なし",
-   "prime": "なし",
-   "netflix": "見放題"
+   "netflix": "見放題",
+   "prime": "なし"
   },
-  "searchTerm": "グランド・アーミー",
-  "status": "見たい",
-  "url": "https://www.instagram.com/reel/Df2gSsQgatc/",
   "sns": "instagram",
-  "savedAt": "2026-11-18",
+  "status": "見たい",
   "tags": [],
-  "memo": "Netflixシリーズ全9話（1シーズンで終了）"
+  "title": "グランド・アーミー",
+  "url": "https://www.instagram.com/reel/Df2gSsQgatc/",
+  "year": 2020
  },
  {
   "id": "work-15",
-  "title": "マーターズ",
+  "image": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/1mvknr7kcm79va0pif2k7sr0avsd/_.jpg",
+  "memo": "2008年の原版。2015年にハリウッドリメイクあり",
   "originalTitle": "Martyrs",
-  "year": 2008,
-  "image": "",
+  "savedAt": "2026-11-21",
+  "searchTerm": "マーターズ",
   "services": {
    "dmm": "なし",
-   "prime": "見放題",
-   "netflix": "なし"
+   "netflix": "なし",
+   "prime": "見放題"
   },
-  "searchTerm": "マーターズ",
-  "status": "見たい",
-  "url": "https://www.instagram.com/reel/Df9xfmLtDz2/",
   "sns": "instagram",
-  "savedAt": "2026-11-21",
+  "status": "見たい",
   "tags": [],
-  "memo": "2008年の原版。2015年にハリウッドリメイクあり"
+  "title": "マーターズ",
+  "url": "https://www.instagram.com/reel/Df9xfmLtDz2/",
+  "year": 2008
  },
  {
   "id": "work-16",
-  "title": "BURN／バーン",
+  "image": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/8tmrs1ta7g0x0er9wzee56tyhr0c/_.jpg",
+  "memo": "ガソリンスタンド強盗スリラー。日本劇場未公開。本人の3サービスでは配信確認できず（日本ではU-NEXT配信・DVD発売済み）",
   "originalTitle": "Burn",
-  "year": 2019,
-  "image": "",
+  "savedAt": "2026-12-02",
+  "searchTerm": "BURN バーン",
   "services": {
    "dmm": "なし",
-   "prime": "なし",
-   "netflix": "なし"
+   "netflix": "なし",
+   "prime": "なし"
   },
-  "searchTerm": "BURN バーン",
-  "status": "見たい",
-  "url": "https://www.instagram.com/reel/DfHhDvchJss/",
   "sns": "instagram",
-  "savedAt": "2026-12-02",
+  "status": "見たい",
   "tags": [],
-  "memo": "ガソリンスタンド強盗スリラー。日本劇場未公開。本人の3サービスでは配信確認できず（日本ではU-NEXT配信・DVD発売済み）"
+  "title": "BURN／バーン",
+  "url": "https://www.instagram.com/reel/DfHhDvchJss/",
+  "year": 2019
  },
  {
   "id": "work-17",
-  "title": "兇手一族の末息子は五大魔王の力を宿して回帰する",
+  "image": "https://prcdn.freetls.fastly.net/release_image/3707/944/3707-944-018ea3e1f09dc4ba5649076e8238189c-828x1170.jpg?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff",
+  "memo": "映画ではなくピッコマのSMARTOON（縦読みマンガ）。見る場所はピッコマ",
   "originalTitle": "",
-  "year": null,
-  "image": "",
+  "savedAt": "2026-12-02",
+  "searchTerm": "",
   "services": {
    "dmm": "なし",
-   "prime": "なし",
-   "netflix": "なし"
+   "netflix": "なし",
+   "prime": "なし"
   },
-  "searchTerm": "",
-  "status": "見たい",
-  "url": "https://www.instagram.com/reel/DgcSkwGjBuw/",
   "sns": "instagram",
-  "savedAt": "2026-12-02",
+  "status": "見たい",
   "tags": [
    "マンガ"
   ],
-  "memo": "映画ではなくピッコマのSMARTOON（縦読みマンガ）。見る場所はピッコマ"
+  "title": "兇手一族の末息子は五大魔王の力を宿して回帰する",
+  "url": "https://www.instagram.com/reel/DgcSkwGjBuw/",
+  "year": null
  },
  {
   "id": "work-18",
-  "title": "TO BE HERO X",
+  "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/16/To_be_Hero_X_key_art.png/250px-To_be_Hero_X_key_art.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "memo": "日中共同制作のヒーローアニメ全24話。本人の3サービス全部で見放題",
   "originalTitle": "TO BE HERO X",
-  "year": 2025,
-  "image": "",
+  "savedAt": "2026-12-03",
+  "searchTerm": "TO BE HERO X",
   "services": {
    "dmm": "見放題",
-   "prime": "見放題",
-   "netflix": "見放題"
+   "netflix": "見放題",
+   "prime": "見放題"
   },
-  "searchTerm": "TO BE HERO X",
-  "status": "見たい",
-  "url": "https://www.instagram.com/reel/DeJ-R1Bxm5n/",
   "sns": "instagram",
-  "savedAt": "2026-12-03",
+  "status": "見たい",
   "tags": [
    "アニメ"
   ],
-  "memo": "日中共同制作のヒーローアニメ全24話。本人の3サービス全部で見放題"
+  "title": "TO BE HERO X",
+  "url": "https://www.instagram.com/reel/DeJ-R1Bxm5n/",
+  "year": 2025
  },
  {
   "id": "work-19",
-  "title": "ピンク髪の女性警察官の潜入捜査もの（タイトル未特定）",
-  "originalTitle": "",
-  "year": null,
   "image": "",
+  "memo": "タイトル未特定。ヒンディー語要約リールで見たアジア映画（縦型ショートドラマの可能性）。配信は未調査",
+  "originalTitle": "",
+  "savedAt": "2026-12-03",
+  "searchTerm": "",
   "services": {
    "dmm": "なし",
-   "prime": "なし",
-   "netflix": "なし"
+   "netflix": "なし",
+   "prime": "なし"
   },
-  "searchTerm": "",
-  "status": "見たい",
-  "url": "https://www.instagram.com/reel/Dgc0sDJyv31/",
   "sns": "instagram",
-  "savedAt": "2026-12-03",
+  "status": "見たい",
   "tags": [],
-  "memo": "タイトル未特定。ヒンディー語要約リールで見たアジア映画（縦型ショートドラマの可能性）。配信は未調査"
+  "title": "ピンク髪の女性警察官の潜入捜査もの（タイトル未特定）",
+  "url": "https://www.instagram.com/reel/Dgc0sDJyv31/",
+  "year": null
  },
  {
   "id": "work-20",
-  "title": "映画館の客席で男性が女性に言い寄る実写映画（タイトル未特定）",
-  "originalTitle": "",
-  "year": null,
   "image": "",
+  "memo": "タイトル未特定。映画館の客席で男性が女性に言い寄る場面の実写映画切り抜き。配信は未調査",
+  "originalTitle": "",
+  "savedAt": "2026-12-03",
+  "searchTerm": "",
   "services": {
    "dmm": "なし",
-   "prime": "なし",
-   "netflix": "なし"
+   "netflix": "なし",
+   "prime": "なし"
   },
-  "searchTerm": "",
-  "status": "見たい",
-  "url": "https://www.instagram.com/reel/Dgcehxbi-_--/",
   "sns": "instagram",
-  "savedAt": "2026-12-03",
+  "status": "見たい",
   "tags": [],
-  "memo": "タイトル未特定。映画館の客席で男性が女性に言い寄る場面の実写映画切り抜き。配信は未調査"
+  "title": "映画館の客席で男性が女性に言い寄る実写映画（タイトル未特定）",
+  "url": "https://www.instagram.com/reel/Dgcehxbi-_--/",
+  "year": null
  },
  {
   "id": "work-21",
-  "title": "TANK CHAIR -戦車椅子-",
+  "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/b9/Tank_Chair_volume_1_cover.jpg/250px-Tank_Chair_volume_1_cover.jpg",
+  "memo": "TVアニメ。毎週日曜TOKYO MX・BS11ほかにて放送中、Prime Videoで見放題最速配信",
   "originalTitle": "TANK CHAIR",
-  "year": 2026,
-  "image": "",
+  "savedAt": "2026-12-05",
+  "searchTerm": "戦車椅子",
   "services": {
    "dmm": "なし",
-   "prime": "見放題",
-   "netflix": "なし"
+   "netflix": "なし",
+   "prime": "見放題"
   },
-  "searchTerm": "戦車椅子",
-  "status": "見たい",
-  "url": "https://www.instagram.com/reel/DgZR-2rzRm1/",
   "sns": "instagram",
-  "savedAt": "2026-12-05",
+  "status": "見たい",
   "tags": [
    "アニメ"
   ],
-  "memo": "TVアニメ。毎週日曜TOKYO MX・BS11ほかにて放送中、Prime Videoで見放題最速配信"
+  "title": "TANK CHAIR -戦車椅子-",
+  "url": "https://www.instagram.com/reel/DgZR-2rzRm1/",
+  "year": 2026
  },
  {
   "id": "work-22",
-  "title": "PSYREN -サイレン-",
+  "image": "https://upload.wikimedia.org/wikipedia/en/c/cc/Psyren_vol._1.png",
+  "memo": "岩代俊明のジャンプ漫画（2008〜2010連載）が完結から16年越しにアニメ化。2026年10月5日放送開始、TOKYO MX毎週月曜23:00。DMM TV・Prime Videoで見放題、Netflixなし",
   "originalTitle": "PSYREN",
-  "year": 2026,
-  "image": "",
+  "savedAt": "2026-12-05",
+  "searchTerm": "PSYREN サイレン",
   "services": {
    "dmm": "見放題",
-   "prime": "見放題",
-   "netflix": "なし"
+   "netflix": "なし",
+   "prime": "見放題"
   },
-  "searchTerm": "PSYREN サイレン",
-  "status": "見たい",
-  "url": "https://www.instagram.com/reel/DeI3ldjoulY/",
   "sns": "instagram",
-  "savedAt": "2026-12-05",
+  "status": "見たい",
   "tags": [
    "アニメ"
   ],
-  "memo": "岩代俊明のジャンプ漫画（2008〜2010連載）が完結から16年越しにアニメ化。2026年10月5日放送開始、TOKYO MX毎週月曜23:00。DMM TV・Prime Videoで見放題、Netflixなし"
+  "title": "PSYREN -サイレン-",
+  "url": "https://www.instagram.com/reel/DeI3ldjoulY/",
+  "year": 2026
  },
  {
   "id": "work-23",
-  "title": "私が、生きる肌",
+  "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/28/Theskinilivein-poster.png/250px-Theskinilivein-poster.png",
+  "memo": "ペドロ・アルモドバル監督、アントニオ・バンデラス主演のサスペンス。形成外科医が復讐のために男を監禁し性転換手術と人工皮膚移植を施す物語。本人の3サービスでは配信なし、TSUTAYA DISCASの宅配レンタルのみ（2026-11時点の調査）",
   "originalTitle": "La piel que habito（The Skin I Live In）",
-  "year": 2011,
-  "image": "",
+  "savedAt": "2026-12-05",
+  "searchTerm": "私が、生きる肌",
   "services": {
    "dmm": "なし",
-   "prime": "なし",
-   "netflix": "なし"
+   "netflix": "なし",
+   "prime": "なし"
   },
-  "searchTerm": "私が、生きる肌",
-  "status": "見たい",
-  "url": "https://www.instagram.com/reel/DghaoGyizK3/",
   "sns": "instagram",
-  "savedAt": "2026-12-05",
+  "status": "見たい",
   "tags": [
    "映画",
    "スペイン"
   ],
-  "memo": "ペドロ・アルモドバル監督、アントニオ・バンデラス主演のサスペンス。形成外科医が復讐のために男を監禁し性転換手術と人工皮膚移植を施す物語。本人の3サービスでは配信なし、TSUTAYA DISCASの宅配レンタルのみ（2026-11時点の調査）"
+  "title": "私が、生きる肌",
+  "url": "https://www.instagram.com/reel/DghaoGyizK3/",
+  "year": 2011
  },
  {
   "id": "work-24",
-  "title": "レベル16 服従の少女たち",
+  "image": "https://upload.wikimedia.org/wikipedia/en/thumb/7/73/Level_16_%282018_film_poster%29.jpg/220px-Level_16_%282018_film_poster%29.jpg",
+  "memo": "カナダのディストピア・スリラー。外界から遮断された寄宿学校で「清潔」と「服従」を教え込まれる少女たち。毎晩飲まされるビタミン剤をやめた少女が施設の真実に気づく。本人の3サービスでは配信なし、TSUTAYA DISCASの宅配レンタルのみ（2026-11時点の調査）",
   "originalTitle": "Level 16",
-  "year": 2018,
-  "image": "",
+  "savedAt": "2026-12-05",
+  "searchTerm": "レベル16 服従の少女たち",
   "services": {
    "dmm": "なし",
-   "prime": "なし",
-   "netflix": "なし"
+   "netflix": "なし",
+   "prime": "なし"
   },
-  "searchTerm": "レベル16 服従の少女たち",
-  "status": "見たい",
-  "url": "https://www.instagram.com/reel/Dd5b4nGSOmS/",
   "sns": "instagram",
-  "savedAt": "2026-12-05",
+  "status": "見たい",
   "tags": [
    "映画",
    "カナダ",
    "スリラー"
   ],
-  "memo": "カナダのディストピア・スリラー。外界から遮断された寄宿学校で「清潔」と「服従」を教え込まれる少女たち。毎晩飲まされるビタミン剤をやめた少女が施設の真実に気づく。本人の3サービスでは配信なし、TSUTAYA DISCASの宅配レンタルのみ（2026-11時点の調査）"
+  "title": "レベル16 服従の少女たち",
+  "url": "https://www.instagram.com/reel/Dd5b4nGSOmS/",
+  "year": 2018
  },
  {
   "id": "work-25",
-  "title": "ディスクロージャー・デイ",
+  "image": "https://upload.wikimedia.org/wikipedia/en/c/c3/Disclosure_Day_poster.jpg",
+  "memo": "スティーヴン・スピルバーグ監督のUFO映画。2026年12月時点で劇場公開中（配信はまだなし）。本人が「みたい」と共有",
   "originalTitle": "Disclosure Day",
-  "year": 2026,
-  "image": "",
+  "savedAt": "2026-12-05",
+  "searchTerm": "ディスクロージャー・デイ",
   "services": {
    "dmm": "なし",
-   "prime": "なし",
-   "netflix": "なし"
+   "netflix": "なし",
+   "prime": "なし"
   },
-  "searchTerm": "ディスクロージャー・デイ",
-  "status": "見たい",
-  "url": "https://www.instagram.com/reel/DeOq5ACR2Ig/",
   "sns": "instagram",
-  "savedAt": "2026-12-05",
+  "status": "見たい",
   "tags": [
    "映画",
    "SF"
   ],
-  "memo": "スティーヴン・スピルバーグ監督のUFO映画。2026年12月時点で劇場公開中（配信はまだなし）。本人が「みたい」と共有"
+  "title": "ディスクロージャー・デイ",
+  "url": "https://www.instagram.com/reel/DeOq5ACR2Ig/",
+  "year": 2026
  },
  {
   "id": "work-26",
-  "title": "春夏秋冬代行者 春の舞",
+  "image": "https://4seasons-anime.com/site/assets/img/book/book_01.jpg",
+  "memo": "暁佳奈（『ヴァイオレット・エヴァーガーデン』）原作。四季を運ぶ「代行者」たちの物語で、春の代行者とその護衛が主人公。2026年3月放送開始。本人の3サービス全部で見放題。本人が「みたい」と共有",
   "originalTitle": "Agents of the Four Seasons: Dance of Spring",
-  "year": 2026,
-  "image": "",
+  "savedAt": "2026-12-05",
+  "searchTerm": "春夏秋冬代行者 春の舞",
   "services": {
    "dmm": "見放題",
-   "prime": "見放題",
-   "netflix": "見放題"
+   "netflix": "見放題",
+   "prime": "見放題"
   },
-  "searchTerm": "春夏秋冬代行者 春の舞",
-  "status": "見たい",
-  "url": "https://www.instagram.com/reel/DZ4geRusIrh/",
   "sns": "instagram",
-  "savedAt": "2026-12-05",
+  "status": "見たい",
   "tags": [
    "アニメ",
    "ファンタジー"
   ],
-  "memo": "暁佳奈（『ヴァイオレット・エヴァーガーデン』）原作。四季を運ぶ「代行者」たちの物語で、春の代行者とその護衛が主人公。2026年3月放送開始。本人の3サービス全部で見放題。本人が「みたい」と共有"
+  "title": "春夏秋冬代行者 春の舞",
+  "url": "https://www.instagram.com/reel/DZ4geRusIrh/",
+  "year": 2026
  },
  {
+  "addedAt": "2026-12-06",
   "id": "work-27",
+  "memo": "2019年・アメリカ。実話ベース。化学メーカー・デュポン社のPFOA（PFAS）汚染隠蔽に、企業弁護士ロブ・ビロットが一人で挑んだ環境訴訟の物語。監督トッド・ヘインズ、主演マーク・ラファロ。配信：Prime Videoはレンタル／DMM TVはレンタル（見放題はU-NEXT・Hulu）。Netflixなし。日本語検索語「ダーク・ウォーターズ」",
   "title": "ダーク・ウォーターズ 巨大企業が恐れた男",
   "type": "映画",
   "url": "https://www.instagram.com/reel/DetbiwwPw2L/",
-  "addedAt": "2026-12-06",
-  "memo": "2019年・アメリカ。実話ベース。化学メーカー・デュポン社のPFOA（PFAS）汚染隠蔽に、企業弁護士ロブ・ビロットが一人で挑んだ環境訴訟の物語。監督トッド・ヘインズ、主演マーク・ラファロ。配信：Prime Videoはレンタル／DMM TVはレンタル（見放題はU-NEXT・Hulu）。Netflixなし。日本語検索語「ダーク・ウォーターズ」"
+  "image": "https://media.eiga.com/images/movie/92287/photo/8421bc1d78f34c8a/640.jpg"
  },
  {
+  "addedAt": "2026-12-06",
   "id": "work-28",
+  "memo": "2025年・アメリカ。豪邸に住み込みで雇われた家政婦ミリーと、様子のおかしい雇い主一家を描くシークレット・サスペンス（ネタバレ厳禁系）。監督ポール・フェイグ、出演シドニー・スウィーニー、アマンダ・セイフライド。原作はフリーダ・マクファデン『ハウスメイド』（ハヤカワ・ミステリ文庫）。日本では2026年11月27日劇場公開、配信はまだなし",
   "title": "ハウスメイド",
   "type": "映画",
   "url": "https://www.instagram.com/reel/Dfn_ONCB9HK/",
-  "addedAt": "2026-12-06",
-  "memo": "2025年・アメリカ。豪邸に住み込みで雇われた家政婦ミリーと、様子のおかしい雇い主一家を描くシークレット・サスペンス（ネタバレ厳禁系）。監督ポール・フェイグ、出演シドニー・スウィーニー、アマンダ・セイフライド。原作はフリーダ・マクファデン『ハウスメイド』（ハヤカワ・ミステリ文庫）。日本では2026年11月27日劇場公開、配信はまだなし"
+  "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/b/ba/The_Housemaid_%282025_film_poster%29.jpeg/250px-The_Housemaid_%282025_film_poster%29.jpeg"
  },
  {
+  "country": "中国",
   "id": "work-29",
+  "memo": "中国アニメ（ドンファ）。妖魔に育てられた人間の少年・李熊猫が、師の命で妖族を滅ぼした3人の仇を討つ旅に出る武侠×SFアクション。全18話（各18〜20分）、2026年7月29日配信開始。監督は『蒼蘭訣』の王シン、総作画監督は『呪術廻戦』の西井輝実。配信は iQIYI 独占（日本語字幕あり）。DMM TV・Prime Video・Netflix では配信なし。リールのキャプションには Crunchyroll とあったが実際は iQIYI",
+  "savedAt": "2026-12-06",
+  "status": "未視聴",
   "title": "Raised by Demons: Panda Li（李熊猫）",
   "type": "anime",
-  "year": 2026,
-  "country": "中国",
-  "status": "未視聴",
-  "memo": "中国アニメ（ドンファ）。妖魔に育てられた人間の少年・李熊猫が、師の命で妖族を滅ぼした3人の仇を討つ旅に出る武侠×SFアクション。全18話（各18〜20分）、2026年7月29日配信開始。監督は『蒼蘭訣』の王シン、総作画監督は『呪術廻戦』の西井輝実。配信は iQIYI 独占（日本語字幕あり）。DMM TV・Prime Video・Netflix では配信なし。リールのキャプションには Crunchyroll とあったが実際は iQIYI",
   "url": "https://www.instagram.com/reel/DfuzQLgRod8/",
-  "savedAt": "2026-12-06"
+  "year": 2026,
+  "image": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211220-fkWS8gCM2rA5.png"
  },
  {
+  "country": "韓国",
   "id": "work-30",
+  "memo": "韓国の武侠ウェブトゥーン（原作はWoogackのウェブ小説、作画INKYO、REDICE Studio）。孤児のピョ・ウォルが謎の組織にさらわれ、300人の子供たちと共に暗殺者として育てられる過酷な日々から這い上がるダーク武侠アクション。日本ではピッコマで『死神漂月〜暗闇からの刺客〜』として配信中",
+  "savedAt": "2026-12-06",
+  "status": "未読",
   "title": "死神漂月〜暗闇からの刺客〜（Reaper of the Drifting Moon）",
   "type": "manga",
-  "year": 2022,
-  "country": "韓国",
-  "status": "未読",
-  "memo": "韓国の武侠ウェブトゥーン（原作はWoogackのウェブ小説、作画INKYO、REDICE Studio）。孤児のピョ・ウォルが謎の組織にさらわれ、300人の子供たちと共に暗殺者として育てられる過酷な日々から這い上がるダーク武侠アクション。日本ではピッコマで『死神漂月〜暗闇からの刺客〜』として配信中",
   "url": "https://www.instagram.com/reel/DflyhiRPmfN/",
-  "savedAt": "2026-12-06"
+  "year": 2022,
+  "image": "https://manhwave.com/wp-content/uploads/mwcov/153432.webp"
  },
  {
+  "country": "日本",
   "id": "work-31",
+  "memo": "TVアニメ『いせれべ』の第2期。2027年1月よりTOKYO MX・BS11ほかで放送開始。配信サービスは未発表（2026年12月時点）。1期（2023年・全13話）と2026年3月放送のTVスペシャル（拳聖編）の続きで、剣聖イリスとの御前試合が描かれる。原作は美紅のライトノベル（ファンタジア文庫）、制作はミルパンセ",
+  "savedAt": "2026-12-07",
+  "status": "未視聴",
   "title": "異世界でチート能力を手にした俺は、現実世界をも無双する 2nd Season（いせれべ）",
   "type": "anime",
-  "year": 2027,
-  "country": "日本",
-  "status": "未視聴",
-  "memo": "TVアニメ『いせれべ』の第2期。2027年1月よりTOKYO MX・BS11ほかで放送開始。配信サービスは未発表（2026年12月時点）。1期（2023年・全13話）と2026年3月放送のTVスペシャル（拳聖編）の続きで、剣聖イリスとの御前試合が描かれる。原作は美紅のライトノベル（ファンタジア文庫）、制作はミルパンセ",
   "url": "https://www.instagram.com/reel/DegpVERxChH/",
-  "savedAt": "2026-12-07"
+  "year": 2027,
+  "image": "https://img2.animatetimes.com/2026/10/ad828d5ff93b4cb9bb1cad6b389c0b1b6ad09473e0e530_22507828_fde824dd16a976f98117bf64da56cd9b29bcd5b0.jpg"
  },
  {
+  "country": "韓国",
   "id": "work-32",
+  "memo": "ピッコマANIME（アプリ専用、全10話）。原作は韓国のウェブトゥーン『回帰した天才プレイヤーの神話級武器創造』。魔力不能の錬金術師・扇和也が、地球滅亡の日に賢者の石を錬成して命を落とすも、11年前に回帰。新たな能力を手に人生をやり直す回帰ファンタジー。マンガ版もピッコマで配信中",
+  "savedAt": "2026-12-07",
+  "status": "未視聴",
   "title": "回帰したら天才錬金術師",
   "type": "anime",
-  "year": 2026,
-  "country": "韓国",
-  "status": "未視聴",
-  "memo": "ピッコマANIME（アプリ専用、全10話）。原作は韓国のウェブトゥーン『回帰した天才プレイヤーの神話級武器創造』。魔力不能の錬金術師・扇和也が、地球滅亡の日に賢者の石を錬成して命を落とすも、11年前に回帰。新たな能力を手に人生をやり直す回帰ファンタジー。マンガ版もピッコマで配信中",
   "url": "https://www.instagram.com/reel/DfhSFuwDGPH/",
-  "savedAt": "2026-12-07"
+  "year": 2026,
+  "image": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx188800-1LiGcXkopA39.jpg"
  },
  {
+  "country": "日本",
   "id": "work-33",
+  "memo": "渡嘉敷拓馬の漫画（講談社・コミックDAYS連載）。施設で育ち、100mを9秒58台で走るなど世界記録級の身体能力を持つ少年が主人公のバトルアクション",
+  "savedAt": "2026-12-07",
+  "status": "未読",
   "title": "LILI-MEN",
   "type": "manga",
-  "year": null,
-  "country": "日本",
-  "status": "未読",
-  "memo": "渡嘉敷拓馬の漫画（講談社・コミックDAYS連載）。施設で育ち、100mを9秒58台で走るなど世界記録級の身体能力を持つ少年が主人公のバトルアクション",
   "url": "https://www.instagram.com/p/DgPlNTPsNc8/",
-  "savedAt": "2026-12-07"
+  "year": null,
+  "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/9d/Lili-Men_volume_1_cover.jpg/250px-Lili-Men_volume_1_cover.jpg"
  },
  {
+  "country": "日本",
   "id": "work-34",
+  "memo": "西川美和監督最新作。戦後の東京で、生き延びるために性別を隠し少年として生きる12歳の琴子（小八重葵美）と、元教師・曽根（二階堂ふみ）の再生の物語。2026年10月16日公開、劇場公開中で配信はまだなし",
+  "savedAt": "2026-12-08",
+  "status": "未視聴",
   "title": "わたしの知らない子どもたち",
   "type": "movie",
-  "year": 2026,
-  "country": "日本",
-  "status": "未視聴",
-  "memo": "西川美和監督最新作。戦後の東京で、生き延びるために性別を隠し少年として生きる12歳の琴子（小八重葵美）と、元教師・曽根（二階堂ふみ）の再生の物語。2026年10月16日公開、劇場公開中で配信はまだなし",
   "url": "https://www.instagram.com/reel/DfWmmtjRF0o/",
-  "savedAt": "2026-12-08"
+  "year": 2026,
+  "image": "https://media.eiga.com/images/buzz/128361/7ed12506080cd9a7/640.jpg"
  },
  {
+  "country": "日本",
   "id": "work-35",
+  "memo": "吉田恵輔監督。15年前の花火遊びでアパートを全焼させた少年2人（磯村勇斗・末澤誠也）の前に、妻子を失った被害者（綾野剛）が現れ「赦し」を告げる。人間ドラマ。2026年10月16日公開、劇場公開中で配信なし",
+  "savedAt": "2026-12-08",
+  "status": "未視聴",
   "title": "mentor",
   "type": "movie",
-  "year": 2026,
-  "country": "日本",
-  "status": "未視聴",
-  "memo": "吉田恵輔監督。15年前の花火遊びでアパートを全焼させた少年2人（磯村勇斗・末澤誠也）の前に、妻子を失った被害者（綾野剛）が現れ「赦し」を告げる。人間ドラマ。2026年10月16日公開、劇場公開中で配信なし",
   "url": "https://www.instagram.com/reel/DfHiLSyAQKa/",
-  "savedAt": "2026-12-08"
+  "year": 2026,
+  "image": "https://mentor-movie.jp/assets/images/top/pic1.jpg"
  }
 ]
