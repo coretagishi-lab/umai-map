@@ -11,6 +11,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
+import { wantToYen } from './yen.mjs';
 
 const args = process.argv.slice(2);
 const files = args.filter((a) => !a.startsWith('--'));
@@ -26,6 +27,9 @@ const label = { wants: 'ほしいもの', works: '作品', ideas: 'アイデア'
 let list;
 try { list = JSON.parse(fs.readFileSync(src, 'utf8')); } catch (e) { console.error(`取り込みを止めました：${src} が読めません（${e.message}）`); process.exit(2); }
 if (!Array.isArray(list)) { console.error('取り込みを止めました：中身が配列 [...] ではありません'); process.exit(2); }
+// ほしいもの：外貨の価格は日本円の概算（約¥○○）に直して公開する（元の表示は memo に残す）
+const yenFixed = [];
+if (kind === 'wants') list = list.map((x) => { const y = x && typeof x === 'object' ? wantToYen(x) : x; if (y !== x) yenFixed.push(`${x.title}（${x.price} → ${y.price}）`); return y; });
 
 if (!dry) for (const f of imgs) {
   const out = path.join(root, 'media', kind, path.basename(f).replace(/\.(jpe?g|png|webp)$/i, '.jpg'));
@@ -67,3 +71,4 @@ console.log(`追加 ${added.length}件${added.length ? '：' + added.map((x) => 
 console.log(`直した ${changed.length}件${changed.length ? '：' + changed.map((x) => x.title).join('、') : ''}`);
 const noImg = list.filter((x) => kind !== 'ideas' && !x.image).length;
 if (noImg) console.log(`画像なし ${noImg}件`);
+if (yenFixed.length) console.log(`外貨を円に直した ${yenFixed.length}件：${yenFixed.join('、')}`);
