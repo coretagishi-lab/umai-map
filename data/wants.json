@@ -953,7 +953,7 @@
   "buyUrl": "",
   "genre": "物",
   "id": "want-43",
-  "image": "",
+  "image": "media/wants/want-43-doxxie-steps.jpg",
   "memo": "ダックスフンド等の胴長短足犬がベッドへ跳ばずに上り下りできるスロープ。価格未確認。特定はプロフィール文からの推定。@doxxie.steps のリールから登録",
   "price": "未確認",
   "priceJpy": null,
@@ -975,7 +975,7 @@
   "genre": "物",
   "id": "want-44",
   "image": "https://darkmatter.fit/cdn/shop/files/DSC02538.jpg?v=1795919376&width=1600",
-  "memo": "フード付きジムタオル。ベンチやラックに引っ掛けてずり落ちない。@darkmatter.fit のリールから登録／元の表示価格：39.99 AUD（公式ストアの現在価格。登録時の表示は20.00。2026-12-15時点の概算レートで円に換算）",
+  "memo": "フード付きジムタオル。ベンチやラックに引っ掛けてずり落ちない。@darkmatter.fit のリールから登録。公式ストア価格39.99AUD（1AUD≒108円で約¥4,300に換算）。",
   "price": "約¥4,300",
   "priceJpy": 4300,
   "savedAt": "2026-12-13",
@@ -1235,5 +1235,105 @@
   ],
   "title": "3POINTER CLUB LIMITED SPIDERMAN TSHIRT（スパイダーマンTシャツ）",
   "url": "https://www.instagram.com/reel/DdqNdH-oShC/"
+ },
+ {
+  "buyUrl": "https://savagestrengthequipment.com/products/bt-bar",
+  "genre": "物",
+  "id": "want-57",
+  "image": "https://www.instagram.com/p/DgnDR7Vssdf/media/?size=l",
+  "memo": "腕トレ用のケーブルアタッチメント。英国ハンドメイド、受注生産で納期4〜8週間、世界発送可。公式価格 £225〜（Black £225／Stainless £275／Short £285／Rotating £360）。1GBP≒200円で約¥45,000〜に換算。@savagestrengthglobal のリールから登録",
+  "price": "約¥45,000〜",
+  "priceJpy": 45000,
+  "savedAt": "2026-12-15",
+  "sns": "instagram",
+  "status": "気になる",
+  "tags": [
+   "ジム",
+   "ケーブルアタッチメント",
+   "腕トレ",
+   "SAVAGE STRENGTH"
+  ],
+  "title": "SAVAGE STRENGTH BT-BAR（ケーブルアタッチメント）",
+  "url": "https://www.instagram.com/reel/DgnDR7Vssdf/"
+ },
+ {
+  "buyUrl": "https://camp-fire.jp/projects/836344/view",
+  "genre": "物",
+  "id": "want-58",
+  "image": "https://www.instagram.com/p/DcbFWWmAs6U/media/?size=l",
+  "memo": "キャップ付き保冷缶ホルダー。こぼれを防ぎつつ缶飲料を保冷、ストラップで首から下げて持ち歩ける。ステンレス製、分解して水洗い可。350ml缶対応と500ml缶対応あり。価格は楽天DAVI公式ストアで単体¥6,640／ストラップセット¥8,620（2026-12-16確認）。@davi_346inc の投稿から登録",
+  "price": "¥6,640",
+  "priceJpy": 6640,
+  "savedAt": "2026-12-16",
+  "sns": "instagram",
+  "status": "気になる",
+  "tags": [
+   "アウトドア",
+   "キャンプ",
+   "缶ホルダー",
+   "DAVI"
+  ],
+  "title": "DAVI Can Holder（キャップ付き保冷缶ホルダー）",
+  "url": "https://www.instagram.com/p/DcbFWWmAs6U/"
+ },
+ {
+  "buyUrl": "https://www.gearbeltllc.com/",
+  "genre": "物",
+  "id": "want-59",
+  "image": "https://www.instagram.com/p/DgsodX_MG7k/media/?size=l",
+  "memo": "前面のダイヤル（ギア）を回すと1/4インチ刻みで締まり、ロックを押すと緩むリフティングベルト。着けたままセット間に微調整できる。特許出願中。未発売で公式はwaitlist受付中、初回生産100本、価格未公表（2026-12-16確認）。公式の販売条件では配送は米国住所のみで、日本から買えるか未確認。バックルはレバーベルトより約0.5インチ厚い。@gear.belt の3種比較リールから登録",
+  "price": "未確認",
+  "priceJpy": null,
+  "savedAt": "2026-12-16",
+  "sns": "instagram",
+  "status": "気になる",
+  "tags": [
+   "ジム",
+   "リフティングベルト",
+   "パワーリフティング",
+   "Gear Belt"
+  ],
+  "title": "Gear Belt（Gear Belt LLC、ダイヤル式ラチェット・リフティングベルト）",
+  "url": "https://www.instagram.com/reel/DgsodX_MG7k/"
+ },
+ {
+  "buyUrl": "",
+  "genre": "物",
+  "id": "want-60",
+  "image": "https://www.instagram.com/p/DgsodX_MG7k/media/?size=l",
+  "memo": "レバーを倒すだけで締め付け・解除できるパワーリフティングベルト。リールの白い「Lever」で、ブランド・型番は映像から特定できず価格未確認。国内の同タイプ相場は¥8,800〜¥19,000前後（例：GORILLA SQUAD ¥12,980、本革10mm）。締め位置はネジ固定で変更にはドライバーが要る。@gear.belt の3種比較リールから登録",
+  "price": "未確認",
+  "priceJpy": null,
+  "savedAt": "2026-12-16",
+  "sns": "instagram",
+  "status": "気になる",
+  "tags": [
+   "ジム",
+   "リフティングベルト",
+   "パワーリフティング",
+   "レバーアクション"
+  ],
+  "title": "レバーアクションベルト（リールの白いLever、ブランド未特定）",
+  "url": "https://www.instagram.com/reel/DgsodX_MG7k/"
+ },
+ {
+  "buyUrl": "",
+  "genre": "物",
+  "id": "want-61",
+  "image": "https://www.instagram.com/p/DgsodX_MG7k/media/?size=l",
+  "memo": "ピンを穴に通して留める従来型パワーリフティングベルト。リールの黒い「Prong Belt」で、ブランド・型番は映像から特定できず価格未確認。国内の同タイプ例はP.L.College リフティングベルト（ピンタイプ）¥14,800（牛革13mm・ダブルピン）。穴の間隔でしか締め具合を調整できない。@gear.belt の3種比較リールから登録",
+  "price": "未確認",
+  "priceJpy": null,
+  "savedAt": "2026-12-16",
+  "sns": "instagram",
+  "status": "気になる",
+  "tags": [
+   "ジム",
+   "リフティングベルト",
+   "パワーリフティング",
+   "プロングベルト"
+  ],
+  "title": "プロングベルト（リールの黒いProng Belt、ブランド未特定）",
+  "url": "https://www.instagram.com/reel/DgsodX_MG7k/"
  }
 ]
