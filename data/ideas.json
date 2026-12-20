@@ -624,17 +624,34 @@
  },
  {
   "id": "idea-47",
-  "title": "擬似エンボス／テクスチャ加工トレカの素材と製法（アイドル等への横展開資料）",
-  "summary": "角度で光り方が変わり触れる質感のあるトレカを自社で作るための素材と製法。ProxyjakのフォイルカードストックにUV印刷でテクスチャを盛り上げる方式で、ドラコレの一点ものトレカをアイドルなど他ジャンルへ広げるときの差別化材料になる。",
   "memo": "元リール https://www.instagram.com/reel/De8if6kPQal/ （Crycry @crycryproxy）。素材 https://proxyjak.com/CRYCRYPROXY （350gsm Plain Foil、EtsyでもUV/Laser柄物$20前後）。製法：Card Texture Studio（cardtexturestudio.com）で4レイヤー作成→xTool O1 Omni UVで白→カラー→マットグロス→箔押し。既存IPのプロキシ販売は権利侵害のため自社IP・許諾済みのみ。日本発送可否未確認。ストック正本は ~/workspace/business-ideas/stock.md #47。",
   "savedAt": "2026-12-13",
   "sns": "instagram",
+  "summary": "角度で光り方が変わり触れる質感のあるトレカを自社で作るための素材と製法。ProxyjakのフォイルカードストックにUV印刷でテクスチャを盛り上げる方式で、ドラコレの一点ものトレカをアイドルなど他ジャンルへ広げるときの差別化材料になる。",
   "tags": [
    "トレカ",
    "素材",
    "製法",
    "ドラコレ関連"
   ],
+  "title": "擬似エンボス／テクスチャ加工トレカの素材と製法（アイドル等への横展開資料）",
   "url": "https://www.instagram.com/reel/De8if6kPQal/"
+ },
+ {
+  "id": "idea-48",
+  "title": "家の中が戦場になるARレーザータグ「Light Wars AR」と、名前を伏せてバズらせるキーワードDM導線",
+  "summary": "スマホのカメラ映像に銃と照準を重ね、同じ部屋にいる相手を撃ち合うARレーザータグゲームを、基本無料＋コスメ課金で売るビジネス。集客の型として、商品名を伏せた実演動画でバズらせ、欲しい人にキーワードをコメントさせて自動DMでリンクを送る導線が本体で、ぺたろぐ・Vぶい・ドラコレの集客にも転用できる。",
+  "memo": "元リール https://www.instagram.com/reel/DhDQVYVSmxx/ （Pedro Savio @peagasavio、AI自動化の発信者）。再生4,233万回・いいね240万・コメント5,579件。アプリはLight Wars AR: Laser Tag Party（Sunbird Creative Labs LLC、iOS/Android、基本無料＋任意課金）。最大6人（3v3）、1人用はドローン戦。課金はFounder's Kitやコスメ系パックでランダム課金なし。Google Play10万インストール超え。2026-12-16にSeason 1を出した直後のバズ。投稿者は翌投稿で「JOGOとコメントしたらリンク送る」とキーワードDM導線を張り、1.9万再生でコメント102件の大半が「JOGO」。評価：ゲーム自体は本家がいるため二番手、勝ち筋はFPS以外の遊び方（かくれんぼ・宝探し・ホラー）か配信者向け。日本の住宅は狭く家を走り回る前提が厳しい。導線の型は転用可能。実行判断は未定（発案段階）。ストック正本は ~/workspace/business-ideas/stock.md #48。",
+  "tags": [
+   "ARゲーム",
+   "集客導線",
+   "自動DM",
+   "キーワードコメント"
+  ],
+  "url": "https://www.instagram.com/reel/DhDQVYVSmxx/",
+  "sns": "instagram",
+  "savedAt": "2026-12-18",
+  "image": "media/ideas/DhDQVYVSmxx.jpg",
+  "thumbnail": "DhDQVYVSmxx.jpg"
  }
 ]
