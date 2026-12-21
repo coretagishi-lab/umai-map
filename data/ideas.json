@@ -639,19 +639,52 @@
  },
  {
   "id": "idea-48",
-  "title": "家の中が戦場になるARレーザータグ「Light Wars AR」と、名前を伏せてバズらせるキーワードDM導線",
-  "summary": "スマホのカメラ映像に銃と照準を重ね、同じ部屋にいる相手を撃ち合うARレーザータグゲームを、基本無料＋コスメ課金で売るビジネス。集客の型として、商品名を伏せた実演動画でバズらせ、欲しい人にキーワードをコメントさせて自動DMでリンクを送る導線が本体で、ぺたろぐ・Vぶい・ドラコレの集客にも転用できる。",
+  "image": "media/ideas/DhDQVYVSmxx.jpg",
   "memo": "元リール https://www.instagram.com/reel/DhDQVYVSmxx/ （Pedro Savio @peagasavio、AI自動化の発信者）。再生4,233万回・いいね240万・コメント5,579件。アプリはLight Wars AR: Laser Tag Party（Sunbird Creative Labs LLC、iOS/Android、基本無料＋任意課金）。最大6人（3v3）、1人用はドローン戦。課金はFounder's Kitやコスメ系パックでランダム課金なし。Google Play10万インストール超え。2026-12-16にSeason 1を出した直後のバズ。投稿者は翌投稿で「JOGOとコメントしたらリンク送る」とキーワードDM導線を張り、1.9万再生でコメント102件の大半が「JOGO」。評価：ゲーム自体は本家がいるため二番手、勝ち筋はFPS以外の遊び方（かくれんぼ・宝探し・ホラー）か配信者向け。日本の住宅は狭く家を走り回る前提が厳しい。導線の型は転用可能。実行判断は未定（発案段階）。ストック正本は ~/workspace/business-ideas/stock.md #48。",
+  "savedAt": "2026-12-18",
+  "sns": "instagram",
+  "summary": "スマホのカメラ映像に銃と照準を重ね、同じ部屋にいる相手を撃ち合うARレーザータグゲームを、基本無料＋コスメ課金で売るビジネス。集客の型として、商品名を伏せた実演動画でバズらせ、欲しい人にキーワードをコメントさせて自動DMでリンクを送る導線が本体で、ぺたろぐ・Vぶい・ドラコレの集客にも転用できる。",
   "tags": [
    "ARゲーム",
    "集客導線",
    "自動DM",
    "キーワードコメント"
   ],
-  "url": "https://www.instagram.com/reel/DhDQVYVSmxx/",
-  "sns": "instagram",
-  "savedAt": "2026-12-18",
-  "image": "media/ideas/DhDQVYVSmxx.jpg",
-  "thumbnail": "DhDQVYVSmxx.jpg"
+  "thumbnail": "DhDQVYVSmxx.jpg",
+  "title": "家の中が戦場になるARレーザータグ「Light Wars AR」と、名前を伏せてバズらせるキーワードDM導線",
+  "url": "https://www.instagram.com/reel/DhDQVYVSmxx/"
+ },
+ {
+  "id": "idea-49",
+  "memo": "元投稿 Threads https://www.threads.com/@hello3_picturebook/post/DhJzv-MEYj4 （Hello!Hello!Hello! @hello3_picturebook、2026-12-19、いいね246）。日本語を武器にしたアメリカのサイトで、アメリカ人が日本のお店の予約代行・日本語文章の確認・日本向けデザイン案を案件として依頼してくる。相場1案件5〜10ドル。全部英語だがMuseに頼めば設定・翻訳までしてくれるという投稿。サイト名は投稿文では明示されておらず、添付画像にFiverrの画面らしきものが見えるためFiverrの可能性が高いが未確定（断定しない）。月3万円程度を目標にする趣旨の画面も含まれる。サムネイルは元投稿画像を特定できず空欄。ストック正本は ~/workspace/business-ideas/stock.md #49。",
+  "savedAt": "2026-12-21",
+  "sns": "threads",
+  "summary": "日本語が話せること自体を商品にして、海外のクラウドソーシングで外国人クライアントから小案件を受けるビジネス。日本のお店の予約代行、日本語文章の確認、日本向けデザイン案などを1件ずつ受注し、英語のやり取りや設定はAIに翻訳・代行させることで、英語ができなくても参入できる形。",
+  "tags": [
+   "海外クラウドソーシング",
+   "日本語",
+   "副業",
+   "AI翻訳"
+  ],
+  "title": "日本語を武器に海外クライアントの小案件を受ける（予約代行・文章確認・日本向けデザイン）",
+  "url": "https://www.threads.com/@hello3_picturebook/post/DhJzv-MEYj4"
+ },
+ {
+  "id": "idea-50",
+  "image": "media/ideas/materiale-avatar.jpg",
+  "thumbnail": "materiale-avatar.jpg",
+  "memo": "元: Xアカウント ぴくめにっ @materiale_ https://x.com/materiale_ （フォロワー約22,703人、2026-12-21確認）。毎日フリー素材を配布し、BOOTH（materiale.booth.pm）で素材販売。サムネイル素材中心。「貴方の\"欲しい\"がきっとある」。毎日新作素材をUP。本人の反応「おもろい集客方法！」。応用先: Vぶいのバッジ・素材・ギフトアイコン等を毎日無料配布して集客し、有料版・サイトへ誘導する形に応用できる可能性。ストック正本は ~/workspace/business-ideas/stock.md #50。",
+  "savedAt": "2026-12-21",
+  "sns": "x",
+  "summary": "配信者や動画投稿者に、サムネイル用などの素材を毎日無料で配ってフォロワーを集め、BOOTHで有料素材を売るビジネス。無料配布が毎日の集客装置になり、欲しい素材が増えた人を有料版へ誘導する形。Vぶいのバッジやギフトアイコン配布にも転用できる。",
+  "tags": [
+   "フリー素材",
+   "毎日配布",
+   "集客",
+   "BOOTH",
+   "Vぶい関連"
+  ],
+  "title": "毎日フリー素材を配って集客し、BOOTHで有料素材を売る型（ぴくめにっ）",
+  "url": "https://x.com/materiale_"
  }
 ]
