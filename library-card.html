@@ -8,16 +8,17 @@
 <!-- 本棚（読了）の本の「図書館カード」。A6（105×148mm）でそのまま印刷できる。
      使い方：library-card.html?id=book-23
      中身：data/books.json（書名・著者・表紙・読んだ日）＋ data/book-cards.json（出版社・発売日・長い要約など） -->
+<link rel="stylesheet" href="vendor/fonts/card-fonts.css">
 <style>
   :root { --ink: #2b2a26; --paper: #fbf7ea; --c: #2f6b52; --c-soft: rgba(47,107,82,.45); }
   * { box-sizing: border-box; }
   html, body { margin: 0; }
   body {
     background: #e9e6de; color: var(--ink);
-    font-family: "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", "Noto Serif JP", serif;
+    font-family: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", serif;
     -webkit-print-color-adjust: exact; print-color-adjust: exact;
   }
-  .sans { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif; }
+  .sans { font-family: "Zen Kaku Gothic New", "Hiragino Sans", "Noto Sans JP", sans-serif; font-weight: 500; }
 
   /* 画面だけの操作バー（印刷には出ない） */
   .bar {
@@ -188,8 +189,15 @@ function fitSummary() {
     const lh = Math.round(px * 1.6);
     el.style.fontSize = `${px}px`;
     el.style.setProperty('--lh', `${lh}px`);
-    // 罫線を文字の下端のすぐ下（約0.4mm）に来るように上げる
-    el.style.setProperty('--shift', `${-(Math.round((lh - px) / 2) - 2)}px`);
+    // 罫線の位置：書体の寸法を実際に測って、文字の下端から約0.5mm下に引く（書体が変わってもずれない）
+    const fam = getComputedStyle(el).fontFamily;
+    const ctx = (fitSummary.cv ||= document.createElement('canvas')).getContext('2d');
+    ctx.font = `${px}px ${fam}`;
+    const m = ctx.measureText('漢字あア。');
+    const asc = m.fontBoundingBoxAscent ?? px * 0.88, desc = m.fontBoundingBoxDescent ?? px * 0.12;
+    const base = (lh - (asc + desc)) / 2 + asc;               // 行の中での文字の基準線
+    const bottom = base + (m.actualBoundingBoxDescent ?? px * 0.12); // 文字の下端
+    el.style.setProperty('--shift', `${(bottom + 1.9 - lh + 1).toFixed(2)}px`);
   };
   set();
   while (el.scrollHeight > el.clientHeight + 1 && px > 7.5) { px -= 0.2; set(); }
@@ -216,7 +224,8 @@ function fitScreen() {
   sc.style.height = `${hgt * k}px`;
 }
 
-$('#print').addEventListener('click', () => window.print());
+// 書体の読み込みが終わってから印刷する（途中だと別の書体で刷られるため）
+$('#print').addEventListener('click', async () => { try { await document.fonts.ready; } catch {} fitSummary(); window.print(); });
 addEventListener('resize', fitScreen);
 
 try {
