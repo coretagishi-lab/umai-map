@@ -90,7 +90,7 @@ const book = {
       ${x.summary ? `<div class="synopsis"><h3>あらすじ</h3><p>${h(x.summary)}</p></div>` : ''}
       <div class="info">${row('紙の本', x.price)}${row('Kindle', x.priceKindle)}${row('Amazon評価', x.rating ? `★${x.rating}${x.ratingCount ? `（${x.ratingCount.toLocaleString()}件）` : ''}` : '')}${x.status === '読みたい' ? row('読みたい順', x._rank || x.priority) : ''}${x.status === '本棚' && x._readNo ? row('読んだ順', `No. ${x._readNo}`) : ''}${row('保存日', x.savedAt)}</div>
       ${x.memo ? `<p class="card__memo">${h(x.memo)}</p>` : ''}
-      <div class="card__actions">${x.status === '本棚' && !x.draft ? `<a class="btn btn--libcard" href="library-card.html?id=${encodeURIComponent(x.id)}">📇 図書館カード（印刷）</a>` : ''}${linkBtn(x.buyUrl, '購入ページを開く', 'btn btn--theme')}${linkBtn(x.url, '元の投稿を開く')}</div>
+      <div class="card__actions">${x.status === '本棚' && !x.draft ? `<a class="btn btn--libcard" href="library-card.html?v=e5d2d573&id=${encodeURIComponent(x.id)}">📇 図書館カード（印刷）</a>` : ''}${linkBtn(x.buyUrl, '購入ページを開く', 'btn btn--theme')}${linkBtn(x.url, '元の投稿を開く')}</div>
     </div>`,
 };
 function coverImg(x) {

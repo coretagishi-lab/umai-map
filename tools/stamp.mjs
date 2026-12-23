@@ -7,6 +7,13 @@ import crypto from 'node:crypto';
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const ver = (f) => crypto.createHash('sha1').update(fs.readFileSync(path.join(root, f))).digest('hex').slice(0, 8);
+// 図書館カードの画面（library-card.html）へのリンクにも版番号を付ける（直したらスマホでもすぐ新しい画面が開く）
+{
+  const lv = path.join(root, 'js/list-view.js');
+  const src = fs.readFileSync(lv, 'utf8');
+  const next = src.replace(/library-card\.html\?v=[0-9a-f]{8}/g, `library-card.html?v=${ver('library-card.html')}`);
+  if (next !== src) fs.writeFileSync(lv, next);
+}
 const jsFiles = fs.readdirSync(path.join(root, 'js')).filter((f) => f.endsWith('.js')).map((f) => `js/${f}`);
 // モジュールの読み込み先を版番号つきに置き換える表（import map）
 const map = { imports: Object.fromEntries(jsFiles.map((f) => [`./${f}`, `./${f}?v=${ver(f)}`])) };
