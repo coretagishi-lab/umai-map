@@ -232,6 +232,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   border-radius: 12px; background: var(--chip); color: var(--fg); text-decoration: none; font-size: 15px; font-weight: 600;
 }
 .btn--primary { background: #f48a00; color: #fff; }
+.btn--libcard { background: #fbf7ea; color: #2f6b52; box-shadow: inset 0 0 0 1.5px #2f6b52; }
 
 .toast {
   position: fixed; z-index: 1500; left: 50%; transform: translateX(-50%);

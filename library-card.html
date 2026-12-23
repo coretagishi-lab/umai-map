@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>図書館カード｜うまっぷ</title>
+<!-- 本棚（読了）の本の「図書館カード」。A6（105×148mm）でそのまま印刷できる。
+     使い方：library-card.html?id=book-23
+     中身：data/books.json（書名・著者・表紙・読んだ日）＋ data/book-cards.json（出版社・発売日・長い要約など） -->
+<style>
+  :root { --ink: #2b2a26; --paper: #fbf7ea; --c: #2f6b52; --c-soft: rgba(47,107,82,.45); }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    background: #e9e6de; color: var(--ink);
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", "Noto Serif JP", serif;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .sans { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif; }
+
+  /* 画面だけの操作バー（印刷には出ない） */
+  .bar {
+    position: sticky; top: 0; z-index: 2; display: flex; gap: 8px; align-items: center; flex-wrap: wrap;
+    padding: calc(env(safe-area-inset-top) + 10px) 14px 10px; background: rgba(255,255,255,.94);
+    border-bottom: 1px solid #ddd; font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif; font-size: 14px;
+  }
+  .bar__title { font-weight: 700; margin-right: auto; }
+  .bar button { border: 0; border-radius: 999px; padding: 9px 16px; font-size: 14px; background: #eee; color: #222; cursor: pointer; }
+  .bar .print { background: var(--c); color: #fff; font-weight: 700; }
+  .swatch { width: 26px; height: 26px; padding: 0 !important; border-radius: 50% !important; box-shadow: inset 0 0 0 2px #fff; }
+  .swatch[aria-pressed="true"] { outline: 2px solid #222; outline-offset: 1px; }
+  .stage { padding: 18px 12px 40px; display: flex; justify-content: center; }
+  .scale { transform-origin: top center; }
+  .msg { padding: 40px 20px; text-align: center; font-family: sans-serif; color: #555; }
+
+  /* ── カード本体（A6） ── */
+  .card {
+    position: relative; width: 105mm; height: 148mm; overflow: hidden;
+    background: var(--paper); box-shadow: 0 2px 10px rgba(0,0,0,.18);
+    padding: 9mm 5.5mm 5mm; display: flex; flex-direction: column;
+  }
+  /* 右上のつまみ（参考のしおりの耳） */
+  .tab {
+    position: absolute; top: 0; right: 5.5mm; height: 7mm; padding: 0 3.2mm;
+    background: var(--c); color: #fff; border-radius: 0 0 1.6mm 1.6mm;
+    display: flex; align-items: center; font-size: 6.4pt; letter-spacing: .12em;
+  }
+  .band { position: absolute; top: 0; left: 0; right: 0; height: 2.2mm; background: var(--c); }
+  .head {
+    display: flex; align-items: baseline; gap: 3mm; padding-bottom: 1.4mm;
+    border-bottom: .5mm solid var(--c); color: var(--c);
+  }
+  .head__t { font-size: 11.5pt; font-weight: 700; letter-spacing: .18em; }
+  .head__no { font-size: 7pt; margin-left: auto; margin-right: 24mm; letter-spacing: .05em; }
+
+  .top { display: flex; gap: 2.6mm; margin-top: 2.2mm; }
+  .info { flex: 1; min-width: 0; border-top: .25mm solid var(--c-soft); }
+  .row { display: flex; border-bottom: .25mm solid var(--c-soft); min-height: 5.2mm; align-items: stretch; }
+  .row__k {
+    flex: none; width: 12mm; font-size: 6pt; color: var(--c); letter-spacing: .1em;
+    border-right: .25mm solid var(--c-soft); display: flex; align-items: center; justify-content: center;
+  }
+  .row__v { flex: 1; min-width: 0; font-size: 7.2pt; line-height: 1.35; padding: .8mm 1.6mm; display: flex; align-items: center; overflow-wrap: anywhere; }
+  .row--title .row__v { font-size: 10pt; font-weight: 700; line-height: 1.25; }
+  .row--small .row__v { font-size: 6.2pt; }
+  .cover { flex: none; width: 27mm; align-self: flex-start; }
+  .cover img { display: block; width: 100%; box-shadow: 0 .4mm 1.2mm rgba(0,0,0,.3); border: .2mm solid rgba(0,0,0,.1); }
+  .cover__ph { width: 100%; aspect-ratio: 1 / 1.45; border: .3mm dashed var(--c-soft); display: flex; align-items: center; justify-content: center; font-size: 7pt; color: var(--c); }
+
+  /* 読んだ日（分からないところは手書き用の空欄） */
+  .read { display: flex; align-items: center; margin-top: 2.2mm; border: .3mm solid var(--c); font-size: 7pt; }
+  .read__k { flex: none; background: var(--c); color: #fff; padding: 1.3mm 2.2mm; letter-spacing: .15em; font-size: 6.5pt; }
+  .read__v { flex: 1; display: flex; align-items: center; justify-content: space-around; padding: 0 2mm; }
+  .read__d { min-width: 26mm; text-align: center; border-bottom: .25mm dotted var(--c-soft); padding: .6mm 0; }
+  .read__d.blank { color: rgba(43,42,38,.35); letter-spacing: .1em; }
+  .read__sep { color: var(--c); }
+
+  /* 要約：罫線の上に文字を載せる */
+  .sum { flex: 1; min-height: 0; display: flex; flex-direction: column; margin-top: 2.4mm; }
+  .sum__h { display: flex; align-items: baseline; gap: 2mm; color: var(--c); font-size: 7.5pt; font-weight: 700; letter-spacing: .15em; padding-bottom: .8mm; border-bottom: .4mm solid var(--c); }
+  .sum__h small { font-weight: 400; font-size: 5.8pt; letter-spacing: .05em; }
+  .sum__body {
+    flex: 1; min-height: 0; overflow: hidden; margin: 0;
+    --lh: 3.9mm; font-size: 7pt; line-height: var(--lh); text-align: justify; text-indent: 1em;
+    background-image: linear-gradient(to bottom, transparent calc(var(--lh) - .25mm), var(--c-soft) calc(var(--lh) - .25mm), var(--c-soft) var(--lh));
+    background-size: 100% var(--lh); background-repeat: repeat-y; padding-top: 0;
+  }
+  .foot { display: flex; justify-content: space-between; margin-top: 1.6mm; font-size: 5.6pt; color: rgba(43,42,38,.6); letter-spacing: .05em; }
+
+  @page { size: 105mm 148mm; margin: 0; } /* A6 */
+  @media print {
+    body { background: none; }
+    .bar { display: none; }
+    .stage { padding: 0; display: block; }
+    .scale { transform: none !important; height: auto !important; }
+    .card { box-shadow: none; page-break-after: avoid; break-after: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="bar" id="bar">
+  <span class="bar__title">図書館カード（A6）</span>
+  <button class="swatch" type="button" data-c="#2f6b52" style="background:#2f6b52" aria-label="緑"></button>
+  <button class="swatch" type="button" data-c="#2c4a7c" style="background:#2c4a7c" aria-label="紺"></button>
+  <button class="swatch" type="button" data-c="#7a2d6e" style="background:#7a2d6e" aria-label="紫"></button>
+  <button class="print" type="button" id="print">印刷する</button>
+</div>
+<div class="stage"><div class="scale" id="scale"><div class="msg">読み込み中…</div></div></div>
+
+<script type="module">
+const $ = (s) => document.querySelector(s);
+const h = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const id = new URLSearchParams(location.search).get('id') || '';
+const COLORS = ['#2f6b52', '#2c4a7c', '#7a2d6e'];
+
+// 「2025-11-21」→「2025年11月21日」、「2026-03」→「2026年3月」
+const jpDate = (s) => {
+  const m = String(s || '').match(/^(\d{4})(?:-(\d{1,2}))?(?:-(\d{1,2}))?/);
+  if (!m) return String(s || '');
+  return `${m[1]}年${m[2] ? `${+m[2]}月` : ''}${m[3] ? `${+m[3]}日` : ''}`;
+};
+
+function setColor(c) {
+  document.documentElement.style.setProperty('--c', c);
+  const [r, g, b] = [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
+  document.documentElement.style.setProperty('--c-soft', `rgba(${r},${g},${b},.45)`);
+  document.querySelectorAll('.swatch').forEach((s) => s.setAttribute('aria-pressed', String(s.dataset.c === c)));
+  try { localStorage.setItem(`libcard-color:${id}`, c); } catch {}
+}
+
+async function load(url) {
+  const r = await fetch(url, { cache: 'no-cache' });
+  if (!r.ok) throw new Error(url);
+  return r.json();
+}
+
+function render(b, extra) {
+  const x = { ...extra, ...Object.fromEntries(Object.entries(b).filter(([, v]) => v !== null && v !== '' && v !== undefined)) };
+  const no = (String(b.id).match(/\d+/) || [''])[0];
+  const row = (k, v, cls = '') => (v || v === 0 ? `<div class="row ${cls}"><div class="row__k sans">${k}</div><div class="row__v">${h(v)}</div></div>` : '');
+  const readD = (v, ph) => (v ? `<span class="read__d">${h(jpDate(v))}</span>` : `<span class="read__d blank">${ph}</span>`);
+  const awards = Array.isArray(x.awards) ? x.awards : [];
+  const summary = x.cardSummary || b.summary || '';
+  const today = new Date();
+  $('#scale').innerHTML = `
+    <article class="card" id="card">
+      <div class="band"></div>
+      <div class="tab sans">うまっぷ文庫</div>
+      <div class="head"><span class="head__t">図書館カード</span><span class="head__no sans">No. ${h(no)}</span></div>
+      <div class="top">
+        <div class="info">
+          ${row('書名', b.title, 'row--title')}
+          ${row('著者', b.author)}
+          ${row('出版社', x.publisher)}
+          ${row('発売日', x.published ? jpDate(x.published) : '')}
+          ${row('初刊', x.original, 'row--small')}
+          ${row('頁数', x.pages ? `${x.pages}ページ` : '')}
+          ${row('ISBN', x.isbn, 'row--small')}
+          ${row('受賞', awards.join('／'), 'row--small')}
+          ${row('分類', (Array.isArray(b.genre) ? b.genre : [b.genre]).filter(Boolean).join('・'))}
+        </div>
+        <div class="cover">${b.image ? `<img src="${h(b.image)}" alt="">` : '<div class="cover__ph sans">表紙なし</div>'}</div>
+      </div>
+      <div class="read">
+        <span class="read__k sans">読んだ日</span>
+        <span class="read__v">${readD(x.readStart, '　　年　　月　　日')}<span class="read__sep">〜</span>${readD(x.readEnd, '　　年　　月　　日')}</span>
+      </div>
+      <section class="sum">
+        <div class="sum__h"><span>あらすじ</span><small class="sans">ネタバレなし</small></div>
+        <p class="sum__body" id="sum">${h(summary)}</p>
+      </section>
+      <div class="foot sans"><span>うまっぷ 本棚</span><span>${today.getFullYear()}.${today.getMonth() + 1}.${today.getDate()} 印刷</span></div>
+    </article>`;
+  fitSummary();
+  fitScreen();
+}
+
+// 要約が枠に入りきるまで、文字と行の間隔を少しずつ小さくする（下限 5.6pt）
+function fitSummary() {
+  const el = $('#sum');
+  if (!el) return;
+  let pt = 7.6;
+  const set = () => { el.style.fontSize = `${pt}pt`; el.style.setProperty('--lh', `${(pt * 0.3528 * 1.62).toFixed(2)}mm`); };
+  set();
+  while (el.scrollHeight > el.clientHeight + 1 && pt > 5.6) { pt -= 0.2; set(); }
+}
+
+// 画面ではカードを横幅に合わせて大きく／小さく見せる（印刷は実寸）
+function fitScreen() {
+  const card = $('#card'), sc = $('#scale');
+  if (!card) return;
+  const w = card.offsetWidth, hgt = card.offsetHeight;
+  const k = Math.min(2.4, (document.documentElement.clientWidth - 24) / w);
+  sc.style.transform = `scale(${k})`;
+  sc.style.height = `${hgt * k}px`;
+}
+
+document.querySelectorAll('.swatch').forEach((s) => s.addEventListener('click', () => setColor(s.dataset.c)));
+$('#print').addEventListener('click', () => window.print());
+addEventListener('resize', fitScreen);
+
+try {
+  const [books, cards] = await Promise.all([load('data/books.json'), load('data/book-cards.json').catch(() => ({}))]);
+  const list = Array.isArray(books) ? books : books.items || [];
+  const b = list.find((x) => String(x.id) === id);
+  if (!b) throw new Error('notfound');
+  document.title = `図書館カード：${b.title}｜うまっぷ`;
+  let saved = null;
+  try { saved = localStorage.getItem(`libcard-color:${id}`); } catch {}
+  const n = parseInt((String(id).match(/\d+/) || ['0'])[0], 10);
+  setColor(saved || COLORS[n % COLORS.length]);
+  render(b, cards[id] || {});
+  if (document.fonts?.ready) document.fonts.ready.then(fitSummary);
+} catch (e) {
+  $('#scale').innerHTML = `<div class="msg">この本のカードを作れませんでした（${h(id || 'id なし')}）。</div>`;
+}
+</script>
+</body>
+</html>

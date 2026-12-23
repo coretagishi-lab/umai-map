@@ -224,6 +224,22 @@
 | image | 表紙画像のパス（例 `media/books/book-01-shokuzai.jpg`）。画像はふわが用意し、Claudeが幅360pxのJPEGに縮めて `media/books/` に置く。自動取得はしない |
 | url / sns / savedAt / tags / memo | 共通項目 |
 
+### 図書館カード（data/book-cards.json）
+
+本棚（読了）の本の詳細に「図書館カード（印刷）」ボタンが出る。押すと `library-card.html?id=本のid` が開き、A6（105×148mm）でそのまま印刷できる。
+
+books.json はドライブ版で毎日置き換わるので、カードにだけ使う情報は `data/book-cards.json` に **本の id ごと** に置く（Claude が調べて書く）。
+
+| 項目 | 内容 |
+|---|---|
+| publisher | 出版社（例 `KADOKAWA（角川文庫）`） |
+| published | 発売日（`YYYY-MM-DD` か `YYYY-MM`） |
+| original | 初刊（単行本・原著の情報） |
+| pages / isbn / awards | ページ数・ISBN・主な受賞（配列） |
+| readStart / readEnd | 読み始め・読み終わりの日（`YYYY-MM-DD`）。**books.json の本に書いてもよく、そちらが優先**。無いときはカードに手書き用の空欄が出る |
+| cardSummary | ネタバレなしの長めの要約（400〜550字）。結末・犯人・トリックには触れない |
+| sources | 調べた出典URL |
+
 ## 型D「アイデア」（type: idea／data/ideas.json）
 
 | 項目 | 内容 |
