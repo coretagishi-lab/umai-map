@@ -28,8 +28,6 @@
   .bar__title { font-weight: 700; margin-right: auto; }
   .bar button { border: 0; border-radius: 999px; padding: 9px 16px; font-size: 14px; background: #eee; color: #222; cursor: pointer; }
   .bar .print { background: var(--c); color: #fff; font-weight: 700; }
-  .swatch { width: 26px; height: 26px; padding: 0 !important; border-radius: 50% !important; box-shadow: inset 0 0 0 2px #fff; }
-  .swatch[aria-pressed="true"] { outline: 2px solid #222; outline-offset: 1px; }
   .stage { padding: 18px 12px 40px; display: flex; justify-content: center; }
   .scale { transform-origin: top center; }
   .msg { padding: 40px 20px; text-align: center; font-family: sans-serif; color: #555; }
@@ -40,7 +38,7 @@
     background: var(--paper); box-shadow: 0 2px 10px rgba(0,0,0,.18);
     padding: 9mm 5.5mm 5mm; display: flex; flex-direction: column;
   }
-  /* 右上のつまみ（参考のしおりの耳） */
+  /* 右上のつまみ（参考のしおりの耳）：本の分類を出す。色は分類ごと */
   .tab {
     position: absolute; top: 0; right: 5.5mm; height: 7mm; padding: 0 3.2mm;
     background: var(--c); color: #fff; border-radius: 0 0 1.6mm 1.6mm;
@@ -52,7 +50,7 @@
     border-bottom: .5mm solid var(--c); color: var(--c);
   }
   .head__t { font-size: 11.5pt; font-weight: 700; letter-spacing: .18em; }
-  .head__no { font-size: 7pt; margin-left: auto; margin-right: 24mm; letter-spacing: .05em; }
+  .head__no { font-size: 7pt; margin-left: auto; letter-spacing: .05em; }
 
   .top { display: flex; gap: 2.6mm; margin-top: 2.2mm; }
   .info { flex: 1; min-width: 0; border-top: .25mm solid var(--c-soft); }
@@ -62,7 +60,9 @@
     border-right: .25mm solid var(--c-soft); display: flex; align-items: center; justify-content: center;
   }
   .row__v { flex: 1; min-width: 0; font-size: 7.2pt; line-height: 1.35; padding: .8mm 1.6mm; display: flex; align-items: center; overflow-wrap: anywhere; }
-  .row--title .row__v { font-size: 10pt; font-weight: 700; line-height: 1.25; }
+  .row--title .row__v { font-size: 10pt; font-weight: 700; line-height: 1.25; color: var(--c); }
+  .row__sub { display: block; font-size: 5.8pt; opacity: .75; margin-top: .3mm; }
+  .row__v--stack { flex-direction: column; align-items: flex-start; justify-content: center; }
   .row--small .row__v { font-size: 6.2pt; }
   .cover { flex: none; width: 27mm; align-self: flex-start; }
   .cover img { display: block; width: 100%; box-shadow: 0 .4mm 1.2mm rgba(0,0,0,.3); border: .2mm solid rgba(0,0,0,.1); }
@@ -79,14 +79,14 @@
   /* 要約：罫線の上に文字を載せる */
   .sum { flex: 1; min-height: 0; display: flex; flex-direction: column; margin-top: 2.4mm; }
   .sum__h { display: flex; align-items: baseline; gap: 2mm; color: var(--c); font-size: 7.5pt; font-weight: 700; letter-spacing: .15em; padding-bottom: .8mm; border-bottom: .4mm solid var(--c); }
-  .sum__h small { font-weight: 400; font-size: 5.8pt; letter-spacing: .05em; }
   .sum__body {
     flex: 1; min-height: 0; overflow: hidden; margin: 0;
     --lh: 3.9mm; font-size: 7pt; line-height: var(--lh); text-align: justify; text-indent: 1em;
     background-image: linear-gradient(to bottom, transparent calc(var(--lh) - .25mm), var(--c-soft) calc(var(--lh) - .25mm), var(--c-soft) var(--lh));
     background-size: 100% var(--lh); background-repeat: repeat-y; padding-top: 0;
+    /* 罫線を文字のすぐ下に寄せる（行の高さと文字の大きさの差の分だけ上げる。fitSummary で計算） */
+    background-position: 0 var(--shift, 0mm);
   }
-  .foot { display: flex; justify-content: space-between; margin-top: 1.6mm; font-size: 5.6pt; color: rgba(43,42,38,.6); letter-spacing: .05em; }
 
   @page { size: 105mm 148mm; margin: 0; } /* A6 */
   @media print {
@@ -101,9 +101,6 @@
 <body>
 <div class="bar" id="bar">
   <span class="bar__title">図書館カード（A6）</span>
-  <button class="swatch" type="button" data-c="#2f6b52" style="background:#2f6b52" aria-label="緑"></button>
-  <button class="swatch" type="button" data-c="#2c4a7c" style="background:#2c4a7c" aria-label="紺"></button>
-  <button class="swatch" type="button" data-c="#7a2d6e" style="background:#7a2d6e" aria-label="紫"></button>
   <button class="print" type="button" id="print">印刷する</button>
 </div>
 <div class="stage"><div class="scale" id="scale"><div class="msg">読み込み中…</div></div></div>
@@ -112,7 +109,17 @@
 const $ = (s) => document.querySelector(s);
 const h = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const id = new URLSearchParams(location.search).get('id') || '';
-const COLORS = ['#2f6b52', '#2c4a7c', '#7a2d6e'];
+// 分類ごとの色（帯・つまみ・見出し・罫線に使う）。上から順に、分類名にその言葉が入っていれば使う
+const GENRE_COLORS = [
+  [/イヤミス|ホラー/, '#8a2b3a'],        // えんじ
+  [/ミステリー|推理|叙述/, '#2c4a7c'],   // 紺
+  [/SF|ファンタジー/, '#1f6f7a'],         // 青緑
+  [/海外|古典/, '#6a3a7c'],               // 紫
+  [/純文学/, '#8a5a1e'],                  // 茶
+  [/ノンフィクション|エッセイ|ビジネス/, '#4a4f57'], // 墨
+  [/小説|ドラマ/, '#2f6b52'],             // 緑
+];
+const colorOf = (g) => (GENRE_COLORS.find(([re]) => re.test(g)) || [null, '#5a5a5a'])[1];
 
 // 「2025-11-21」→「2025年11月21日」、「2026-03」→「2026年3月」
 const jpDate = (s) => {
@@ -125,8 +132,6 @@ function setColor(c) {
   document.documentElement.style.setProperty('--c', c);
   const [r, g, b] = [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
   document.documentElement.style.setProperty('--c-soft', `rgba(${r},${g},${b},.45)`);
-  document.querySelectorAll('.swatch').forEach((s) => s.setAttribute('aria-pressed', String(s.dataset.c === c)));
-  try { localStorage.setItem(`libcard-color:${id}`, c); } catch {}
 }
 
 async function load(url) {
@@ -135,42 +140,40 @@ async function load(url) {
   return r.json();
 }
 
-function render(b, extra) {
+function render(b, extra, no) {
   const x = { ...extra, ...Object.fromEntries(Object.entries(b).filter(([, v]) => v !== null && v !== '' && v !== undefined)) };
-  const no = (String(b.id).match(/\d+/) || [''])[0];
+  const genres = (Array.isArray(b.genre) ? b.genre : [b.genre]).filter(Boolean);
+  setColor(colorOf(genres[0] || ''));
   const row = (k, v, cls = '') => (v || v === 0 ? `<div class="row ${cls}"><div class="row__k sans">${k}</div><div class="row__v">${h(v)}</div></div>` : '');
   const readD = (v, ph) => (v ? `<span class="read__d">${h(jpDate(v))}</span>` : `<span class="read__d blank">${ph}</span>`);
   const awards = Array.isArray(x.awards) ? x.awards : [];
   const summary = x.cardSummary || b.summary || '';
-  const today = new Date();
   $('#scale').innerHTML = `
     <article class="card" id="card">
       <div class="band"></div>
-      <div class="tab sans">うまっぷ文庫</div>
+      <div class="tab sans">${h(genres[0] || '本')}</div>
       <div class="head"><span class="head__t">図書館カード</span><span class="head__no sans">No. ${h(no)}</span></div>
       <div class="top">
+        <div class="cover">${b.image ? `<img src="${h(b.image)}" alt="">` : '<div class="cover__ph sans">表紙なし</div>'}</div>
         <div class="info">
           ${row('書名', b.title, 'row--title')}
           ${row('著者', b.author)}
           ${row('出版社', x.publisher)}
-          ${row('発売日', x.published ? jpDate(x.published) : '')}
-          ${row('初刊', x.original, 'row--small')}
+          ${x.published || x.original ? `<div class="row"><div class="row__k sans">発売日</div><div class="row__v row__v--stack"><span>${h(x.published ? jpDate(x.published) : '')}</span>${x.original ? `<span class="row__sub">初刊：${h(x.original)}</span>` : ''}</div></div>` : ''}
           ${row('頁数', x.pages ? `${x.pages}ページ` : '')}
           ${row('ISBN', x.isbn, 'row--small')}
           ${row('受賞', awards.join('／'), 'row--small')}
-          ${row('分類', (Array.isArray(b.genre) ? b.genre : [b.genre]).filter(Boolean).join('・'))}
+          ${row('分類', genres.join('・'))}
         </div>
-        <div class="cover">${b.image ? `<img src="${h(b.image)}" alt="">` : '<div class="cover__ph sans">表紙なし</div>'}</div>
       </div>
       <div class="read">
         <span class="read__k sans">読んだ日</span>
         <span class="read__v">${readD(x.readStart, '　　年　　月　　日')}<span class="read__sep">〜</span>${readD(x.readEnd, '　　年　　月　　日')}</span>
       </div>
       <section class="sum">
-        <div class="sum__h"><span>あらすじ</span><small class="sans">ネタバレなし</small></div>
+        <div class="sum__h"><span>あらすじ</span></div>
         <p class="sum__body" id="sum">${h(summary)}</p>
       </section>
-      <div class="foot sans"><span>うまっぷ 本棚</span><span>${today.getFullYear()}.${today.getMonth() + 1}.${today.getDate()} 印刷</span></div>
     </article>`;
   fitSummary();
   fitScreen();
@@ -181,7 +184,12 @@ function fitSummary() {
   const el = $('#sum');
   if (!el) return;
   let pt = 7.6;
-  const set = () => { el.style.fontSize = `${pt}pt`; el.style.setProperty('--lh', `${(pt * 0.3528 * 1.62).toFixed(2)}mm`); };
+  const set = () => {
+    const f = pt * 0.3528, lh = f * 1.62;
+    el.style.fontSize = `${pt}pt`;
+    el.style.setProperty('--lh', `${lh.toFixed(2)}mm`);
+    el.style.setProperty('--shift', `${(-((lh - f) / 2 - 0.45)).toFixed(2)}mm`);
+  };
   set();
   while (el.scrollHeight > el.clientHeight + 1 && pt > 5.6) { pt -= 0.2; set(); }
 }
@@ -196,7 +204,6 @@ function fitScreen() {
   sc.style.height = `${hgt * k}px`;
 }
 
-document.querySelectorAll('.swatch').forEach((s) => s.addEventListener('click', () => setColor(s.dataset.c)));
 $('#print').addEventListener('click', () => window.print());
 addEventListener('resize', fitScreen);
 
@@ -206,11 +213,12 @@ try {
   const b = list.find((x) => String(x.id) === id);
   if (!b) throw new Error('notfound');
   document.title = `図書館カード：${b.title}｜うまっぷ`;
-  let saved = null;
-  try { saved = localStorage.getItem(`libcard-color:${id}`); } catch {}
-  const n = parseInt((String(id).match(/\d+/) || ['0'])[0], 10);
-  setColor(saved || COLORS[n % COLORS.length]);
-  render(b, cards[id] || {});
+  // No. は本棚（読了）に入った順の番号：保存日の古い順、同じ日なら登録の番号順
+  const idNum = (x) => parseInt((String(x.id).match(/\d+/) || ['0'])[0], 10);
+  const shelf = list.filter((x) => x.status === '本棚')
+    .sort((a, c) => String(a.savedAt || '').localeCompare(String(c.savedAt || '')) || idNum(a) - idNum(c));
+  const no = shelf.findIndex((x) => x.id === b.id) + 1;
+  render(b, cards[id] || {}, no || '');
   if (document.fonts?.ready) document.fonts.ready.then(fitSummary);
 } catch (e) {
   $('#scale').innerHTML = `<div class="msg">この本のカードを作れませんでした（${h(id || 'id なし')}）。</div>`;
