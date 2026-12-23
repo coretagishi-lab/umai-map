@@ -29,6 +29,7 @@
   .bar__title { font-weight: 700; margin-right: auto; }
   .bar button { border: 0; border-radius: 999px; padding: 9px 16px; font-size: 14px; background: #eee; color: #222; cursor: pointer; }
   .bar .print { background: var(--c); color: #fff; font-weight: 700; }
+  .bar .close { background: #fff; box-shadow: inset 0 0 0 1px #ccc; }
   .stage { padding: 18px 12px 40px; display: flex; justify-content: center; }
   .scale { transform-origin: top center; }
   .mode { display: flex; background: #eee; border-radius: 999px; padding: 3px; }
@@ -122,6 +123,7 @@
 </head>
 <body>
 <div class="bar" id="bar">
+  <button class="close" type="button" id="close" aria-label="閉じる">✕ 閉じる</button>
   <span class="bar__title">図書館カード（A6）</span>
   <span class="mode" role="group" aria-label="印刷する紙">
     <button type="button" data-mode="a4">A4の紙（トンボ付き）</button>
@@ -277,6 +279,15 @@ let paper = 'a4';
 try { paper = localStorage.getItem('libcard-paper') || 'a4'; } catch {}
 setMode(paper);
 
+// 閉じる：アプリから来たときは前の画面（本の詳細）に戻る。直接開いたときは、アプリのその本の詳細を開く
+$('#close').addEventListener('click', () => {
+  let fromApp = false;
+  try { fromApp = !!document.referrer && new URL(document.referrer).origin === location.origin && history.length > 1; } catch {}
+  if (fromApp) history.back();
+  else if (window.opener) window.close();
+  else location.href = `./#books/${encodeURIComponent(id)}`;
+});
+
 // 書体の読み込みが終わってから印刷する（途中だと別の書体で刷られるため）
 $('#print').addEventListener('click', async () => { try { await document.fonts.ready; } catch {} fitSummary(); window.print(); });
 addEventListener('resize', fitScreen);
@@ -287,12 +298,20 @@ try {
   const b = list.find((x) => String(x.id) === id);
   if (!b) throw new Error('notfound');
   document.title = `図書館カード：${b.title}｜うまっぷ`;
-  // No. は本棚（読了）に入った順の番号：保存日の古い順、同じ日なら登録の番号順
+  // No. は「読んだ順」：アプリの本棚と同じ並び（上＝新しい、いちばん下＝No. 1）。
+  // 並びは readNo（ふわが反映した正式な番号）→ 無ければ登録の新しい順。この端末で並べ替えていればその並びを使う
   const idNum = (x) => parseInt((String(x.id).match(/\d+/) || ['0'])[0], 10);
-  const shelf = list.filter((x) => x.status === '本棚')
-    .sort((a, c) => String(a.savedAt || '').localeCompare(String(c.savedAt || '')) || idNum(a) - idNum(c));
-  const no = shelf.findIndex((x) => x.id === b.id) + 1;
-  render(b, cards[id] || {}, no || '');
+  let shelf = list.filter((x) => x.status === '本棚')
+    .sort((a, c) => (Number(c.readNo ?? -1) - Number(a.readNo ?? -1)) || idNum(c) - idNum(a));
+  let ids = [];
+  try { ids = JSON.parse(localStorage.getItem('umap-order:books:本棚') || 'null')?.ids || []; } catch {}
+  if (ids.length) {
+    const pos = new Map(ids.map((v, i) => [v, i]));
+    shelf = shelf.map((x, i) => [x, i]).sort((p, q) => (pos.get(p[0].id) ?? -1e6 + p[1]) - (pos.get(q[0].id) ?? -1e6 + q[1])).map(([x]) => x);
+  }
+  const at = shelf.findIndex((x) => x.id === b.id);
+  const no = at < 0 ? '' : shelf.length - at;
+  render(b, cards[id] || {}, no);
   if (document.fonts?.ready) document.fonts.ready.then(() => { fitRows(); fitSummary(); });
 } catch (e) {
   $('#scale').innerHTML = `<div class="msg">この本のカードを作れませんでした（${h(id || 'id なし')}）。</div>`;

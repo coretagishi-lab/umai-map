@@ -27,6 +27,7 @@ const draftTag = (x) => (x.draft ? '<span class="tag tag--draft">下書き</span
 // ── 型C：本 ──
 const BOOK_STATUSES = ['読みたい', '本棚', '受賞作品'];
 const AWARD = '受賞作品';
+const idNum = (x) => parseInt((String(x.id).match(/\d+/) || ['0'])[0], 10);
 const book = {
   prefix: 'b',
   layout: 'grid', canToggle: true, cover: 'book',
@@ -45,6 +46,7 @@ const book = {
     year: num(o.year),
     awards: arr(o.awards),
     summary: String(o.summary || ''),
+    readNo: num(o.readNo), // 本棚の読んだ順（1＝いちばん古い）。ふわが並べ替えのJSONから書く
     // 文庫が出ているか（true の本は表紙に細い青フレーム。未記入は false 扱い）
     hasBunko: o.hasBunko === true,
   }),
@@ -56,8 +58,11 @@ const book = {
   shelf: { seg: AWARD, key: 'year', cols: 5, label: (y) => (y ? `${y}年` : '年不明') },
   // 読みたい棚・本棚も、表紙だけを5列で並べる（「リスト表示」で文字つきの一覧に切替）
   coverCols: 5,
-  // 読みたい棚は指でドラッグして並べ替えられる（並びはこの端末に保存し、JSONでふわに送り返す）
-  reorder: '読みたい',
+  // 読みたい棚・本棚は指でドラッグして並べ替えられる（並びはこの端末に保存し、JSONでふわに送り返す）
+  // 本棚は「読んだ順」：上（左上）がいちばん新しく、下（右下）がいちばん古い＝No. 1
+  reorder: ['読みたい', '本棚'],
+  // 棚ごとの最初の並び。本棚は readNo（読んだ順の番号）の大きい順、無ければ登録の新しい順
+  sortFor: { 本棚: (a, b) => (b.readNo ?? -1) - (a.readNo ?? -1) || idNum(b) - idNum(a) },
   filters: [{ key: 'genre', label: 'ジャンル', get: (x) => x.genre }],
   // 「文庫のみ」ボタン：押すと文庫が出ている本だけにする（3つの棚すべてで効く）
   quick: { label: '文庫のみ', test: (x) => x.hasBunko },
@@ -74,7 +79,7 @@ const book = {
     <span class="lrow__thumb lrow__thumb--book${book.coverCls(x)}">${coverImg(x)}</span>
     <span class="lrow__text"><span class="lrow__title">${draftTag(x)}${h(x.title)}</span>
     <span class="lrow__sub">${h([x.author, x.genre.join('・')].filter(Boolean).join(' ／ '))}</span>
-    <span class="lrow__sub">${x.rating ? `★${x.rating}` : ''}${x._rank ? `　読みたい順 ${x._rank}` : x.priority != null ? `　読みたい順 ${x.priority}` : ''}</span></span>`,
+    <span class="lrow__sub">${x.rating ? `★${x.rating}` : ''}${x.status === '本棚' ? (x._readNo ? `　読んだ順 No. ${x._readNo}` : '') : x.status !== '読みたい' ? '' : x._rank ? `　読みたい順 ${x._rank}` : x.priority != null ? `　読みたい順 ${x.priority}` : ''}</span></span>`,
   detail: (x) => `
     ${x.image ? `<div class="wdetail__img"><img src="${h(x.image)}" alt="" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></div>` : ''}
     <div class="card__main">
@@ -83,9 +88,9 @@ const book = {
       <h2 class="card__name">${h(x.title)}</h2>
       ${x.awards.length ? `<ul class="awards">${x.awards.map((a) => `<li>🏆 ${h(a)}</li>`).join('')}</ul>` : ''}
       ${x.summary ? `<div class="synopsis"><h3>あらすじ</h3><p>${h(x.summary)}</p></div>` : ''}
-      <div class="info">${row('紙の本', x.price)}${row('Kindle', x.priceKindle)}${row('Amazon評価', x.rating ? `★${x.rating}${x.ratingCount ? `（${x.ratingCount.toLocaleString()}件）` : ''}` : '')}${x.status === '読みたい' ? row('読みたい順', x._rank || x.priority) : ''}${row('保存日', x.savedAt)}</div>
+      <div class="info">${row('紙の本', x.price)}${row('Kindle', x.priceKindle)}${row('Amazon評価', x.rating ? `★${x.rating}${x.ratingCount ? `（${x.ratingCount.toLocaleString()}件）` : ''}` : '')}${x.status === '読みたい' ? row('読みたい順', x._rank || x.priority) : ''}${x.status === '本棚' && x._readNo ? row('読んだ順', `No. ${x._readNo}`) : ''}${row('保存日', x.savedAt)}</div>
       ${x.memo ? `<p class="card__memo">${h(x.memo)}</p>` : ''}
-      <div class="card__actions">${x.status === '本棚' && !x.draft ? `<a class="btn btn--libcard" href="library-card.html?id=${encodeURIComponent(x.id)}" target="_blank" rel="noopener">📇 図書館カード（印刷）</a>` : ''}${linkBtn(x.buyUrl, '購入ページを開く', 'btn btn--theme')}${linkBtn(x.url, '元の投稿を開く')}</div>
+      <div class="card__actions">${x.status === '本棚' && !x.draft ? `<a class="btn btn--libcard" href="library-card.html?id=${encodeURIComponent(x.id)}">📇 図書館カード（印刷）</a>` : ''}${linkBtn(x.buyUrl, '購入ページを開く', 'btn btn--theme')}${linkBtn(x.url, '元の投稿を開く')}</div>
     </div>`,
 };
 function coverImg(x) {
@@ -269,7 +274,7 @@ export function mountListView(col, root, { initialId } = {}) {
   });
   root.querySelectorAll('[data-seg]').forEach((b) => b.addEventListener('click', () => {
     seg = b.dataset.seg;
-    if (reordering && seg !== T.reorder) { reordering = false; listEl.className = layout === 'grid' ? 'grid' : 'lrows'; showRbar(); }
+    if (reordering && seg !== sortSeg) { reordering = false; listEl.className = layout === 'grid' ? 'grid' : 'lrows'; showRbar(); }
     root.querySelectorAll('[data-seg]').forEach((x) => x.setAttribute('aria-selected', String(x === b)));
     buildFilters();
     render();
@@ -296,28 +301,46 @@ export function mountListView(col, root, { initialId } = {}) {
       && (!quickOn || T.quick.test(x))
       && T.filters.every((f) => !state[f.key].size || f.get(x).some((v) => state[f.key].has(v)))
       && words.every((w) => x._key.includes(w)));
-    if (T.sort) list.sort(T.sort);
-    return seg === T.reorder ? applyOrder(list) : list;
+    list.sort(sortOf(seg));
+    return canSort(seg) ? applyOrder(list, seg) : list;
   }
 
-  // ── 並べ替え（読みたい棚） ──
-  const ORDER_KEY = `umap-order:${col.id}`;
-  const loadOrder = () => { try { return JSON.parse(localStorage.getItem(ORDER_KEY) || 'null')?.ids || []; } catch { return []; } };
-  const saveOrder = (ids) => { try { localStorage.setItem(ORDER_KEY, JSON.stringify({ ids, updatedAt: new Date().toISOString() })); return true; } catch { return false; } };
-  /** 保存した並びがあればその順に（並びに無い新しい本は、元の読みたい順のまま後ろへ） */
-  function applyOrder(list) {
-    const ids = loadOrder();
+  // ── 並べ替え（読みたい棚・本棚） ──
+  // T.reorder は並べ替えられる棚の値の配列（古い形の文字列1つでも動く）
+  const SORT_SEGS = T.reorder ? [].concat(T.reorder) : [];
+  const canSort = (s) => SORT_SEGS.includes(s);
+  let sortSeg = SORT_SEGS[0]; // 今並べ替えている棚
+  const sortOf = (s) => (T.sortFor && T.sortFor[s]) || T.sort || (() => 0);
+  // 端末に保存するキー：最初の棚（読みたい棚）は前からのキーのまま、ほかの棚は後ろに棚の名前を付ける
+  const orderKey = (s) => (s === SORT_SEGS[0] ? `umap-order:${col.id}` : `umap-order:${col.id}:${s}`);
+  const loadOrder = (s) => { try { return JSON.parse(localStorage.getItem(orderKey(s)) || 'null')?.ids || []; } catch { return []; } };
+  const saveOrder = (ids, s) => { try { localStorage.setItem(orderKey(s), JSON.stringify({ ids, updatedAt: new Date().toISOString() })); return true; } catch { return false; } };
+  /** 保存した並びがあればその順に（並びに無い新しい本は、元の並びのまま前＝新しい側へ。読みたい棚は後ろへ） */
+  function applyOrder(list, s) {
+    const ids = loadOrder(s);
     if (ids.length) {
       const pos = new Map(ids.map((id, i) => [id, i]));
-      list = list.map((x, i) => [x, i]).sort((a, b) => (pos.get(a[0].id) ?? 1e6 + a[1]) - (pos.get(b[0].id) ?? 1e6 + b[1])).map(([x]) => x);
+      const unknown = s === SORT_SEGS[0] ? 1e6 : -1e6; // 本棚に新しく入った本は「いちばん新しい」側（上）に出す
+      list = list.map((x, i) => [x, i]).sort((a, b) => (pos.get(a[0].id) ?? unknown + a[1]) - (pos.get(b[0].id) ?? unknown + b[1])).map(([x]) => x);
     }
     return list;
   }
-  /** 読みたい棚の全冊を今の並びで（絞り込み・検索は無視） */
-  function shelf() { return applyOrder(items.filter((x) => x[T.segment.key] === T.reorder).sort(T.sort)); }
-  function rankAll() { items.forEach((x) => { x._rank = 0; }); shelf().forEach((x, i) => { x._rank = i + 1; }); }
-  /** ふわに送る形：[{id, priority}]（1から順に） */
-  const orderJson = () => JSON.stringify(shelf().filter((x) => !x.draft).map((x, i) => ({ id: x.id, priority: i + 1 })), null, 1);
+  /** 棚の全冊を今の並びで（絞り込み・検索は無視） */
+  function shelf(s = sortSeg) { return applyOrder(items.filter((x) => x[T.segment.key] === s).sort(sortOf(s)), s); }
+  // 読みたい棚：上から 1,2,3…（読みたい順）。本棚：下（いちばん古い）が No. 1
+  function rankAll() {
+    items.forEach((x) => { x._rank = 0; x._readNo = 0; });
+    SORT_SEGS.forEach((s, k) => {
+      const l = shelf(s);
+      l.forEach((x, i) => { if (k === 0) x._rank = i + 1; else x._readNo = l.length - i; });
+    });
+  }
+  /** ふわに送る形：読みたい棚は [{id, priority}]、本棚は [{id, readNo}]（1＝いちばん古い） */
+  const orderJson = () => {
+    const l = shelf().filter((x) => !x.draft);
+    return JSON.stringify(sortSeg === SORT_SEGS[0] ? l.map((x, i) => ({ id: x.id, priority: i + 1 })) : l.map((x, i) => ({ id: x.id, readNo: l.length - i })), null, 1);
+  };
+  const shelfName = (s) => (T.segment.options.find(([v]) => v === s) || [, s])[1];
 
   let reordering = false;
   let changed = false;
@@ -326,7 +349,7 @@ export function mountListView(col, root, { initialId } = {}) {
     if (!rbar) return;
     if (reordering) {
       rbar.hidden = false;
-      rbar.innerHTML = `<p>≡ を押さえたまま上下に動かして並べ替えます（この端末に保存）</p>
+      rbar.innerHTML = `<p>≡ を押さえたまま上下に動かして並べ替えます（この端末に保存）${sortSeg === SORT_SEGS[0] ? '' : '。上がいちばん新しく、いちばん下が No. 1（いちばん古い）'}</p>
         <span class="rbar__btns"><button type="button" class="link-btn" data-r="reset">元の順に戻す</button><button type="button" class="btn btn--theme" data-r="done">完了</button></span>`;
     } else if (changed) {
       rbar.hidden = false;
@@ -337,13 +360,14 @@ export function mountListView(col, root, { initialId } = {}) {
   rbar?.addEventListener('click', async (e) => {
     const r = e.target.closest('[data-r]')?.dataset.r;
     if (r === 'done') { reordering = false; listEl.className = layout === 'grid' ? 'grid' : 'lrows'; render(); showRbar(); }
-    if (r === 'reset') { try { localStorage.removeItem(ORDER_KEY); } catch { /* なし */ } changed = true; render(); }
+    if (r === 'reset') { try { localStorage.removeItem(orderKey(sortSeg)); } catch { /* なし */ } changed = true; render(); }
     if (r === 'copy') e.target.textContent = (await copyText(orderJson())) ? 'コピーしました' : 'コピーできませんでした';
-    if (r === 'share') await shareText(`${col.name}：読みたい順`, orderJson());
+    if (r === 'share') await shareText(`${col.name}：${sortSeg === SORT_SEGS[0] ? '読みたい順' : '読んだ順'}`, orderJson());
     if (r === 'x') { changed = false; showRbar(); }
   });
   $('.wreorder')?.addEventListener('click', () => {
-    if (seg !== T.reorder) { root.querySelector(`[data-seg="${T.reorder}"]`)?.click(); }
+    sortSeg = canSort(seg) ? seg : SORT_SEGS[0];
+    if (seg !== sortSeg) { root.querySelector(`[data-seg="${sortSeg}"]`)?.click(); }
     reordering = !reordering;
     listEl.className = reordering ? 'lrows lrows--sort' : layout === 'grid' ? 'grid' : 'lrows';
     render();
@@ -405,7 +429,7 @@ export function mountListView(col, root, { initialId } = {}) {
         const ids = shelf().map((x) => x.id);
         const [m] = ids.splice(from, 1);
         ids.splice(to, 0, m);
-        saveOrder(ids);
+        saveOrder(ids, sortSeg);
         changed = true;
       }
       render();
@@ -424,7 +448,7 @@ export function mountListView(col, root, { initialId } = {}) {
       return;
     }
     const n = T.filters.reduce((a, f) => a + state[f.key].size, 0);
-    const rb = $('.wreorder'); if (rb) rb.hidden = seg !== T.reorder || shelf().length < 2;
+    const rb = $('.wreorder'); if (rb) rb.hidden = !canSort(seg) || shelf(seg).length < 2;
     const lb = $('.wlayout'); if (lb) lb.hidden = !!(T.shelf && seg === T.shelf.seg);
     badge.hidden = n === 0;
     badge.textContent = String(n);
