@@ -77,15 +77,14 @@
   .read__sep { color: var(--c); }
 
   /* 要約：罫線の上に文字を載せる */
-  .sum { flex: 1; min-height: 0; display: flex; flex-direction: column; margin-top: 2.4mm; }
+  .sum { position: relative; flex: 1; min-height: 0; display: flex; flex-direction: column; margin-top: 2.4mm; }
+  .sum__lines { position: absolute; left: 0; right: 0; bottom: 0; }
+  .sum__lines i { position: absolute; left: 0; right: 0; height: 0; border-top: .25mm solid var(--c-soft); }
   .sum__h { display: flex; align-items: baseline; gap: 2mm; color: var(--c); font-size: 7.5pt; font-weight: 700; letter-spacing: .15em; padding-bottom: .8mm; border-bottom: .4mm solid var(--c); }
   .sum__body {
     flex: 1; min-height: 0; overflow: hidden; margin: 0;
-    --lh: 3.9mm; font-size: 7pt; line-height: var(--lh); text-align: justify; text-indent: 1em;
-    background-image: linear-gradient(to bottom, transparent calc(var(--lh) - .25mm), var(--c-soft) calc(var(--lh) - .25mm), var(--c-soft) var(--lh));
-    background-size: 100% var(--lh); background-repeat: repeat-y; padding-top: 0;
-    /* 罫線を文字のすぐ下に寄せる（行の高さと文字の大きさの差の分だけ上げる。fitSummary で計算） */
-    background-position: 0 var(--shift, 0mm);
+    --lh: 16px; font-size: 10px; line-height: var(--lh); text-align: justify; text-indent: 1em;
+    position: relative; z-index: 1;
   }
 
   @page { size: 105mm 148mm; margin: 0; } /* A6 */
@@ -172,26 +171,39 @@ function render(b, extra, no) {
       </div>
       <section class="sum">
         <div class="sum__h"><span>あらすじ</span></div>
-        <p class="sum__body" id="sum">${h(summary)}</p>
+        <div class="sum__lines" aria-hidden="true"></div><p class="sum__body" id="sum">${h(summary)}</p>
       </section>
     </article>`;
   fitSummary();
   fitScreen();
 }
 
-// 要約が枠に入りきるまで、文字と行の間隔を少しずつ小さくする（下限 5.6pt）
+// 要約が枠に入りきるまで、文字と行の間隔を少しずつ小さくする（下限 約5.6pt）
+// 行の高さは「ちょうどの画素数（整数）」にする。端数があると、下に行くほど文字と罫線が少しずつずれるため
 function fitSummary() {
   const el = $('#sum');
   if (!el) return;
-  let pt = 7.6;
+  let px = 10.4; // 約7.8pt
   const set = () => {
-    const f = pt * 0.3528, lh = f * 1.62;
-    el.style.fontSize = `${pt}pt`;
-    el.style.setProperty('--lh', `${lh.toFixed(2)}mm`);
-    el.style.setProperty('--shift', `${(-((lh - f) / 2 - 0.45)).toFixed(2)}mm`);
+    const lh = Math.round(px * 1.6);
+    el.style.fontSize = `${px}px`;
+    el.style.setProperty('--lh', `${lh}px`);
+    // 罫線を文字の下端のすぐ下（約0.4mm）に来るように上げる
+    el.style.setProperty('--shift', `${-(Math.round((lh - px) / 2) - 2)}px`);
   };
   set();
-  while (el.scrollHeight > el.clientHeight + 1 && pt > 5.6) { pt -= 0.2; set(); }
+  while (el.scrollHeight > el.clientHeight + 1 && px > 7.5) { px -= 0.2; set(); }
+  drawLines(el);
+}
+
+// 罫線：1行ごとに細い線（部品）を置く。背景の模様より印刷がくっきりする
+function drawLines(el) {
+  const lh = parseFloat(el.style.getPropertyValue('--lh'));
+  const shift = parseFloat(el.style.getPropertyValue('--shift'));
+  const box = el.parentNode.querySelector('.sum__lines');
+  const n = Math.floor((el.clientHeight - shift) / lh);
+  box.style.top = `${el.offsetTop}px`;
+  box.innerHTML = Array.from({ length: n }, (_, i) => `<i style="top:${(i + 1) * lh + shift - 1}px"></i>`).join('');
 }
 
 // 画面ではカードを横幅に合わせて大きく／小さく見せる（印刷は実寸）
