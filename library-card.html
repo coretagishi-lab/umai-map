@@ -10,7 +10,7 @@
      中身：data/books.json（書名・著者・表紙・読んだ日）＋ data/book-cards.json（出版社・発売日・長い要約など） -->
 <link rel="stylesheet" href="vendor/fonts/card-fonts.css">
 <style>
-  :root { --ink: #2b2a26; --paper: #fbf7ea; --c: #2f6b52; --c-soft: rgba(47,107,82,.45); }
+  :root { --ink: #2b2a26; --paper: #fff; --c: #2f6b52; --c-soft: rgba(47,107,82,.45); }
   * { box-sizing: border-box; }
   html, body { margin: 0; }
   body {
@@ -31,6 +31,24 @@
   .bar .print { background: var(--c); color: #fff; font-weight: 700; }
   .stage { padding: 18px 12px 40px; display: flex; justify-content: center; }
   .scale { transform-origin: top center; }
+  .mode { display: flex; background: #eee; border-radius: 999px; padding: 3px; }
+  .mode button { padding: 6px 12px !important; background: transparent !important; font-size: 13px !important; }
+  .mode button[aria-pressed="true"] { background: #fff !important; box-shadow: 0 1px 3px rgba(0,0,0,.15); font-weight: 700; }
+
+  /* トンボ（切り取りの目印）：カードの四隅の外側に、切る線の延長を細い線で出す */
+  .trim { position: relative; padding: 14mm; background: #fff; }
+  .tm { position: absolute; width: 0; height: 0; }
+  .tm::before, .tm::after { content: ""; position: absolute; background: #000; }
+  .tm::before { height: .15mm; width: 9mm; top: -.075mm; }   /* 横の線 */
+  .tm::after { width: .15mm; height: 9mm; left: -.075mm; }   /* 縦の線 */
+  .tm--tl { left: 14mm; top: 14mm; }   .tm--tl::before { right: 3mm; } .tm--tl::after { bottom: 3mm; }
+  .tm--tr { right: 14mm; top: 14mm; }  .tm--tr::before { left: 3mm; }  .tm--tr::after { bottom: 3mm; }
+  .tm--bl { left: 14mm; bottom: 14mm; } .tm--bl::before { right: 3mm; } .tm--bl::after { top: 3mm; }
+  .tm--br { right: 14mm; bottom: 14mm; } .tm--br::before { left: 3mm; } .tm--br::after { top: 3mm; }
+  .trim__note { position: absolute; left: 0; right: 0; text-align: center; bottom: 5mm; font: 6pt sans-serif; color: #999; }
+  /* A6の紙に直接刷るときは、トンボと余白を出さない */
+  body.a6 .trim { padding: 0; }
+  body.a6 .tm, body.a6 .trim__note { display: none; }
   .msg { padding: 40px 20px; text-align: center; font-family: sans-serif; color: #555; }
 
   /* ── カード本体（A6） ── */
@@ -91,11 +109,12 @@
     position: relative; z-index: 1;
   }
 
-  @page { size: 105mm 148mm; margin: 0; } /* A6 */
   @media print {
     body { background: none; }
     .bar { display: none; }
     .stage { padding: 0; display: block; }
+    body:not(.a6) .stage { display: flex; justify-content: center; padding-top: 12mm; }
+    .trim { break-inside: avoid; }
     .scale { transform: none !important; height: auto !important; }
     .card { box-shadow: none; page-break-after: avoid; break-after: avoid; }
   }
@@ -104,6 +123,10 @@
 <body>
 <div class="bar" id="bar">
   <span class="bar__title">図書館カード（A6）</span>
+  <span class="mode" role="group" aria-label="印刷する紙">
+    <button type="button" data-mode="a4">A4の紙（トンボ付き）</button>
+    <button type="button" data-mode="a6">A6の紙</button>
+  </span>
   <button class="print" type="button" id="print">印刷する</button>
 </div>
 <div class="stage"><div class="scale" id="scale"><div class="msg">読み込み中…</div></div></div>
@@ -153,6 +176,7 @@ function render(b, extra, no) {
   const awards = Array.isArray(x.awards) ? x.awards : [];
   const summary = x.cardSummary || b.summary || '';
   $('#scale').innerHTML = `
+    <div class="trim" id="trim"><i class="tm tm--tl"></i><i class="tm tm--tr"></i><i class="tm tm--bl"></i><i class="tm tm--br"></i><span class="trim__note">四隅の線の延長線上で切ってください</span>
     <article class="card" id="card">
       <div class="band"></div>
       <div class="tab sans">${h(genres[0] || '本')}</div>
@@ -178,7 +202,7 @@ function render(b, extra, no) {
         <div class="sum__h"><span>あらすじ</span></div>
         <div class="sum__lines" aria-hidden="true"></div><p class="sum__body" id="sum">${h(summary)}</p>
       </section>
-    </article>`;
+    </article></div>`;
   fitRows();
   fitSummary();
   fitScreen();
@@ -231,13 +255,27 @@ function drawLines(el) {
 
 // 画面ではカードを横幅に合わせて大きく／小さく見せる（印刷は実寸）
 function fitScreen() {
-  const card = $('#card'), sc = $('#scale');
+  const card = $('#trim'), sc = $('#scale');
   if (!card) return;
   const w = card.offsetWidth, hgt = card.offsetHeight;
   const k = Math.min(2.4, (document.documentElement.clientWidth - 24) / w);
   sc.style.transform = `scale(${k})`;
   sc.style.height = `${hgt * k}px`;
 }
+
+// 印刷する紙：A4（カードは実寸A6・トンボ付き）／A6の紙に直接。選んだほうをこの端末に覚えておく
+const pageCss = document.head.appendChild(document.createElement('style'));
+function setMode(m) {
+  document.body.classList.toggle('a6', m === 'a6');
+  pageCss.textContent = m === 'a6' ? '@page { size: 105mm 148mm; margin: 0; }' : '@page { size: 210mm 297mm; margin: 0; }';
+  document.querySelectorAll('.mode button').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.mode === m)));
+  try { localStorage.setItem('libcard-paper', m); } catch {}
+  fitScreen();
+}
+document.querySelectorAll('.mode button').forEach((x) => x.addEventListener('click', () => setMode(x.dataset.mode)));
+let paper = 'a4';
+try { paper = localStorage.getItem('libcard-paper') || 'a4'; } catch {}
+setMode(paper);
 
 // 書体の読み込みが終わってから印刷する（途中だと別の書体で刷られるため）
 $('#print').addEventListener('click', async () => { try { await document.fonts.ready; } catch {} fitSummary(); window.print(); });
