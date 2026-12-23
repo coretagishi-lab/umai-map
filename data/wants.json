@@ -1717,7 +1717,6 @@
   "genre": "物",
   "id": "want-81",
   "image": "media/wants/DhFXmB6xsdf.jpg",
-  "thumbnail": "DhFXmB6xsdf.jpg",
   "memo": "AkUA（@akua_embroidery）「褒められバッグ」。オールブラックのドローストリングバッグ、刺繍生地・レザータグ。オンラインショップは月に1度の限定販売で、今回は年内最後の販売会 2026-12-19(土)21:00〜12-20(日)23:59の2日間限定。委託販売は帝国ホテル一フジ商会。価格はオンラインショップで確認できず未確認。サムネイルDrive: DhFXmB6xsdf.jpg (13J9saJa9vC3_ImX_R0xOEaZCbwlp0RLG)",
   "price": "",
   "priceJpy": null,
@@ -1731,7 +1730,30 @@
    "AkUA",
    "褒められバッグ"
   ],
+  "thumbnail": "DhFXmB6xsdf.jpg",
   "title": "AkUA オールブラック ドローストリングバッグ（褒められバッグ）",
   "url": "https://www.instagram.com/reel/DhFXmB6xsdf/"
+ },
+ {
+  "buyUrl": "",
+  "genre": "物",
+  "id": "want-82",
+  "image": "",
+  "thumbnail": "",
+  "memo": "小物ロマン（@komono.roman）の超小物特化ブランドNICHE WORKS第一弾。温泉・銭湯のリターン式100円玉を2枚だけ入れる超小型コインホルダー（下駄箱1枚・ロッカー1枚）。初回販売分980円は2026-12-22販売開始で全色完売、再販検討中。一般販売分は2027-01-22以降入荷次第、通常カラー1,400円・蓄光カラー1,900円。商品リンクは@nicheworks_official。サムネイルは元投稿画像を特定できず空欄。",
+  "price": "約¥980",
+  "priceJpy": 980,
+  "savedAt": "2026-12-23",
+  "sns": "instagram",
+  "status": "気になる",
+  "tags": [
+   "コインホルダー",
+   "温泉",
+   "銭湯",
+   "NICHE WORKS",
+   "小物ロマン"
+  ],
+  "title": "NICHE WORKS フロコイン（100円2枚用コインホルダー）",
+  "url": "https://www.instagram.com/reel/DhQIr-tTg_t/"
  }
 ]

@@ -779,5 +779,54 @@
   ],
   "title": "告白",
   "url": ""
+ },
+ {
+  "author": "中山七里",
+  "buyUrl": "https://www.amazon.co.jp/dp/4408553980",
+  "genre": "ミステリー",
+  "hasBunko": true,
+  "id": "book-32",
+  "image": "media/books/book-32-waraushukujo.jpg",
+  "memo": "実業之日本社文庫（2017年12月発売、ISBN 978-4-408-55398-6）。美貌と明晰な頭脳を持つ悪女・蒲生美智留を描くミステリー。続編に『ふたたび嗤う淑女』『嗤う淑女 二人』",
+  "price": 968,
+  "priceKindle": null,
+  "priority": 32,
+  "rating": 4.1,
+  "ratingCount": 1802,
+  "savedAt": "2026-12-23",
+  "sns": "",
+  "status": "読みたい",
+  "summary": "中学時代、いじめと病に絶望した野々宮恭子は、従姉妹の蒲生美智留に命を救われる。美貌と明晰な頭脳を持つ彼女への強烈な憧れが、地獄の始まりだった。史上最恐の悪女ミステリー。",
+  "tags": [
+   "ミステリー",
+   "中山七里"
+  ],
+  "title": "嗤う淑女",
+  "url": ""
+ },
+ {
+  "author": "ジャレド・ダイアモンド（倉骨彰訳）",
+  "buyUrl": "https://www.amazon.co.jp/dp/4794218780",
+  "genre": "ノンフィクション",
+  "hasBunko": true,
+  "id": "book-33",
+  "image": "media/books/book-33-guns-germs-steel.jpg",
+  "memo": "草思社文庫（ISBN 978-4-7942-1878-0）。一万三〇〇〇年にわたる人類史の謎。上巻。著作累計130万部突破",
+  "price": 1210,
+  "priceKindle": null,
+  "priority": 33,
+  "rating": 4.4,
+  "ratingCount": 2488,
+  "savedAt": "2026-12-23",
+  "sns": "",
+  "status": "読みたい",
+  "summary": "なぜ文明の発展に大陸ごとの差が生まれたのか。銃・病原菌・鉄を手にした側とそうでない側の明暗を、地理と環境の条件から解き明かす人類史の名著、上巻。",
+  "tags": [
+   "ノンフィクション",
+   "人類史",
+   "ジャレド・ダイアモンド"
+  ],
+  "title": "銃・病原菌・鉄（上）一万三〇〇〇年にわたる人類史の謎",
+  "url": ""
  }
 ]
