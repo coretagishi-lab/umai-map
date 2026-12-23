@@ -38,20 +38,12 @@
   .mode button { padding: 6px 12px !important; background: transparent !important; font-size: 13px !important; }
   .mode button[aria-pressed="true"] { background: #fff !important; box-shadow: 0 1px 3px rgba(0,0,0,.15); font-weight: 700; }
 
-  /* トンボ（切り取りの目印）：カードの四隅の外側に、切る線の延長を細い線で出す */
-  .trim { position: relative; padding: 14mm; background: #fff; }
-  .tm { position: absolute; width: 0; height: 0; }
-  .tm::before, .tm::after { content: ""; position: absolute; background: #000; }
-  .tm::before { height: .15mm; width: 9mm; top: -.075mm; }   /* 横の線 */
-  .tm::after { width: .15mm; height: 9mm; left: -.075mm; }   /* 縦の線 */
-  .tm--tl { left: 14mm; top: 14mm; }   .tm--tl::before { right: 3mm; } .tm--tl::after { bottom: 3mm; }
-  .tm--tr { right: 14mm; top: 14mm; }  .tm--tr::before { left: 3mm; }  .tm--tr::after { bottom: 3mm; }
-  .tm--bl { left: 14mm; bottom: 14mm; } .tm--bl::before { right: 3mm; } .tm--bl::after { top: 3mm; }
-  .tm--br { right: 14mm; bottom: 14mm; } .tm--br::before { left: 3mm; } .tm--br::after { top: 3mm; }
-  .trim__note { position: absolute; left: 0; right: 0; text-align: center; bottom: 5mm; font: 6pt sans-serif; color: #999; }
-  /* A6の紙に直接刷るときは、トンボと余白を出さない */
+  /* 切り取り線：カードのまわりを一周、細い線で囲む（線に沿って切れば 100×146mm） */
+  .trim { position: relative; padding: 8mm; background: #fff; }
+  .cutline { position: absolute; inset: 0; border: .15mm solid #8a8a8a; pointer-events: none; z-index: 5; }
+  .trim__note { position: absolute; left: 0; right: 0; text-align: center; bottom: 2.5mm; font: 6pt sans-serif; color: #999; }
   body.a6 .trim { padding: 1mm 2.5mm; } /* A6の紙（105×148mm）に刷るときは、カード（100×146mm）を真ん中に置く */
-  body.a6 .tm, body.a6 .trim__note { display: none; }
+  body.a6 .trim__note { display: none; }
   .msg { padding: 40px 20px; text-align: center; font-family: sans-serif; color: #555; }
 
   /* ── カード本体：A6のノート（実測 148×102mm）に上下左右1mmずつ余白を残して貼れる大きさ＝100×146mm ── */
@@ -129,7 +121,7 @@
   <span class="bar__title">図書館カード</span>
   <span class="bar__memo" title="スマホから印刷するときは、印刷画面のサイズ調整を92%にする">📱スマホ印刷は<br><b>92%</b>に縮小</span>
   <span class="mode" role="group" aria-label="印刷する紙">
-    <button type="button" data-mode="a4">A4の紙（トンボ付き）</button>
+    <button type="button" data-mode="a4">A4の紙（切り取り線付き）</button>
     <button type="button" data-mode="a6">A6の紙</button>
   </span>
   <button class="print" type="button" id="print">印刷する</button>
@@ -181,7 +173,7 @@ function render(b, extra, no) {
   const awards = Array.isArray(x.awards) ? x.awards : [];
   const summary = x.cardSummary || b.summary || '';
   $('#scale').innerHTML = `
-    <div class="trim" id="trim"><i class="tm tm--tl"></i><i class="tm tm--tr"></i><i class="tm tm--bl"></i><i class="tm tm--br"></i><span class="trim__note">四隅の線の延長線上で切ってください</span>
+    <div class="trim" id="trim"><span class="trim__note">まわりの線に沿って切ってください</span>
     <article class="card" id="card">
       <div class="band"></div>
       <div class="tab sans">${h(genres[0] || '本')}</div>
@@ -207,6 +199,7 @@ function render(b, extra, no) {
         <div class="sum__h"><span>あらすじ</span></div>
         <div class="sum__lines" aria-hidden="true"></div><p class="sum__body" id="sum">${h(summary)}</p>
       </section>
+      <i class="cutline" aria-hidden="true"></i>
     </article></div>`;
   fitRows();
   fitSummary();
@@ -268,7 +261,7 @@ function fitScreen() {
   sc.style.height = `${hgt * k}px`;
 }
 
-// 印刷する紙：A4（カードは実寸A6・トンボ付き）／A6の紙に直接。選んだほうをこの端末に覚えておく
+// 印刷する紙：A4（カードは実寸100×146mm・切り取り線付き）／A6の紙に直接。選んだほうをこの端末に覚えておく
 const pageCss = document.head.appendChild(document.createElement('style'));
 function setMode(m) {
   document.body.classList.toggle('a6', m === 'a6');
