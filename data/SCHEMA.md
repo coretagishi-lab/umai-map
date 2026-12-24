@@ -224,6 +224,13 @@
 | image | 表紙画像のパス（例 `media/books/book-01-shokuzai.jpg`）。画像はふわが用意し、Claudeが幅360pxのJPEGに縮めて `media/books/` に置く。自動取得はしない |
 | url / sns / savedAt / tags / memo | 共通項目 |
 
+### 読書の記録（購入済み → 読み始めた → 読み終わった）
+
+- 本の詳細の「読書の記録」：読みたい棚の本は「🛒 購入済みにする（本棚へ）」で本棚に移る（未読）。本棚で「📖 読み始めた」→ 読書中（表紙の左上に📖）、「✅ 読み終わった」→ 読了。日付はタップで直せ、「取り消す」で消せる（全部消すと元の棚に戻る）。
+- 記録はその端末の localStorage（キー `umap-reading:books`、`{id:{purchased, readStart, readEnd}}`）。詳細の「ふわに送るJSONをコピー」で `[{"id","title","purchased","readStart","readEnd","status"}]` を取り出し、ふわが books.json の各本に `purchased`／`readStart`／`readEnd`（YYYY-MM-DD）と `status: "本棚"` を反映すると正式になる。
+- 本棚の並び（上ほど新しい）：読書中・未読 → 読み終わった日があって readNo が無い本 → readNo の大きい順 → それ以外。図書館カードの No. も同じ並び（いちばん下が No. 1）。
+- 図書館カードの「読んだ日」には readStart〜readEnd がそのまま入る。
+
 ### 図書館カード（data/book-cards.json）
 
 本棚（読了）の本の詳細に「図書館カード（印刷）」ボタンが出る。押すと `library-card.html?id=本のid` が開き、A6（105×148mm）でそのまま印刷できる。

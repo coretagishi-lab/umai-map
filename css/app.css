@@ -534,3 +534,19 @@ body:has(.wdetail:not([hidden])) .add-btn { display: none; }
 .tile__img--book.cover--bunko, .lrow__thumb--book.cover--bunko { position: relative; }
 .wquick[aria-pressed="true"] { background: var(--bunko); color: #fff; font-weight: 700; }
 .tag--bunko { background: color-mix(in srgb, var(--bunko) 12%, white); color: var(--bunko); font-weight: 700; }
+/* 本：読書中（📖）・購入済みで未読 の印（表紙の左上） */
+.cover--reading::before, .cover--unread::before { position: absolute; top: 3px; left: 3px; z-index: 2; pointer-events: none; }
+.cover--reading::before { content: "📖"; font-size: 14px; line-height: 1; padding: 3px; background: rgba(255,255,255,.92); border-radius: 50%; box-shadow: 0 1px 2px rgba(0,0,0,.25); }
+.cover--unread::before { content: "未読"; font-size: 9px; font-weight: 700; line-height: 1; padding: 3px 4px; color: #fff; background: rgba(60,60,70,.82); border-radius: 4px; }
+.tile__img--book.cover--reading, .tile__img--book.cover--unread, .lrow__thumb--book.cover--reading, .lrow__thumb--book.cover--unread { position: relative; }
+.tag--reading { background: #fff3d6; color: #8a5a00; }
+/* 本：詳細の「読書の記録」 */
+.readlog { margin: 12px 0 0; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; }
+.readlog h3 { margin: 0 0 6px; font-size: 13px; color: var(--muted); }
+.readlog__row { display: flex; align-items: center; gap: 8px; padding: 4px 0; font-size: 14px; }
+.readlog__k { flex: none; width: 5.5em; color: var(--muted); font-size: 13px; }
+.readlog__date { font: inherit; padding: 4px 6px; border: 1px solid var(--line); border-radius: 8px; background: #fff; min-width: 0; }
+.readlog__x { margin-left: auto; font-size: 12px; }
+.readlog__hint { font-size: 12px; color: var(--muted); }
+.readlog__btns { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
+.readlog__note { margin: 8px 0 0; font-size: 12px; color: var(--muted); }

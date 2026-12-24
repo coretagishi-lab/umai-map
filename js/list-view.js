@@ -6,6 +6,7 @@ import { withAffiliate } from './affiliate.js';
 import { unwrapList } from './normalize.js';
 import { copyText, shareText } from './drafts.js';
 import { getDrafts, draftActionsHtml } from './drafts.js';
+import { getReading, setReading, applyReading, today, shelfCompare } from './reading.js';
 
 const arr = (v) => (Array.isArray(v) ? v.map(String) : String(v || '').split(/[、,／/]+/)).map((s) => s.trim()).filter(Boolean);
 const num = (v) => (v === null || v === '' || v === undefined || !Number.isFinite(Number(v)) ? null : Number(v));
@@ -47,6 +48,10 @@ const book = {
     awards: arr(o.awards),
     summary: String(o.summary || ''),
     readNo: num(o.readNo), // 本棚の読んだ順（1＝いちばん古い）。ふわが並べ替えのJSONから書く
+    // 購入日・読み始めた日・読み終わった日（YYYY-MM-DD）。詳細のボタンでこの端末に記録し、ふわが books.json に反映する
+    purchased: String(o.purchased || ''),
+    readStart: String(o.readStart || ''),
+    readEnd: String(o.readEnd || ''),
     // 文庫が出ているか（true の本は表紙に細い青フレーム。未記入は false 扱い）
     hasBunko: o.hasBunko === true,
   }),
@@ -62,12 +67,14 @@ const book = {
   // 本棚は「読んだ順」：上（左上）がいちばん新しく、下（右下）がいちばん古い＝No. 1
   reorder: ['読みたい', '本棚'],
   // 棚ごとの最初の並び。本棚は readNo（読んだ順の番号）の大きい順、無ければ登録の新しい順
-  sortFor: { 本棚: (a, b) => (b.readNo ?? -1) - (a.readNo ?? -1) || idNum(b) - idNum(a) },
+  sortFor: { 本棚: shelfCompare },
   filters: [{ key: 'genre', label: 'ジャンル', get: (x) => x.genre }],
   // 「文庫のみ」ボタン：押すと文庫が出ている本だけにする（3つの棚すべてで効く）
   quick: { label: '文庫のみ', test: (x) => x.hasBunko },
-  // 表紙につける印（文庫あり＝青フレーム）
-  coverCls: (x) => (x.hasBunko ? ' cover--bunko' : ''),
+  // 表紙につける印（文庫あり＝青フレーム、読書中＝左上に📖、購入済みで未読＝左上に「未読」）
+  coverCls: (x) => (x.hasBunko ? ' cover--bunko' : '') + (x.shelfState === '読書中' ? ' cover--reading' : x.shelfState === '未読' ? ' cover--unread' : ''),
+  // 端末に記録した「購入済み／読み始めた／読み終わった」を重ねる（棚の移動もここで決まる）
+  overlay: (x) => applyReading(x),
   text: (x) => [x.title, x.author, ...x.tags, x.memo, ...x.genre, ...x.awards, x.summary],
   sub: (x) => [x.author, x.price].filter(Boolean).join('・'),
   tile: (x) => `
@@ -83,16 +90,36 @@ const book = {
   detail: (x) => `
     ${x.image ? `<div class="wdetail__img"><img src="${h(x.image)}" alt="" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></div>` : ''}
     <div class="card__main">
-      <div class="card__tags">${draftTag(x)}<span class="tag">${h(x.status === '本棚' ? '本棚（読了）' : x.status === AWARD ? '受賞作品' : '読みたい')}</span>${x.hasBunko ? '<span class="tag tag--bunko">文庫あり</span>' : ''}${x.genre.map((g) => `<span class="tag">${h(g)}</span>`).join('')}</div>
+      <div class="card__tags">${draftTag(x)}<span class="tag${x.shelfState === '読書中' ? ' tag--reading' : ''}">${h(x.status === '本棚' ? `本棚（${x.shelfState === '読書中' ? '📖 読書中' : x.shelfState === '未読' ? '購入済み・未読' : '読了'}）` : x.status === AWARD ? '受賞作品' : '読みたい')}</span>${x.hasBunko ? '<span class="tag tag--bunko">文庫あり</span>' : ''}${x.genre.map((g) => `<span class="tag">${h(g)}</span>`).join('')}</div>
       ${x.author ? `<p class="wdetail__brand">${h(x.author)}</p>` : ''}
       <h2 class="card__name">${h(x.title)}</h2>
       ${x.awards.length ? `<ul class="awards">${x.awards.map((a) => `<li>🏆 ${h(a)}</li>`).join('')}</ul>` : ''}
       ${x.summary ? `<div class="synopsis"><h3>あらすじ</h3><p>${h(x.summary)}</p></div>` : ''}
       <div class="info">${row('紙の本', x.price)}${row('Kindle', x.priceKindle)}${row('Amazon評価', x.rating ? `★${x.rating}${x.ratingCount ? `（${x.ratingCount.toLocaleString()}件）` : ''}` : '')}${x.status === '読みたい' ? row('読みたい順', x._rank || x.priority) : ''}${x.status === '本棚' && x._readNo ? row('読んだ順', `No. ${x._readNo}`) : ''}${row('保存日', x.savedAt)}</div>
       ${x.memo ? `<p class="card__memo">${h(x.memo)}</p>` : ''}
-      <div class="card__actions">${x.status === '本棚' && !x.draft ? `<a class="btn btn--libcard" href="library-card.html?v=e5d2d573&id=${encodeURIComponent(x.id)}">📇 図書館カード（印刷）</a>` : ''}${linkBtn(x.buyUrl, '購入ページを開く', 'btn btn--theme')}${linkBtn(x.url, '元の投稿を開く')}</div>
+      ${readLogHtml(x)}
+      <div class="card__actions">${x.status === '本棚' && !x.draft ? `<a class="btn btn--libcard" href="library-card.html?v=f1accdf0&id=${encodeURIComponent(x.id)}">📇 図書館カード（印刷）</a>` : ''}${linkBtn(x.buyUrl, '購入ページを開く', 'btn btn--theme')}${linkBtn(x.url, '元の投稿を開く')}</div>
     </div>`,
 };
+// 詳細の「読書の記録」：購入済み → 読み始めた → 読み終わった。日付はタップで直せる
+function readLogHtml(x) {
+  if (x.status !== '読みたい' && x.status !== '本棚') return '';
+  const dateRow = (k, label) => (x[k] ? `<div class="readlog__row"><span class="readlog__k">${label}</span><input type="date" class="readlog__date" data-read-date="${k}" value="${h(x[k])}" aria-label="${label}の日付"><button type="button" class="link-btn readlog__x" data-read-clear="${k}" aria-label="${label}を取り消す">取り消す</button></div>` : '');
+  const btn = (k, label, cls = 'btn') => `<button type="button" class="${cls}" data-read="${k}">${label}</button>`;
+  const btns = [];
+  if (x.status === '読みたい') btns.push(btn('purchased', '🛒 購入済みにする（本棚へ）', 'btn btn--theme'), btn('readStart', '📖 読み始めた'));
+  else if (x.shelfState === '未読') btns.push(btn('readStart', '📖 読み始めた', 'btn btn--theme'));
+  else if (x.shelfState === '読書中') btns.push(btn('readEnd', '✅ 読み終わった', 'btn btn--theme'));
+  // 本棚の読了本で日付が無いもの（前から本棚にある本）は、あとから日付を入れられる
+  const fill = x.shelfState === '読了' ? ['readStart', 'readEnd'].filter((k) => !x[k]).map((k) => `<div class="readlog__row"><span class="readlog__k">${k === 'readStart' ? '読み始め' : '読み終わり'}</span><input type="date" class="readlog__date" data-read-date="${k}" value="" aria-label="日付を入れる"><span class="readlog__hint">日付を入れる</span></div>`).join('') : '';
+  return `<div class="readlog">
+    <h3>読書の記録</h3>
+    ${dateRow('purchased', '購入')}${dateRow('readStart', '読み始め')}${dateRow('readEnd', '読み終わり')}${fill}
+    ${btns.length ? `<div class="readlog__btns">${btns.join('')}</div>` : ''}
+    ${x.readLocal ? '<p class="readlog__note">この端末に記録しています。<button type="button" class="link-btn" data-read-copy>ふわに送るJSONをコピー</button></p>' : ''}
+  </div>`;
+}
+
 function coverImg(x) {
   return x.image
     ? `<img src="${h(x.image)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'tile__ph',textContent:this.dataset.ph}))" data-ph="${h(initial(x.title))}">`
@@ -228,6 +255,7 @@ export function mountListView(col, root, { initialId } = {}) {
     }).then(unwrapList)));
     const drafts = getDrafts(col.id).map((d) => ({ ...d, _draft: true }));
     items = [...parts.flat(), ...drafts].map(T.normalize);
+    if (T.overlay) items.forEach(T.overlay);
     items.forEach((x) => { x._key = toKey(T.text(x).join(' ')); });
     buildFilters();
     render();
@@ -499,12 +527,51 @@ export function mountListView(col, root, { initialId } = {}) {
   function open(id) {
     const x = items.find((i) => i.id === id);
     if (!x) return;
+    openId = id;
     detailBody.innerHTML = T.detail(x) + (x.draft ? draftActionsHtml(col.id, x.id) : '');
     detail.hidden = false;
     const url = `#${col.id}/${encodeURIComponent(id)}`;
     if (!inHistory) { history.pushState({ list: true }, '', url); inHistory = true; } else history.replaceState({ list: true }, '', url);
   }
   function hideDetail() { detail.hidden = true; }
+
+  // 読書の記録のボタン・日付（本のタブだけ）
+  let openId = null;
+  function refreshDetail() {
+    const x = items.find((i) => i.id === openId);
+    if (!x) return;
+    T.overlay?.(x);
+    if (T.reorder) rankAll();
+    const top = detail.querySelector('.wdetail__panel')?.scrollTop || 0;
+    detailBody.innerHTML = T.detail(x) + (x.draft ? draftActionsHtml(col.id, x.id) : '');
+    const pnl = detail.querySelector('.wdetail__panel'); if (pnl) pnl.scrollTop = top;
+    buildFilters();
+    render();
+  }
+  const readingJson = () => {
+    const all = getReading();
+    return JSON.stringify(Object.entries(all).map(([id, r]) => {
+      const x = items.find((i) => i.id === id);
+      const o = { id, title: x?.title || '' };
+      for (const k of ['purchased', 'readStart', 'readEnd']) if (k in r) o[k] = r[k] || null;
+      if (x) o.status = x.status;
+      return o;
+    }), null, 1);
+  };
+  detailBody.addEventListener('click', async (e) => {
+    const b = e.target.closest('[data-read],[data-read-clear],[data-read-copy]');
+    if (!b || !openId) return;
+    if (b.dataset.read) setReading(openId, { [b.dataset.read]: today() });
+    else if (b.dataset.readClear) setReading(openId, { [b.dataset.readClear]: null });
+    else if (b.hasAttribute('data-read-copy')) { b.textContent = (await copyText(readingJson())) ? 'コピーしました' : 'コピーできませんでした'; return; }
+    refreshDetail();
+  });
+  detailBody.addEventListener('change', (e) => {
+    const inp = e.target.closest('[data-read-date]');
+    if (!inp || !openId) return;
+    setReading(openId, { [inp.dataset.readDate]: inp.value || null });
+    refreshDetail();
+  });
   window.addEventListener('popstate', () => { inHistory = false; hideDetail(); });
   $('.wclose').addEventListener('click', () => (inHistory ? history.back() : hideDetail()));
   detail.addEventListener('click', (e) => { if (e.target === detail) (inHistory ? history.back() : hideDetail()); });

@@ -129,6 +129,7 @@
 <div class="stage"><div class="scale" id="scale"><div class="msg">読み込み中…</div></div></div>
 
 <script type="module">
+import { applyReading, shelfCompare } from './js/reading.js';
 const $ = (s) => document.querySelector(s);
 const h = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const id = new URLSearchParams(location.search).get('id') || '';
@@ -290,15 +291,15 @@ addEventListener('resize', fitScreen);
 
 try {
   const [books, cards] = await Promise.all([load('data/books.json'), load('data/book-cards.json').catch(() => ({}))]);
-  const list = Array.isArray(books) ? books : books.items || [];
+  // アプリの詳細で付けた「購入済み／読み始めた／読み終わった」（この端末の記録）を重ねる
+  const list = (Array.isArray(books) ? books : books.items || []).map((x) => applyReading({ ...x, status: x.status || '読みたい' }));
   const b = list.find((x) => String(x.id) === id);
   if (!b) throw new Error('notfound');
   document.title = `図書館カード：${b.title}｜うまっぷ`;
   // No. は「読んだ順」：アプリの本棚と同じ並び（上＝新しい、いちばん下＝No. 1）。
   // 並びは readNo（ふわが反映した正式な番号）→ 無ければ登録の新しい順。この端末で並べ替えていればその並びを使う
   const idNum = (x) => parseInt((String(x.id).match(/\d+/) || ['0'])[0], 10);
-  let shelf = list.filter((x) => x.status === '本棚')
-    .sort((a, c) => (Number(c.readNo ?? -1) - Number(a.readNo ?? -1)) || idNum(c) - idNum(a));
+  let shelf = list.filter((x) => x.status === '本棚').sort(shelfCompare);
   let ids = [];
   try { ids = JSON.parse(localStorage.getItem('umap-order:books:本棚') || 'null')?.ids || []; } catch {}
   if (ids.length) {
