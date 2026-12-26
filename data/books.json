@@ -886,5 +886,54 @@
   ],
   "title": "ガリンペイロ",
   "url": ""
+ },
+ {
+  "author": "原田マハ",
+  "buyUrl": "https://www.amazon.co.jp/dp/4569902553",
+  "genre": "歴史アート小説",
+  "hasBunko": true,
+  "id": "book-36",
+  "image": "media/books/book-36-fujin-raijin.jpg",
+  "memo": "PHP文芸文庫（2022年12月発売、ISBN 978-4-569-90255-5）。俵屋宗達の『風神雷神図屏風』を軸に、戦国の日本とルネサンス期イタリアを結ぶ歴史アート小説、上巻。2026-12-26に本人が写真で「読みたい本」と共有",
+  "price": 990,
+  "priceKindle": null,
+  "priority": 36,
+  "rating": 4.4,
+  "ratingCount": 420,
+  "savedAt": "2026-12-26",
+  "sns": "",
+  "status": "読みたい",
+  "summary": "京都国立博物館研究員の望月彩がマカオで目にしたのは、「風神雷神」が描かれた西洋絵画と、俵屋宗達の名が残る古文書だった。天才絵師・宗達の名画を軸に、戦国の日本とルネサンス期イタリアを結ぶ冒険譚。",
+  "tags": [
+   "小説",
+   "歴史小説",
+   "原田マハ"
+  ],
+  "title": "風神雷神 Juppiter,Aeolus 上",
+  "url": ""
+ },
+ {
+  "author": "伊坂幸太郎",
+  "buyUrl": "https://www.amazon.co.jp/dp/4575248525",
+  "genre": "ミステリー",
+  "hasBunko": false,
+  "id": "book-37",
+  "image": "media/books/book-37-jabberwock.jpg",
+  "memo": "双葉社・単行本（2025年10月22日発売、ISBN 978-4-575-24852-4）。デビュー25周年、渾身の書き下ろし長編ミステリー。2026-12-26に本人が「読みたい本」と共有",
+  "price": 1870,
+  "priceKindle": 1870,
+  "priority": 37,
+  "rating": null,
+  "ratingCount": null,
+  "savedAt": "2026-12-26",
+  "sns": "",
+  "status": "読みたい",
+  "summary": "暴力をふるう夫を殺してしまった量子。浴室に倒れる夫、まもなく帰ってくる息子。途方に暮れる彼女のもとへ、大学時代の後輩・桂凍朗が訪ねてくる。伊坂幸太郎デビュー25周年の書き下ろし長編ミステリー。",
+  "tags": [
+   "ミステリー",
+   "伊坂幸太郎"
+  ],
+  "title": "さよならジャバウォック",
+  "url": ""
  }
 ]
