@@ -54,9 +54,10 @@
   }
   /* 右上のつまみ（参考のしおりの耳）：本の分類を出す。色は分類ごと */
   .tab {
-    position: absolute; top: 0; right: 5.5mm; height: 7mm; padding: 0 3.2mm;
-    background: var(--c); color: #fff; border-radius: 0 0 1.6mm 1.6mm;
-    display: flex; align-items: center; font-size: 6.4pt; letter-spacing: .12em;
+    /* 上の帯（2.2mm）に重なる部分をよけて、見えている部分のまん中に文字を置く。字間の分だけ右に寄せて左右も中央に */
+    position: absolute; top: 2.2mm; right: 5.5mm; height: 4.8mm; padding: 0 3.2mm 0 calc(3.2mm + .12em);
+    background: var(--c); color: #fff; border-radius: 0 0 1.6mm 1.6mm; box-sizing: border-box;
+    display: flex; align-items: center; justify-content: center; font-size: 6.4pt; line-height: 1; letter-spacing: .12em;
   }
   .band { position: absolute; top: 0; left: 0; right: 0; height: 2.2mm; background: var(--c); }
   .head {
