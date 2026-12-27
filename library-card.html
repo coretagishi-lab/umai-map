@@ -54,9 +54,12 @@
   }
   /* 右上のつまみ（参考のしおりの耳）：本の分類を出す。色は分類ごと */
   .tab {
-    position: absolute; top: 0; right: 5.5mm; height: 7mm; padding: 0 3.2mm;
+    /* 形（上から7mm）は前と同じ。上の2.2mmは帯と重なって見えないので、その分を上の余白にして、見えている部分のまん中に文字を置く。
+       字間（.12em）は最後の字のあとにも付くので、左にも同じだけ足して左右もまん中に */
+    position: absolute; top: 0; right: 5.5mm; height: 7mm; box-sizing: border-box;
+    padding: 2.2mm 3.2mm 0 calc(3.2mm + .12em);
     background: var(--c); color: #fff; border-radius: 0 0 1.6mm 1.6mm;
-    display: flex; align-items: center; font-size: 6.4pt; letter-spacing: .12em;
+    display: flex; align-items: center; justify-content: center; font-size: 6.4pt; line-height: 1; letter-spacing: .12em;
   }
   .band { position: absolute; top: 0; left: 0; right: 0; height: 2.2mm; background: var(--c); }
   .head {
@@ -144,6 +147,8 @@ const GENRE_COLORS = [
   [/小説|ドラマ/, '#2f6b52'],             // 緑
 ];
 const colorOf = (g) => (GENRE_COLORS.find(([re]) => re.test(g)) || [null, '#5a5a5a'])[1];
+// 色は大分類で決める。ただし細分類がイヤミス・ホラーのときはえんじ（「ミステリー・イヤミス」など）
+const cardColor = ([major = '', minor = '']) => (/イヤミス|ホラー/.test(minor) ? colorOf(minor) : colorOf(major));
 
 // 「2025-11-21」→「2025年11月21日」、「2026-03」→「2026年3月」
 const jpDate = (s) => {
@@ -166,8 +171,10 @@ async function load(url) {
 
 function render(b, extra, no) {
   const x = { ...extra, ...Object.fromEntries(Object.entries(b).filter(([, v]) => v !== null && v !== '' && v !== undefined)) };
-  const genres = (Array.isArray(b.genre) ? b.genre : [b.genre]).filter(Boolean);
-  setColor(colorOf(genres[0] || ''));
+  // ジャンル：book-cards.json の genre（[大分類, 細分類]）があればそれを使う。無ければ books.json の genre
+  const g0 = Array.isArray(extra.genre) && extra.genre.length ? extra.genre : b.genre;
+  const genres = (Array.isArray(g0) ? g0 : [g0]).filter(Boolean);
+  setColor(cardColor(genres));
   // 行は中身が無くても必ず出す（全部のカードを同じ形にするため）
   const row = (k, v, cls = '') => `<div class="row ${cls}"><div class="row__k sans">${k}</div><div class="row__v">${h(v ?? '')}</div></div>`;
   const readD = (v, ph) => (v ? `<span class="read__d">${h(jpDate(v))}</span>` : `<span class="read__d blank">${ph}</span>`);
@@ -177,7 +184,7 @@ function render(b, extra, no) {
     <div class="trim" id="trim"><span class="trim__note">まわりの線に沿って切ってください</span>
     <article class="card" id="card">
       <div class="band"></div>
-      <div class="tab sans">${h(genres[0] || '本')}</div>
+      <div class="tab sans">${h(genres[genres.length - 1] || '本')}</div>
       <div class="head"><span class="head__t">図書館カード</span><span class="head__no sans">No. ${h(no)}</span></div>
       <div class="top">
         <div class="cover">${b.image ? `<img src="${h(b.image)}" alt="">` : '<div class="cover__ph sans">表紙なし</div>'}</div>

@@ -1,6 +1,7 @@
 {
- "_説明": "本棚（読了）の本の「図書館カード」に載せる情報。books.json はドライブ版で毎日置き換わるので、カード用の情報はこちらに id ごとに置く。readStart／readEnd（読んだ日 YYYY-MM-DD）は books.json に書いてもよく、そちらが優先される。",
+ "_説明": "本棚（読了）の本の「図書館カード」に載せる情報。books.json はドライブ版で毎日置き換わるので、カード用の情報はこちらに id ごとに置く。readStart／readEnd（読んだ日 YYYY-MM-DD）は books.json に書いてもよく、そちらが優先される。genre は図書館カード用のジャンル [大分類, 細分類]（右上のつまみに細分類、分類の行に両方を出す。色は大分類で決まり、細分類がイヤミス・ホラーならえんじ）。細分類が無ければ [大分類] だけでよい。",
  "book-23": {
+  "genre": ["ミステリー", "イヤミス"],
   "publisher": "KADOKAWA（角川文庫）",
   "published": "2025-11-21",
   "original": "KADOKAWA 単行本 2023年12月",
@@ -13,6 +14,7 @@
   "sources": ["https://www.kadokawa.co.jp/product/322409000509/", "https://www.kadokawa.co.jp/product/322306000662/", "https://realsound.jp/book/2024/04/post-1625967.html"]
  },
  "book-24": {
+  "genre": ["海外文学", "SF"],
   "publisher": "早川書房（ハヤカワ文庫NV）",
   "published": "2026-03",
   "original": "原著 1966年（中編版 1959年）／邦訳 早川書房 1978年",
@@ -25,6 +27,7 @@
   "sources": ["https://www.kinokuniya.co.jp/f/dsg-01-9784150415556", "https://ameqlist.com/sfk/keyes_d.htm", "https://ndlsearch.ndl.go.jp/en/books/R100000002-I000001976214"]
  },
  "book-25": {
+  "genre": ["純文学"],
   "publisher": "文藝春秋（文春文庫）",
   "published": "2018-09-04",
   "original": "文藝春秋 単行本 2016年7月",
@@ -37,6 +40,7 @@
   "sources": ["https://books.bunshun.jp/ud/book/num/9784167911300", "https://books.bunshun.jp/ud/book/num/9784163906188", "https://www.hanmoto.com/bd/isbn/9784167911300"]
  },
  "book-26": {
+  "genre": ["小説", "ヒューマンドラマ"],
   "publisher": "中央公論新社（中公文庫）",
   "published": "2011-01",
   "original": "中央公論新社 単行本 2007年3月",
@@ -49,6 +53,7 @@
   "sources": ["https://www.kinokuniya.co.jp/f/dsg-01-9784122054257", "https://ci.nii.ac.jp/ncid/BA81524238"]
  },
  "book-27": {
+  "genre": ["ミステリー", "本格ミステリー"],
   "publisher": "文藝春秋（文春文庫）",
   "published": "2008-08-05",
   "original": "文藝春秋 単行本 2005年8月",
@@ -61,6 +66,7 @@
   "sources": ["https://books.bunshun.jp/ud/book/num/9784167110123", "https://books.bunshun.jp/ud/book/num/9784163238609"]
  },
  "book-28": {
+  "genre": ["ミステリー", "本格ミステリー"],
   "publisher": "講談社（講談社文庫）",
   "published": "2007-10-16",
   "original": "講談社ノベルス 1987年9月",
@@ -73,6 +79,7 @@
   "sources": ["https://www.kodansha.co.jp/book/products/0000204571", "https://www.kinokuniya.co.jp/f/dsg-01-9784062758574"]
  },
  "book-29": {
+  "genre": ["小説", "戦争小説"],
   "publisher": "早川書房（ハヤカワ文庫JA）",
   "published": "2024-12",
   "original": "早川書房 単行本 2021年11月",
@@ -85,6 +92,7 @@
   "sources": ["https://www.kinokuniya.co.jp/f/dsg-01-9784150315856", "https://www.kinokuniya.co.jp/f/dsg-01-9784152100641"]
  },
  "book-30": {
+  "genre": ["ミステリー", "本格ミステリー"],
   "publisher": "講談社（講談社文庫）",
   "published": "2024-08-09",
   "original": "講談社 単行本 2022年9月",
@@ -97,6 +105,7 @@
   "sources": ["https://www.kodansha.co.jp/book/products/0000392988"]
  },
  "book-31": {
+  "genre": ["ミステリー", "イヤミス"],
   "publisher": "双葉社（双葉文庫）",
   "published": "2010-04",
   "original": "双葉社 単行本 2008年8月",
@@ -109,6 +118,7 @@
   "sources": ["https://www.kinokuniya.co.jp/f/dsg-01-9784575513448"]
  },
  "book-10": {
+  "genre": ["ミステリー", "ハードボイルド"],
   "publisher": "講談社（講談社文庫）",
   "published": "1998-07",
   "original": "講談社 単行本 1995年9月",
