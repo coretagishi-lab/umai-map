@@ -184,7 +184,7 @@ function render(b, extra, no, genreOf) {
     <div class="trim" id="trim"><span class="trim__note">まわりの線に沿って切ってください</span>
     <article class="card" id="card">
       <div class="band"></div>
-      <div class="tab sans">${h(genres[genres.length - 1] || '本')}</div>
+      <div class="tab sans">${h(genres[0] || '本')}</div>
       <div class="head"><span class="head__t">図書館カード</span><span class="head__no sans">No. ${h(no)}</span></div>
       <div class="top">
         <div class="cover">${b.image ? `<img src="${h(b.image)}" alt="">` : '<div class="cover__ph sans">表紙なし</div>'}</div>
