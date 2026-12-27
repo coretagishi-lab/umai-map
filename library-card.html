@@ -197,7 +197,7 @@ function render(b, extra, no, genreOf) {
           ${row('頁数', x.pages ? `${x.pages}ページ` : '')}
           ${row('ISBN', x.isbn, 'row--small')}
           ${row('受賞', awards.join('／'), 'row--small row--2')}
-          ${row('分類', genres.join('・'))}
+          ${row('分類', genres.length > 1 && genres[1].includes(genres[0]) ? genres[1] : genres.join('・'))}
         </div>
       </div>
       <div class="read">
