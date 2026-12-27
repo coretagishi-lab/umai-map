@@ -22,5 +22,12 @@ html = html.replace(/\s*<script type="importmap">[\s\S]*?<\/script>/, '');
 html = html.replace(/<script type="module" src="js\/app\.js[^"]*"><\/script>/,
   `<script type="importmap">${JSON.stringify(map)}</script>\n  <script type="module" src="js/app.js?v=${ver('js/app.js')}"></script>`);
 html = html.replace(/href="css\/app\.css[^"]*"/, `href="css/app.css?v=${ver('css/app.css')}"`);
+// スマホは入口のページ（index.html）を最大10分ほど手元に残して使い回すので、古い入口のまま古い画面が開いてしまう。
+// そこで「いまの版」を version.json に書き、ページを開いたときに確かめて、古ければ最新の版に開き直す（index.html と library-card.html の頭の小さな仕掛け）
+const appVer = crypto.createHash('sha1').update(JSON.stringify(map) + ver('css/app.css')).digest('hex').slice(0, 8);
+const check = `<script id="umap-ver">/* 開いたページが古い版なら最新に開き直す（tools/stamp.mjs が書く） */(function(){var V='${appVer}';fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||!j.app||j.app===V)return;var q=new URLSearchParams(location.search);if(q.get('v')===j.app)return;q.set('v',j.app);location.replace(location.pathname+'?'+q+location.hash)}).catch(function(){})})();</script>`;
+html = html.replace(/\s*<script id="umap-ver">[\s\S]*?<\/script>/, '');
+html = html.replace(/(<meta charset="utf-8">)/, `$1\n  ${check}`);
 fs.writeFileSync(path.join(root, 'index.html'), html);
-console.log(`版番号を付けました（JS ${jsFiles.length}ファイル＋CSS）`);
+fs.writeFileSync(path.join(root, 'version.json'), JSON.stringify({ app: appVer, card: ver('library-card.html') }) + '\n');
+console.log(`版番号を付けました（JS ${jsFiles.length}ファイル＋CSS）：アプリ ${appVer}・図書館カード ${ver('library-card.html')}`);

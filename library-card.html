@@ -2,6 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
+<script>/* 開いたカードの画面が古い版なら、最新の版に開き直す（版は version.json。スマホが古い画面を使い回すのを防ぐ） */(function(){var q=new URLSearchParams(location.search);fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||!j.card||q.get('v')===j.card)return;q.set('v',j.card);location.replace(location.pathname+'?'+q+location.hash)}).catch(function(){})})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <title>図書館カード｜うまっぷ</title>
