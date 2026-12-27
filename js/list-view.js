@@ -69,6 +69,8 @@ const book = {
   // 棚ごとの最初の並び。本棚は readNo（読んだ順の番号）の大きい順、無ければ登録の新しい順
   sortFor: { 本棚: shelfCompare },
   filters: [{ key: 'genre', label: 'ジャンル', get: (x) => x.genre }],
+  // ジャンルは data/book-genres.json（id ごとの [大分類, 細分類]）があればそちらを使う（ドライブ版は毎日置き換わるため）
+  genreFile: 'data/book-genres.json',
   // 「文庫のみ」ボタン：押すと文庫が出ている本だけにする（3つの棚すべてで効く）
   quick: { label: '文庫のみ', test: (x) => x.hasBunko },
   // 表紙につける印（文庫あり＝青フレーム、読書中＝左上に📖、購入済みで未読＝左上に「未読」）
@@ -98,7 +100,7 @@ const book = {
       <div class="info">${row('紙の本', x.price)}${row('Kindle', x.priceKindle)}${row('Amazon評価', x.rating ? `★${x.rating}${x.ratingCount ? `（${x.ratingCount.toLocaleString()}件）` : ''}` : '')}${x.status === '読みたい' ? row('読みたい順', x._rank || x.priority) : ''}${x.status === '本棚' && x._readNo ? row('読んだ順', `No. ${x._readNo}`) : ''}${row('保存日', x.savedAt)}</div>
       ${x.memo ? `<p class="card__memo">${h(x.memo)}</p>` : ''}
       ${readLogHtml(x)}
-      <div class="card__actions">${x.status === '本棚' && !x.draft ? `<a class="btn btn--libcard" href="library-card.html?v=7b2bf11f&id=${encodeURIComponent(x.id)}">📇 図書館カード（印刷）</a>` : ''}${linkBtn(x.buyUrl, '購入ページを開く', 'btn btn--theme')}${linkBtn(x.url, '元の投稿を開く')}</div>
+      <div class="card__actions">${x.status === '本棚' && !x.draft ? `<a class="btn btn--libcard" href="library-card.html?v=3cf223de&id=${encodeURIComponent(x.id)}">📇 図書館カード（印刷）</a>` : ''}${linkBtn(x.buyUrl, '購入ページを開く', 'btn btn--theme')}${linkBtn(x.url, '元の投稿を開く')}</div>
     </div>`,
 };
 // 詳細の「読書の記録」：購入済み → 読み始めた → 読み終わった。日付はタップで直せる
@@ -254,7 +256,8 @@ export function mountListView(col, root, { initialId } = {}) {
       return r.json();
     }).then(unwrapList)));
     const drafts = getDrafts(col.id).map((d) => ({ ...d, _draft: true }));
-    items = [...parts.flat(), ...drafts].map(T.normalize);
+    const genreOf = T.genreFile ? await fetch(T.genreFile, { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : {})).catch(() => ({})) : {};
+    items = [...parts.flat(), ...drafts].map((o) => (Array.isArray(genreOf[o.id]) ? { ...o, genre: genreOf[o.id] } : o)).map(T.normalize);
     if (T.overlay) items.forEach(T.overlay);
     items.forEach((x) => { x._key = toKey(T.text(x).join(' ')); });
     buildFilters();

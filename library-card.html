@@ -139,15 +139,15 @@ const id = new URLSearchParams(location.search).get('id') || '';
 // 分類ごとの色（帯・つまみ・見出し・罫線に使う）。上から順に、分類名にその言葉が入っていれば使う
 const GENRE_COLORS = [
   [/イヤミス|ホラー/, '#8a2b3a'],        // えんじ
-  [/ミステリー|推理|叙述/, '#2c4a7c'],   // 紺
+  [/ミステリー|推理|叙述|ハードボイルド|サスペンス|犯罪|クライム|ノワール/, '#2c4a7c'],   // 紺
   [/SF|ファンタジー/, '#1f6f7a'],         // 青緑
   [/海外|古典/, '#6a3a7c'],               // 紫
   [/純文学/, '#8a5a1e'],                  // 茶
   [/ノンフィクション|エッセイ|ビジネス/, '#4a4f57'], // 墨
-  [/小説|ドラマ/, '#2f6b52'],             // 緑
+  [/小説|ドラマ/, '#2f6b52'],             // 緑（ヒューマンドラマ・歴史小説・戦争小説・青春小説など）
 ];
 const colorOf = (g) => (GENRE_COLORS.find(([re]) => re.test(g)) || [null, '#5a5a5a'])[1];
-// 色は大分類で決める。ただし細分類がイヤミス・ホラーのときはえんじ（「ミステリー・イヤミス」など）
+// 色は大分類で決める。ただしイヤミス・ホラーが入っていればえんじ（「ミステリー・イヤミス」など）
 const cardColor = ([major = '', minor = '']) => (/イヤミス|ホラー/.test(minor) ? colorOf(minor) : colorOf(major));
 
 // 「2025-11-21」→「2025年11月21日」、「2026-03」→「2026年3月」
@@ -169,10 +169,10 @@ async function load(url) {
   return r.json();
 }
 
-function render(b, extra, no) {
+function render(b, extra, no, genreOf) {
   const x = { ...extra, ...Object.fromEntries(Object.entries(b).filter(([, v]) => v !== null && v !== '' && v !== undefined)) };
-  // ジャンル：book-cards.json の genre（[大分類, 細分類]）があればそれを使う。無ければ books.json の genre
-  const g0 = Array.isArray(extra.genre) && extra.genre.length ? extra.genre : b.genre;
+  // ジャンル：data/book-genres.json（[大分類, 細分類]）があればそれを使う。無ければ books.json の genre
+  const g0 = Array.isArray(genreOf) && genreOf.length ? genreOf : b.genre;
   const genres = (Array.isArray(g0) ? g0 : [g0]).filter(Boolean);
   setColor(cardColor(genres));
   // 行は中身が無くても必ず出す（全部のカードを同じ形にするため）
@@ -297,7 +297,7 @@ $('#print').addEventListener('click', async () => { try { await document.fonts.r
 addEventListener('resize', fitScreen);
 
 try {
-  const [books, cards] = await Promise.all([load('data/books.json'), load('data/book-cards.json').catch(() => ({}))]);
+  const [books, cards, genres] = await Promise.all([load('data/books.json'), load('data/book-cards.json').catch(() => ({})), load('data/book-genres.json').catch(() => ({}))]);
   // アプリの詳細で付けた「購入済み／読み始めた／読み終わった」（この端末の記録）を重ねる
   const list = (Array.isArray(books) ? books : books.items || []).map((x) => applyReading({ ...x, status: x.status || '読みたい' }));
   const b = list.find((x) => String(x.id) === id);
@@ -315,7 +315,7 @@ try {
   }
   const at = shelf.findIndex((x) => x.id === b.id);
   const no = at < 0 ? '' : shelf.length - at;
-  render(b, cards[id] || {}, no);
+  render(b, cards[id] || {}, no, genres[id]);
   if (document.fonts?.ready) document.fonts.ready.then(() => { fitRows(); fitSummary(); });
 } catch (e) {
   $('#scale').innerHTML = `<div class="msg">この本のカードを作れませんでした（${h(id || 'id なし')}）。</div>`;
