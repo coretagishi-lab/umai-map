@@ -935,5 +935,57 @@
   ],
   "title": "さよならジャバウォック",
   "url": ""
+ },
+ {
+  "author": "佐藤究",
+  "buyUrl": "https://www.kadokawa.co.jp/product/322310000720/",
+  "genre": "クライム小説",
+  "hasBunko": true,
+  "id": "book-38",
+  "image": "media/books/book-38-tezcatlipoca.jpg",
+  "memo": "角川文庫（2024年6月13日発売、ISBN 978-4-04-114618-7）。第165回直木賞・第34回山本周五郎賞受賞作。2026-12-26に本人が写真で「この二つ読みたい」と共有",
+  "price": 1188,
+  "priceKindle": 1188,
+  "priority": 38,
+  "rating": null,
+  "ratingCount": null,
+  "savedAt": "2026-12-26",
+  "sns": "instagram",
+  "status": "読みたい",
+  "summary": "メキシコの麻薬密売人バルミロと臓器売買コーディネーターの末永は、新たな闇ビジネスを実現させるため日本へ向かう。川崎で育った天涯孤独の少年コシモは、知らぬ間に彼らの犯罪に巻き込まれていく。",
+  "tags": [
+   "小説",
+   "クライム",
+   "直木賞",
+   "佐藤究"
+  ],
+  "title": "テスカトリポカ",
+  "url": ""
+ },
+ {
+  "author": "東崎惟子",
+  "buyUrl": "https://www.shinchosha.co.jp/book/180319/",
+  "genre": "サスペンス",
+  "hasBunko": true,
+  "id": "book-39",
+  "image": "media/books/book-39-kyoki.jpg",
+  "memo": "新潮文庫nex（2025年12月23日発売、ISBN 978-4-10-180319-7）。カルト宗教問題に切り込むバイオレンスサスペンス。2026-12-26に本人が写真で「この二つ読みたい」と共有",
+  "price": 781,
+  "priceKindle": 781,
+  "priority": 39,
+  "rating": null,
+  "ratingCount": null,
+  "savedAt": "2026-12-26",
+  "sns": "instagram",
+  "status": "読みたい",
+  "summary": "少女の地獄は、たったひとつの訪問勧誘から始まった。カルト宗教の問題に切り込む、戦慄のバイオレンスサスペンス。",
+  "tags": [
+   "小説",
+   "サスペンス",
+   "カルト",
+   "東崎惟子"
+  ],
+  "title": "君を狂気と呼ぶのなら",
+  "url": ""
  }
 ]
