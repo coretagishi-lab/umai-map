@@ -11774,5 +11774,63 @@
    "土鍋ご飯"
   ],
   "thumbnail": "DhkMyfuRwmy.jpg"
+ },
+ {
+  "address": "北海道札幌市南区定山渓温泉西1丁目86-1",
+  "area": "北海道・定山渓",
+  "author": "hikaru._trip",
+  "category": "other",
+  "hours": {
+   "備考": "チェックイン15:00〜24:00／チェックアウト11:00。札幌・大通西5丁目から無料送迎バス（要予約）",
+   "確認日": "2026-12-31"
+  },
+  "image": "DhnMPZJNubo-suigan.jpg",
+  "instagram_url": "https://www.instagram.com/reel/DhnMPZJNubo/",
+  "lat": 42.973324,
+  "lng": 141.172256,
+  "memo": "定山渓温泉の隠れ宿。本館は全7室すべて温泉付特別室で、大きな露天風呂のある客室、サウナのある客室など間取りが全部違う。食事は客室で楽しめ、ドリンクやおつまみも自由に楽しめる形が紹介されていた。2025年10月に別館「松直棘曲」もオープン。料金目安は2名朝食付89,422円〜（一休.com、時期・プランで変動、入湯税150円別）。JR札幌駅から車で約60分。座標は国土地理院ジオコーディング（定山渓温泉西一丁目86番地）。サムネイルはJTB掲載の客室画像",
+  "name": "翠巌",
+  "phone": "011-598-2142",
+  "savedAt": "2026-12-31",
+  "sns": "instagram",
+  "source": "instagram",
+  "tags": [
+   "温泉",
+   "旅館",
+   "客室温泉",
+   "露天風呂付客室",
+   "定山渓",
+   "隠れ宿"
+  ],
+  "thumbnail": "DhnMPZJNubo-suigan.jpg"
+ },
+ {
+  "address": "韓国ソウル特別市江南区論峴路734（734 Nonhyeon-ro, Gangnam-gu, Seoul）",
+  "area": "韓国・ソウル江南",
+  "author": "hikaru._trip",
+  "category": "other",
+  "hours": {
+   "備考": "チェックイン15:00〜24:00。屋内プールは9:00〜22:00（休憩時間あり）、屋外プールは冬季休業（2026-11-01〜2027-03-31）",
+   "確認日": "2026-12-31"
+  },
+  "image": "DhnMPZJNubo-ananti.jpg",
+  "instagram_url": "https://www.instagram.com/reel/DhnMPZJNubo/",
+  "lat": 37.51748,
+  "lng": 127.02949,
+  "memo": "ソウル江南のホテル。メゾネットタイプの客室と、レンガのアーチとシャンデリアが並ぶ屋内プールが紹介されていた。屋外プールもあり（冬季休業）。プール利用は宿泊者向けで大人77,000ウォン（約¥8,100、公式）。宿泊料金目安は1泊約¥42,844〜（Hotels.com、時期で変動）。鶴洞駅から徒歩約10分。公式 https://ananti.kr/ja/ganm/journeyClub-indoorPool 。サムネイルは公式サイトの屋内プール画像",
+  "name": "Ananti at Gangnam（アナンティ・アット江南）",
+  "phone": "+82-2-2190-4000",
+  "savedAt": "2026-12-31",
+  "sns": "instagram",
+  "source": "instagram",
+  "tags": [
+   "ホテル",
+   "プール",
+   "屋内プール",
+   "メゾネット",
+   "ソウル",
+   "江南"
+  ],
+  "thumbnail": "DhnMPZJNubo-ananti.jpg"
  }
 ]
